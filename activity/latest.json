@@ -1,0 +1,46 @@
+{
+ "date": "2026-11-29",
+ "generated": "2026-11-29 04:09 ET",
+ "sources": [
+  {
+   "name": "All-In",
+   "type": "podcast",
+   "feed": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "status": "ok",
+   "latest": "2026-11-23",
+   "new": 0
+  },
+  {
+   "name": "Table Four",
+   "type": "podcast",
+   "feed": "\u05e4\u05d5\u05d3\u05e7\u05d0\u05e1\u05d8 \u05e9\u05d5\u05dc\u05d7\u05df 4",
+   "status": "ok",
+   "latest": "2026-11-27",
+   "new": 0
+  },
+  {
+   "name": "Masters in Business",
+   "type": "podcast",
+   "feed": "Masters in Business",
+   "status": "ok",
+   "latest": "2026-11-27",
+   "new": 0
+  },
+  {
+   "name": "FOMC press conference",
+   "type": "fomc",
+   "status": "ok",
+   "latest": "2026-10-28",
+   "new": 0
+  }
+ ],
+ "episodes": [],
+ "new_signals": [],
+ "buys": [],
+ "shadow": [],
+ "theme_ideas": [],
+ "skipped_orders": [],
+ "exits": [],
+ "errors": [],
+ "market_open_today": false
+}
