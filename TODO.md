@@ -31,6 +31,17 @@ Nothing here is built or enabled. The system is paper-only by design and stays t
 - [ ] Tax, residency and account-type questions answered (UNSURES #11).
 - [ ] Move automatic data commits off the `main` branch so `main` can require reviews.
 
+## Proposed, waiting for the owner's OK (from the data-source brief; see DECISIONS.md)
+
+All shadow-only: none of it may change live trading during the 60-day test.
+
+| # | Item | Why |
+|---|---|---|
+| P1 | Record `published_at` and `retrieved_at` for every episode, plus a hash of the transcript (transcript itself kept private, not in this public repo) | Measures the lag from signal to trade and protects against look-ahead; lets us re-check extractions. |
+| P2 | Add random-pick and momentum baselines to the shadow account | Shows whether the signals beat simply picking from the same list. Cheap and the most informative missing comparison. |
+| P3 | SEC EDGAR as a fact-check / corroboration source, logged but not used for sizing | Free, official, timestamped. Tests whether corroborated signals do better. Expect few triggers (mega-caps, ETFs). |
+| P4 | FRED (free) to check macro claims such as inflation or yields | Grounds the theme logic in published numbers. |
+
 ## Milestones
 
 - 2026-12-11: two-week review (scheduled). 2026-12-28: one-month review (scheduled).

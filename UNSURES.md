@@ -18,6 +18,7 @@ Last updated 2026-11-29.
 | 12 | **What result would make us willing to use real money?** The owner's success measure is set: profit after each position's 60 trading days vs the same dollars in the S&P 500. Still open: *how much* better, over *how many* positions, and what loss is tolerable. | A written bar stops any outcome being rationalized. A handful of positions is a very small sample. | Owner to set the numbers before the first results arrive (~2027-02-25); we will say plainly how much a small sample can prove. |
 | 13 | Should the public dashboard and app stay public during the paper test? | Positions are visible to anyone with the link (paper money only). | Owner decision; mandatory change before real money (see SECURITY.md). |
 | 14 | If a transcript makes Claude refuse, or Claude is overloaded, does the daily run degrade gracefully? | A bad day should not block trading or reports. | Error paths are coded and unit-tested, but not seen live. |
+| 15 | Is it legitimate to publish transcript-derived summaries and short quotes of podcasts in a public repo and dashboard? | Terms of use and copyright of the shows and the transcription service; any licensed data would be worse. | Check each show's and provider's terms; if in doubt keep transcripts and quotes private and publish only our own analysis and numbers. |
 
 ## Resolved
 
