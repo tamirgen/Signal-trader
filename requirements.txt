@@ -1,6 +1,6 @@
 alpaca-py==0.45.0
 anthropic==2.14.0
-pydantic==2.13.5
+pydantic==2.14.4
 pypdf==6.17.0
 python-dotenv==1.2.3
 PyYAML==6.0.3
