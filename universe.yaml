@@ -98,5 +98,5 @@ themes:
 
   broad_us_equities:
     description: "Broad risk-on moves: strong growth, easing policy, peace deals, falling uncertainty."
-    etfs: [SPY, QQQ, IWM]
+    etfs: [QQQ, IWM]     # no S&P 500 funds: they are the benchmark and are never traded (see rules.yaml benchmark.never_trade)
     stocks: []

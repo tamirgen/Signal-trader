@@ -1,0 +1,52 @@
+name: cancel-order
+# Cancels OPEN (unfilled) buy orders for one symbol on the Alpaca PAPER account. Manual only.
+# Leave "confirm" unticked for a dry run that just lists what would be cancelled.
+on:
+  workflow_dispatch:
+    inputs:
+      symbol:
+        description: "Ticker whose open buy orders should be cancelled (e.g. SPY)"
+        required: true
+        type: string
+      confirm:
+        description: "Tick to really cancel (otherwise dry run)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # Inputs go through env vars, never straight into the shell command (script-injection safe).
+      - run: python cancel_orders.py --symbol "$SYMBOL" $CONFIRM
+        env:
+          SYMBOL: ${{ inputs.symbol }}
+          CONFIRM: ${{ inputs.confirm && '--confirm' || '' }}
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          ALPACA_BASE_URL: https://paper-api.alpaca.markets
+      - name: Save the record of this action
+        run: |
+          git config user.name "signal-trader-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d activity ] && git add -A activity
+          if ! git diff --cached --quiet; then
+            git commit -m "Manual action: cancelled open orders for ${SYMBOL}"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
+        env:
+          SYMBOL: ${{ inputs.symbol }}

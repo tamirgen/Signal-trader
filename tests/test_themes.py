@@ -157,3 +157,31 @@ class IngestAndLimits(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BenchmarkIsNeverTraded(unittest.TestCase):
+    """SPY (and other S&P 500 funds) must never be bought, so the S&P benchmark stays clean."""
+
+    def setUp(self):
+        self.rules = common.load_rules()
+
+    def test_universe_has_no_sp500_fund(self):
+        banned = set(self.rules["benchmark"]["never_trade"])
+        listed = {t for th in UNIVERSE.values() for t in (th.get("etfs") or []) + (th.get("stocks") or [])}
+        self.assertFalse(banned & listed, banned & listed)
+
+    def test_speaker_naming_spy_is_not_traded(self):
+        for t in ("SPY", "voo", "IVV"):
+            ticker, reason = common.evaluate_mention(
+                {"sentiment": "bullish", "confidence": "high", "ticker_stated": t}, self.rules)
+            self.assertIsNotNone(reason, t)
+            self.assertIn("benchmark", reason)
+
+    def test_stored_theme_pick_of_spy_is_dropped_at_ingest(self):
+        ep = {"id": "e", "podcast": "P", "source": "S", "date": "2026-11-27", "summary": "", "mentions": [],
+              "theme_ideas": [idea(theme="broad_us_equities", picks=["SPY", "QQQ"])]}
+        rows = ingest.theme_rows(ep, self.rules, UNIVERSE)
+        self.assertEqual([r["ticker"] for r in rows], ["QQQ"])
+        ep["theme_ideas"][0]["picks"] = ["SPY"]          # even if the universe still listed it
+        patched = {**UNIVERSE, "broad_us_equities": {**UNIVERSE["broad_us_equities"], "etfs": ["SPY", "QQQ"]}}
+        self.assertEqual(ingest.theme_rows(ep, self.rules, patched), [])

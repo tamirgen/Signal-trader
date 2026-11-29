@@ -40,7 +40,11 @@ def theme_rows(ep: dict, rules: dict, universe: dict) -> list[dict]:
     from themes import validate_idea
     th = rules.get("thematic") or {}
     min_rank = STRENGTH_RANK[th.get("min_strength", "medium")]
+    never = set((rules.get("benchmark") or {}).get("never_trade", []))
     ideas = [validate_idea(i, universe, th.get("max_picks_per_idea", 2)) for i in ep.get("theme_ideas") or []]
+    for i in ideas:
+        if i:
+            i["picks"] = [t for t in i["picks"] if t not in never]
     ideas = [i for i in ideas if i and i.get("effect") == "tailwind"]
     order = sorted(range(len(ideas)), key=lambda k: -STRENGTH_RANK[ideas[k]["strength"]])
     rows, seen = [], set()

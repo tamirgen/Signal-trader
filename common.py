@@ -120,6 +120,8 @@ def evaluate_mention(m: dict, rules: dict) -> tuple[str | None, str | None]:
         return None, "no stated ticker"
     if stated and not ticker:
         return None, f"stated ticker is not a symbol: {stated!r}"
+    if ticker in (rules.get("benchmark") or {}).get("never_trade", []):
+        return ticker, "benchmark fund: S&P 500 funds are never traded, to keep the benchmark clean"
     if sentiment not in el["sentiments"]:
         return ticker, f"sentiment {sentiment or 'missing'}"
     if (m.get("confidence") or "").lower() not in el["confidences"]:

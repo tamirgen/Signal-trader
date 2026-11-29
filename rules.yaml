@@ -25,6 +25,9 @@ sizing:
 # time, and are sold when we sell. So our portfolio is compared with e.g. "$3,000 of S&P bought the same day".
 benchmark:
   symbol: SPY
+  # S&P 500 funds are never bought, by either book, so the benchmark stays clean: a position in the
+  # benchmark itself would have exactly zero alpha by construction and dilute the test.
+  never_trade: [SPY, VOO, IVV, SPLG]
 
 # Holding period in trading days. For the one-month test every position is held 60 trading days,
 # whatever horizon the speaker gave, so the whole portfolio is one clean test against buying the S&P.

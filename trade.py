@@ -107,7 +107,9 @@ def plan_entries(con, rules, tc) -> list[dict]:
                        + ("; not retried" if existing["status"] in DEAD else ""))
             plan.append(row)
             continue
-        if is_theme and (session - ep_date).days > th["max_age_days"]:
+        if ticker in rules["benchmark"].get("never_trade", []):
+            why = "benchmark fund: S&P 500 funds are never traded"
+        elif is_theme and (session - ep_date).days > th["max_age_days"]:
             why = f"stale idea: episode is {(session - ep_date).days} days old"
         elif delta < sz["min_order_usd"]:
             why = (f"already hold ${held:,.0f} in {ticker}; target is ${target:,.0f} "
