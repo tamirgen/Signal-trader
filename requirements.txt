@@ -3,5 +3,5 @@ anthropic==2.14.0
 pydantic==2.13.5
 pypdf==6.17.0
 python-dotenv==1.2.3
-PyYAML==6.0.3
+PyYAML==6.0.4
 youtube-transcript-api==1.2.5
