@@ -131,8 +131,18 @@ The same data is in `signals.csv` and `leaderboard.csv`.
 
 ## Schedule
 
-`.github/workflows/daily.yml` runs every day at 12:17 UTC (7:17 ET in winter, 8:17 ET in summer):
-- It fetches new episodes every day.
-- On trading days it also trades before the 9:30 ET open, so orders fill at the open.
-- It runs the tests first, uploads `reports/` as a build artifact, and deploys the dashboard.
-- The runner keeps no database. Order state is rebuilt from Alpaca using the client_order_ids, and benchmark prices are re-derived from market data.
+How the daily run is started, in order of reliability:
+
+1. **Precise triggers (primary).** Two scheduled tasks on the Claude side start the `daily` workflow on weekdays at **9:35 ET** (just after the open, so entries fill the same morning) and **3:07 PM ET** (a catch-up so an episode published during the day can still be traded before the 4 PM close). They use `gh workflow run`, which starts within seconds.
+2. **GitHub's own cron (fallback).** `daily.yml` also has two cron entries (12:17 and 13:07 UTC). GitHub's scheduler is best-effort and has been observed starting runs **7 to 9 hours late**, so it is only a safety net. Running more than once a day is safe: orders have fixed ids, state is saved, and each run's report is appended to the day's file.
+3. `refresh.yml` refreshes prices on the dashboard and phone app about every 15 minutes during market hours (read-only).
+
+An episode published after the close cannot be filled until the next open with market orders; same-day fills after the close would need extended-hours orders (see UNSURES.md #3).
+
+Each run: runs the tests, runs `run_daily.sh`, saves new signals and the activity log to the repo, publishes the dashboard and app, and uploads `reports/` as a build artifact. The runner keeps no database: order state is rebuilt from Alpaca using the client_order_ids, and benchmark prices are re-derived from market data.
+
+## Working documents
+
+- [`TODO.md`](TODO.md): what is next, what is blocked on the owner, what must happen before any real money.
+- [`UNSURES.md`](UNSURES.md): open questions and how we could answer them.
+- [`SECURITY.md`](SECURITY.md): emergency stop, current protections, what the owner must set up (two-factor login etc.), known gaps, and the checklist for real-money trading.

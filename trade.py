@@ -11,6 +11,8 @@ from __future__ import annotations
 import argparse
 import csv
 
+import safety
+
 from common import (REPORTS, add_trading_days, assert_paper, connect_alpaca, current_session, db,
                     entry_coid, fetch_order, load_rules, next_trading_day, save_order)
 import datetime as dt
@@ -146,8 +148,15 @@ def plan_entries(con, rules, tc) -> list[dict]:
 def place(con, tc, plan) -> None:
     from alpaca.trading.enums import OrderSide, TimeInForce
     from alpaca.trading.requests import MarketOrderRequest
+    gross_open = sum(float(l["amt"]) for l in open_lots(con))
+    run_total = 0.0
     for r in plan:
         if r["action"] != "BUY":
+            continue
+        refused = safety.check_buy(r["symbol"], float(r["notional"]), run_total, gross_open)
+        if refused:                                   # hard limits, independent of rules.yaml
+            r.update(action="BLOCKED", note=f"blocked by safety limit: {refused}")
+            print(f"  BLOCKED {r['symbol']}: {refused}")
             continue
         o = fetch_order(tc, r["client_order_id"])  # last-second idempotency check
         if o is None:
@@ -155,6 +164,7 @@ def place(con, tc, plan) -> None:
                                                    side=OrderSide.BUY, time_in_force=TimeInForce.DAY,
                                                    client_order_id=r["client_order_id"]))
         save_order(con, o, r["mention_id"], "entry")
+        run_total += float(r["notional"])
         r["note"] = f"submitted, status {o.status.value}"
     con.commit()
 

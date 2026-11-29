@@ -1,0 +1,11 @@
+# Weekly pull requests when a pinned action or dependency has a newer version or a security fix.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly

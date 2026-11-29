@@ -1,0 +1,49 @@
+# To-do list
+
+Living list. Keep it short and current: move finished items to "Done", add the date. Owner = who has to act.
+Last updated 2026-11-29.
+
+## Next up (test period: 2026-11-27 to about 2026-12-28)
+
+| # | Item | Owner | Notes |
+|---|---|---|---|
+| 1 | Check Monday 2026-11-30: did the 9:35 ET trigger start the daily run on time? Did `SMH` fill? Is the SPY order gone? | Claude | New precise triggers replace GitHub's late cron (see UNSURES #1, #2). |
+| 2 | Open the phone app on a real phone and confirm it looks right and installs | Owner | https://tamirgen.github.io/Signal-trader/app/ |
+| 3 | Review `universe.yaml` (19 themes, ~113 tickers): remove anything you don't want to own | Owner | Drafted by Claude, never reviewed by a human. |
+| 4 | Tell us what is wrong with the Table Four 2026-11-20 metadata, then lift the exclusion in `rules.yaml` | Owner | 3 episodes (Micron, AMAT, Intel, Nebius, CoreWeave...) are being ignored. |
+| 5 | Turn on 2-step login on GitHub, Alpaca, Anthropic, Deepgram (steps in SECURITY.md) | Owner | 10 minutes. Do this first, before anything else on the security list. |
+| 6 | Failure alerts: a phone/email message when a run fails or no run happened by 10:00 ET | Claude | Today failures are only visible if someone looks. |
+| 7 | Verify extracted quotes against the transcript and flag ones that don't appear | Claude | Quotes are currently model output, unchecked. |
+| 8 | More tests for the paths never run live: exits, partial fills, rejected orders, daylight-saving change | Claude | Exits first happen ~2027-02-25. |
+| 9 | Weekly check of the shadow account: does the "strength" rating predict anything? | Claude | High-strength ideas did worse than low so far. |
+| 10 | `activity/latest.json` appears after the next daily run; confirm the dashboard "Today" panel shows | Claude | Known gap until then. |
+
+## Before any real-money trading (hard blockers; full list in SECURITY.md)
+
+Nothing here is built or enabled. The system is paper-only by design and stays that way until the owner decides otherwise.
+
+- [ ] Written go/no-go criteria: what result over what period justifies real money? (UNSURES #12)
+- [ ] Make the dashboard and phone app private (login required). Today they are public.
+- [ ] Separate live credentials in a protected GitHub Environment that needs the owner's approval for every run.
+- [ ] Live trading path written, reviewed by an independent reviewer, and tested on paper first.
+- [ ] Alerts, a one-click kill switch, a daily reconciliation of our records against the broker, and limits sized for the real amount.
+- [ ] Tax, residency and account-type questions answered (UNSURES #11).
+- [ ] Move automatic data commits off the `main` branch so `main` can require reviews.
+
+## Later / ideas
+
+- Fairer benchmark (adjust for risk, e.g. beta, or sector-matched), not just the S&P 500.
+- News headlines as a second source of world events, not only podcasts.
+- Extended-hours (pre-market / after-hours) orders for same-day fills of after-close signals (UNSURES #3).
+- Stop-loss or "thesis broken" exit rules; drawdown circuit breaker.
+- Full dependency lock with hashes; SIP data feed instead of IEX.
+- Weekly written summary of the test.
+
+## Done
+
+- 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
+- 2026-11-29: Precise scheduled triggers at 9:35 ET and 3:07 PM ET (start the daily run on weekdays), with GitHub's cron kept as a fallback.
+- 2026-11-29: Security hardening round 1: hard order limits in code, pinned GitHub Actions and dependencies, least-privilege workflow permissions, weekly update checks, security policy tests.
+- 2026-11-29: Phone web app with 15-minute price refresh.
+- 2026-11-27: First paper orders placed (six $500 positions).
+- 2026-11-26: Core pipeline, tests, dashboard, theme logic, shadow account, dollar-matched S&P benchmark.
