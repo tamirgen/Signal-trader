@@ -50,6 +50,24 @@ class Build(unittest.TestCase):
         self.assertEqual([c["ticker"] for c in d["closed"]], ["AAPL"])
         self.assertEqual([p["ticker"] for p in d["positions"]], ["QQQ"])
 
+    def test_finished_positions_are_compared_with_the_same_dollars_in_the_sp500(self):
+        rows = [row("AAPL", 100, 5, 120, status="closed", spy=(600.0, 612.0)),      # +20% vs S&P +2%
+                row("NVDA", 100, 5, 90, status="closed", spy=(600.0, 612.0)),       # -10% vs S&P +2%
+                row("QQQ", 100, 5, 101)]
+        d = app_data.build(rows, {"QQQ": {"last": 101, "prev": 100}}, "2027-03-01", "t", False)
+        f = d["finished"]
+        self.assertEqual(f["positions"], 2)
+        self.assertAlmostEqual(f["pnl"], 5 * 20 + 5 * -10)
+        self.assertAlmostEqual(f["spy_pnl"], 1000 * 0.02)
+        self.assertAlmostEqual(f["diff"], 50 - 20)
+        self.assertEqual(f["beat_spy"], 1)
+        self.assertEqual(d["next_exit"], d["positions"][0]["planned_exit"])      # only QQQ is still running
+
+    def test_no_finished_summary_until_a_position_finishes(self):
+        d = app_data.build([row("QQQ", 100, 5, 101)], {"QQQ": {"last": 101, "prev": 100}}, "2026-12-01", "t", True)
+        self.assertIsNone(d["finished"])
+        self.assertTrue(d["next_exit"])
+
     def test_nothing_held_yet(self):
         d = app_data.build([{"ticker": "AAPL", "status": "not placed"}], {}, "2026-11-27", "t", True)
         self.assertEqual((d["positions"], d["summary"]), ([], None))

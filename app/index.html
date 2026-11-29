@@ -142,11 +142,18 @@ function render() {
   }
   const list = [...data.positions].sort(sorters[sort]);
   const sortBtn = (k, label) => `<button type="button" data-s="${k}" aria-pressed="${sort === k}">${label}</button>`;
+  const f = data.finished;
+  const finished = f ? `<h2>60-day result</h2><div class="hero" style="padding:14px 18px"><div class="stats" style="margin-top:0;padding-top:0;border-top:0">
+      <div class="stat"><span>Finished</span><b>${f.positions} position${f.positions === 1 ? "" : "s"}</b><small>beat the S&amp;P: ${f.beat_spy} of ${f.positions}</small></div>
+      <div class="stat"><span>Profit</span><b class="${tone(f.pnl)}">${usd(f.pnl, true)}</b><small>${pct(f.pnl_pct)}</small></div>
+      <div class="stat"><span>Same $ in S&amp;P</span><b class="${tone(f.spy_pnl)}">${usd(f.spy_pnl, true)}</b><small>${pct(f.spy_pct)}</small></div>
+      <div class="stat"><span>vs S&amp;P</span><b class="${tone(f.diff)}">${usd(f.diff, true)}</b><small>${f.diff >= 0 ? "ahead" : "behind"}</small></div></div></div>`
+    : `<h2>60-day result</h2><div class="empty">No position has finished its 60 trading days yet.${data.next_exit ? " The first finishes about " + esc(data.next_exit) + "." : ""}</div>`;
   const closed = (data.closed || []).map((c) => `<li><div class="row" style="cursor:default"><div><div class="t">${esc(c.ticker)}</div><div class="n">${esc(c.entry_date)} → ${esc(c.exit_date || "")}</div></div>
       <div class="r"><span class="pill ${cls(c.pnl)}">${usd(c.pnl, true)} · ${pct(c.pnl_pct)}</span></div></div></li>`).join("");
   main.innerHTML = hero(data.summary) +
     `<div class="sorts">${sortBtn("value", "Biggest")}${sortBtn("pnl", "Profit $")}${sortBtn("pct", "Profit %")}${sortBtn("day", "Today")}</div>` +
-    `<ul>${list.map(rowHtml).join("")}</ul>` +
+    `<ul>${list.map(rowHtml).join("")}</ul>` + finished +
     (closed ? `<h2>Sold</h2><ul>${closed}</ul>` : "");
 }
 

@@ -13,6 +13,7 @@ from collections import defaultdict
 
 from portfolio import chart_svg
 import portfolio
+from common import add_trading_days
 from common import now_et as common_now
 from common import ROOT, REPORTS, connect_alpaca, db, latest_prices, load_rules, record_benchmarks
 
@@ -201,6 +202,25 @@ def theme_ideas_html(con, mode: str, limit: int = 14) -> str:
             f'<th>Effect</th><th>Picks</th></tr></thead><tbody>{"".join(out)}</tbody></table></div>')
 
 
+def finished_html(rows) -> str:
+    """The result the test is really about: positions that completed their 60 trading days, vs the S&P 500."""
+    done = [r for r in rows if r.get("status") == "closed"]
+    running = [r for r in rows if r.get("status") == "open" and r.get("entry_date")]
+    s = portfolio.summary(done)
+    if not s:
+        nxt = min((add_trading_days(dt.date.fromisoformat(r["entry_date"]), r["hold_days"]) for r in running), default=None)
+        return ('<div class="card empty">No position has finished its 60 trading days yet. '
+                f'{len(running)} running{f"; the first finishes about {nxt}" if nxt else ""}.</div>')
+    beat = sum(1 for r in done if r.get("alpha") is not None and r["alpha"] > 0)
+    sign = lambda v: "pos" if v > 0 else "neg" if v < 0 else ""  # noqa: E731
+    return '<div class="tiles">' + "".join([
+        tile("Finished positions", f"{s['positions']} · beat the S&P in {beat}"),
+        tile("Profit", f"{money(s['pnl'])} ({pct(s['ret'])})", sign(s["pnl"])),
+        tile("Same $ in the S&P 500", f"{money(s['spy_pnl'])} ({pct(s['spy_ret'])})", sign(s["spy_pnl"])),
+        tile("Ahead of / behind S&P", f"{money(s['diff'])} ({pct(s['excess_ret'])})", sign(s["diff"])),
+    ]) + "</div>"
+
+
 def portfolio_html(summary, points) -> str:
     if not summary:
         return '<div class="card empty">Starts with the first fills. Every dollar we invest is matched with the same dollars in SPY.</div>'
@@ -320,6 +340,7 @@ footer {{ font-size:12px; color:var(--mute); margin-top:32px; }}
 <header><h1>Signal Trader</h1><span class="badge">Paper account · updated {esc(stamp)} · <a href="app/">Phone view</a></span></header>
 {warn}{sources_html(activity)}
 <h2>Portfolio vs the S&amp;P 500 · same dollars, same days</h2>{portfolio_html(*(portfolio_data or (None, [])))}
+<h2>Finished positions · the 60-day result vs the S&amp;P 500</h2>{finished_html(rows)}
 <div class="tiles">{tiles}</div>
 <h2>Today {('· ' + today) if today else ''}</h2>{activity_html(activity)}
 <h2>Positions</h2>{table(rows, pos_cols)}

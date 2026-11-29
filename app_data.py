@@ -59,8 +59,16 @@ def build(rows: list[dict], quotes: dict, today: str, updated_at: str, market_op
     positions.sort(key=lambda p: -p["value"])
 
     summ = portfolio_summary([r for r in rows if r.get("status") == "open"])
+    done = portfolio_summary([r for r in rows if r.get("status") == "closed"])
+    next_exit = min((p["planned_exit"] for p in positions), default=None)
     out = {"updated_at": updated_at, "market_open": market_open, "positions": positions, "closed": closed,
-           "summary": None}
+           "summary": None, "next_exit": next_exit,
+           "finished": None if not done else {
+               "positions": done["positions"], "pnl": done["pnl"], "pnl_pct": done["ret"], "spy_pnl": done["spy_pnl"],
+               "spy_pct": done["spy_ret"], "diff": done["diff"], "diff_pct": done["excess_ret"],
+               "beat_spy": sum(1 for r in rows if r.get("status") == "closed" and r.get("ret") is not None
+                               and r.get("spy_mark_px") and r.get("spy_entry_px")
+                               and r["ret"] > r["spy_mark_px"] / r["spy_entry_px"] - 1)}}
     if summ and positions:
         day = sum(p["day_pnl"] for p in positions)
         base = sum(p["value"] - p["day_pnl"] for p in positions)

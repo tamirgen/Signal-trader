@@ -23,13 +23,18 @@ Last updated 2026-11-29.
 
 Nothing here is built or enabled. The system is paper-only by design and stays that way until the owner decides otherwise.
 
-- [ ] Written go/no-go criteria: what result over what period justifies real money? (UNSURES #12)
+- [ ] Written go/no-go numbers on top of the owner's success measure (60-day profit vs the S&P 500): how much better, over how many positions, what loss is tolerable? (UNSURES #12)
 - [ ] Make the dashboard and phone app private (login required). Today they are public.
 - [ ] Separate live credentials in a protected GitHub Environment that needs the owner's approval for every run.
 - [ ] Live trading path written, reviewed by an independent reviewer, and tested on paper first.
 - [ ] Alerts, a one-click kill switch, a daily reconciliation of our records against the broker, and limits sized for the real amount.
 - [ ] Tax, residency and account-type questions answered (UNSURES #11).
 - [ ] Move automatic data commits off the `main` branch so `main` can require reviews.
+
+## Milestones
+
+- 2026-12-11: two-week review (scheduled). 2026-12-28: one-month review (scheduled).
+- **~2027-02-25 to 2027-03-01: the first 60-day results** (first six positions finish; later buys finish later). A scorecard review is scheduled for 2027-03-01.
 
 ## Later / ideas
 
@@ -45,6 +50,6 @@ Nothing here is built or enabled. The system is paper-only by design and stays t
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
 - 2026-11-29: Interim precise starts (9:35 ET and 3:07 PM ET weekdays) via the Claude working session, GitHub's cron kept as a fallback. Separate unattended Claude sessions were tried and do not work (no repo access).
 - 2026-11-29: Security hardening round 1: hard order limits in code, pinned GitHub Actions and dependencies, least-privilege workflow permissions, weekly update checks, security policy tests.
-- 2026-11-29: Phone web app with 15-minute price refresh.
+- 2026-11-29: Phone web app with 15-minute price refresh; "60-day result" scorecard (finished positions vs the same dollars in the S&P 500) on the dashboard and the app.
 - 2026-11-27: First paper orders placed (six $500 positions).
 - 2026-11-26: Core pipeline, tests, dashboard, theme logic, shadow account, dollar-matched S&P benchmark.

@@ -50,6 +50,7 @@ This project only ever trades Alpaca's **paper account** (simulated money). It c
 
 The system runs unattended for about one month (from 2026-11-27) as a test of the tool: how its stock calls, theme ideas and double-down rule perform against the S&P 500.
 
+- **The result that matters (set by the owner, 2026-11-29):** what each position has made **after its 60 trading days**, in dollars and percent, compared with the same dollars simply invested in the S&P 500 on the same day. The dashboard's "Finished positions" section and the phone app's "60-day result" card show exactly that. The first six positions (bought 2026-11-27) finish about 2027-02-25; later buys finish later, so the result arrives in batches.
 - **Every position is held 60 trading days**, whatever horizon the speaker gave (`horizons:` in `rules.yaml`), so the whole portfolio is one clean test. Most positions will still be open after a month, so month-end results are unrealized, measured from each entry.
 - **Benchmark: the same dollars in the S&P 500.** For every entry, the same dollars are hypothetically put into SPY at the same fill time and sold when we sell. Six $500 buys on one day are compared with $3,000 of SPY bought that day. The dashboard shows both in dollars, the difference, and a line chart of cumulative profit and loss.
 
