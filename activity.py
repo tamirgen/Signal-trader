@@ -142,6 +142,7 @@ def main():
     (REPORTS / "activity.json").write_text(json.dumps(a, indent=1, default=str))
     ACTIVITY.mkdir(exist_ok=True)
     append_report(ACTIVITY / f"{a['date']}.md", md)
+    (ACTIVITY / "latest.json").write_text(json.dumps(a, indent=1, default=str))
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             f.write(md)

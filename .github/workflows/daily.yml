@@ -47,7 +47,7 @@ jobs:
             git commit -m "Daily update $(TZ=America/New_York date +%F)"
             git pull --rebase origin main && git push origin HEAD:main
           fi
-      - run: mkdir -p site && cp reports/report.html site/index.html
+      - run: ./build_site.sh
         if: always()
       - uses: actions/upload-artifact@v4
         if: always()
@@ -64,6 +64,9 @@ jobs:
     needs: run
     if: always()
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write

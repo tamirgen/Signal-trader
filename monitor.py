@@ -13,6 +13,7 @@ from collections import defaultdict
 
 from portfolio import chart_svg
 import portfolio
+from common import now_et as common_now
 from common import ROOT, REPORTS, connect_alpaca, db, latest_prices, load_rules, record_benchmarks
 
 
@@ -31,7 +32,8 @@ def build_rows(con, marks: dict[str, float]) -> list[dict]:
                ORDER BY e.date, s.ticker"""):
         r = {"episode": s["episode_id"], "date": s["ep_date"], "podcast": s["podcast"], "source": s["source"],
              "speaker": s["speaker"], "ticker": s["ticker"], "confidence": s["confidence"],
-             "hold_days": s["hold_days"], "status": "not placed", "book": s["book"], "theme": s["theme"]}
+             "hold_days": s["hold_days"], "status": "not placed", "book": s["book"], "theme": s["theme"],
+             "reasoning": s["reasoning"]}
         if s["entry_px"]:
             closed = s["exit_px"] is not None
             mark = s["exit_px"] if closed else marks.get(s["ticker"])
@@ -315,7 +317,7 @@ th {{ font-size:12px; color:var(--mute); font-weight:600; }} tr:last-child td {{
 .num {{ text-align:right; }} .pos {{ color:var(--pos); }} .neg {{ color:var(--neg); }} .empty {{ color:var(--mute); text-align:center; }}
 footer {{ font-size:12px; color:var(--mute); margin-top:32px; }}
 </style></head><body><main>
-<header><h1>Signal Trader</h1><span class="badge">Paper account · updated {esc(stamp)}</span></header>
+<header><h1>Signal Trader</h1><span class="badge">Paper account · updated {esc(stamp)} · <a href="app/">Phone view</a></span></header>
 {warn}{sources_html(activity)}
 <h2>Portfolio vs the S&amp;P 500 · same dollars, same days</h2>{portfolio_html(*(portfolio_data or (None, [])))}
 <div class="tiles">{tiles}</div>
@@ -341,10 +343,22 @@ def write_csv(path, rows, cols):
 def main():
     rules, con = load_rules(), db()
     tc = connect_alpaca(con)
-    marks = {}
+    marks, quotes, names, market_open = {}, {}, {}, None
     if tc is not None:
         record_benchmarks(con, rules)
-        marks = {p.symbol: float(p.current_price) for p in tc.get_all_positions()}
+        positions = tc.get_all_positions()
+        marks = {p.symbol: float(p.current_price) for p in positions}
+        quotes = {p.symbol: {"last": float(p.current_price),
+                             "prev": float(p.lastday_price) if p.lastday_price else None} for p in positions}
+        try:
+            market_open = bool(tc.get_clock().is_open)
+        except Exception:
+            pass
+        for sym in quotes:  # company names for the mobile app
+            try:
+                names[sym] = tc.get_asset(sym).name
+            except Exception:
+                pass
         held = {r["ticker"] for r in con.execute(
             "SELECT s.ticker FROM signals s JOIN orders o ON o.mention_id = s.mention_id AND o.role = 'entry' "
             "AND o.filled_at IS NOT NULL")}
@@ -373,6 +387,11 @@ def main():
         ps = portfolio_data[0]
         print(f"  portfolio: invested ${ps['invested']:,.0f}, P&L ${ps['pnl']:+,.2f} ({ps['ret']:+.2%}); "
               f"same $ in SPY ${ps['spy_pnl']:+,.2f} ({ps['spy_ret']:+.2%}); difference ${ps['diff']:+,.2f}")
+    from app_data import build as build_app_data
+    app = build_app_data(rows, quotes, common_now().date().isoformat(), dt.datetime.now(dt.timezone.utc).isoformat(),
+                         market_open, names, rules["benchmark"]["symbol"])
+    REPORTS.mkdir(exist_ok=True)
+    (REPORTS / "app_data.json").write_text(json.dumps(app))
     shadow_on = bool((rules.get("shadow") or {}).get("enabled"))
     shadow_data = None
     if shadow_on and tc is not None:
@@ -398,10 +417,13 @@ def main():
                 shadow_data = ([], [])
         except Exception as exc:  # the dashboard must still build if price data is unavailable
             print(f"shadow account skipped: {type(exc).__name__}: {str(exc)[:200]}")
-    try:
-        activity = json.loads((REPORTS / "activity.json").read_text())
-    except FileNotFoundError:
-        activity = None
+    activity = None
+    for path in (REPORTS / "activity.json", ROOT / "activity" / "latest.json"):  # the refresh job has only the latter
+        try:
+            activity = json.loads(path.read_text())
+            break
+        except FileNotFoundError:
+            continue
     (REPORTS / "report.html").write_text(render(rows, board, n_skipped, tc is not None, con, activity, shadow_data, shadow_on, portfolio_data))
     print(f"wrote {REPORTS / 'report.html'}, signals.csv, leaderboard.csv "
           f"({sum('ret' in r for r in rows)} signals with prices)")

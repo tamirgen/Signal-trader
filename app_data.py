@@ -1,0 +1,72 @@
+"""Data for the mobile app (app/index.html): a compact snapshot of what we hold and how it is doing.
+
+Written to reports/app_data.json by monitor.py and published as app/data.json. Positions are grouped by ticker
+(a top-up is part of the same position), like a brokerage app shows them.
+"""
+from __future__ import annotations
+
+import datetime as dt
+
+from common import add_trading_days
+from portfolio import summary as portfolio_summary
+
+
+def _lot_day_base(lot: dict, prev_close: float | None, today: str) -> float | None:
+    """Price today's change is measured from: the previous close, or our entry price if we bought today."""
+    return lot["entry_px"] if lot["entry_date"] >= today else prev_close
+
+
+def build(rows: list[dict], quotes: dict, today: str, updated_at: str, market_open: bool | None,
+          names: dict | None = None, spy_symbol: str = "SPY") -> dict:
+    """rows: monitor.build_rows output. quotes: {symbol: {"last": float, "prev": float | None}}."""
+    names = names or {}
+    held, closed = {}, []
+    for r in rows:
+        if "entry_px" not in r or "mark_px" not in r or not r.get("mark_px"):
+            continue
+        lot = {k: r.get(k) for k in ("entry_px", "qty", "mark_px", "entry_date", "exit_date", "hold_days",
+                                     "spy_entry_px", "spy_qty", "spy_mark_px", "reasoning", "podcast", "book", "theme")}
+        if r["status"] == "closed":
+            closed.append({"ticker": r["ticker"], "name": names.get(r["ticker"], ""), "entry_date": r["entry_date"],
+                           "exit_date": r.get("exit_date"), "pnl": r["pnl"], "pnl_pct": r["ret"]})
+            continue
+        held.setdefault(r["ticker"], []).append(lot)
+
+    positions = []
+    for sym, lots in held.items():
+        q = quotes.get(sym) or {}
+        last = q.get("last") or lots[-1]["mark_px"]
+        qty = sum(l["qty"] for l in lots)
+        cost = sum(l["qty"] * l["entry_px"] for l in lots)
+        bases = [(_lot_day_base(l, q.get("prev"), today), l["qty"]) for l in lots]
+        day_pnl = sum(qn * (last - b) for b, qn in bases if b)
+        day_base_value = sum(qn * b for b, qn in bases if b)
+        spy_cost = sum((l["spy_qty"] or 0) * (l["spy_entry_px"] or 0) for l in lots)
+        spy_val = sum((l["spy_qty"] or 0) * (l["spy_mark_px"] or 0) for l in lots)
+        first = min(l["entry_date"] for l in lots)
+        why = lots[0].get("reasoning") or ""
+        positions.append({
+            "ticker": sym, "name": names.get(sym, ""), "qty": qty, "avg_cost": cost / qty, "last": last,
+            "value": qty * last, "invested": cost, "pnl": qty * last - cost, "pnl_pct": qty * last / cost - 1,
+            "day_pnl": day_pnl, "day_pct": (day_pnl / day_base_value) if day_base_value else None,
+            "spy_pct": (spy_val / spy_cost - 1) if spy_cost else None,
+            "alpha_pct": ((qty * last / cost - 1) - (spy_val / spy_cost - 1)) if spy_cost else None,
+            "entry_date": first, "planned_exit": add_trading_days(dt.date.fromisoformat(first), lots[0]["hold_days"]).isoformat(),
+            "sources": sorted({l["podcast"] for l in lots if l["podcast"]}),
+            "kind": "Theme idea" if lots[0]["book"] == "theme" else "Stock call",
+            "theme": (lots[0].get("theme") or "").replace("_", " "), "why": why[:400],
+            "lots": len(lots)})
+    positions.sort(key=lambda p: -p["value"])
+
+    summ = portfolio_summary([r for r in rows if r.get("status") == "open"])
+    out = {"updated_at": updated_at, "market_open": market_open, "positions": positions, "closed": closed,
+           "summary": None}
+    if summ and positions:
+        day = sum(p["day_pnl"] for p in positions)
+        base = sum(p["value"] - p["day_pnl"] for p in positions)
+        out["summary"] = {
+            "invested": summ["invested"], "value": summ["value"], "pnl": summ["pnl"], "pnl_pct": summ["ret"],
+            "day_pnl": day, "day_pct": day / base if base else None,
+            "spy_pnl": summ["spy_pnl"], "spy_pct": summ["spy_ret"], "diff": summ["diff"],
+            "diff_pct": summ["excess_ret"], "positions": len(positions)}
+    return out

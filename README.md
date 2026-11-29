@@ -14,6 +14,15 @@ Watches finance podcasts, YouTube channels and Fed press conferences for new epi
 
 Nothing here is done by hand. Each morning GitHub runs the code in this repo (no person or AI chat is involved), and the code places the orders in your Alpaca paper account.
 
+## Phone app
+
+**https://tamirgen.github.io/Signal-trader/app/** is a simple brokerage-style page for your phone: a summary on top (total return, invested, value now, today's change, vs the S&P 500) and one row per position with its value and profit in dollars and percent. Tap a row for shares, average cost, last price, dates and the reason we bought. Sort by size, profit or today's move.
+
+- **Install it:** iPhone: open the link in Safari, tap Share, then **Add to Home Screen**. Android: open it in Chrome, tap the menu (three dots), then **Install app** / **Add to Home screen**. It then opens full-screen like an app.
+- **Freshness:** `.github/workflows/refresh.yml` refreshes prices about every 15 minutes while the market is open (best-effort; GitHub sometimes skips a run). The page shows "Updated N min ago" and has a Refresh button. It is not a live tick-by-tick feed.
+- **Read-only and paper only:** it shows the paper account and cannot place orders. Your Alpaca keys never reach the phone: the page only reads a JSON file that the workflow publishes.
+- **Public link:** like the dashboard, anyone with the address can see these (paper) positions. Make the repo private if you don't want that (GitHub Pages on private repos needs a paid plan).
+
 ## Daily pipeline (`run_daily.sh`, run by GitHub Actions every morning)
 
 1. `fetch.py`: checks each source in `sources.yaml` and the `inbox/` folder for new episodes, gets the transcript, has Claude extract the signals, and appends them to `signals.json`.
