@@ -7,7 +7,8 @@ Last updated 2026-11-29.
 
 | # | Item | Owner | Notes |
 |---|---|---|---|
-| 1 | Check Monday 2026-11-30: did the 9:35 ET trigger start the daily run on time? Did `SMH` fill? Is the SPY order gone? | Claude | New precise triggers replace GitHub's late cron (see UNSURES #1, #2). |
+| 1 | Check Monday 2026-11-30: did the 9:35 ET start fire and run on time? Did `SMH` fill? Is the SPY order gone? | Claude | Interim starts run through the Claude working session (UNSURES #1). |
+| 1b | Set up the durable on-time start with a free external scheduler (SETUP.md section 5, about 15 minutes) | Owner | The interim start stops working if the Claude session ends. |
 | 2 | Open the phone app on a real phone and confirm it looks right and installs | Owner | https://tamirgen.github.io/Signal-trader/app/ |
 | 3 | Review `universe.yaml` (19 themes, ~113 tickers): remove anything you don't want to own | Owner | Drafted by Claude, never reviewed by a human. |
 | 4 | Tell us what is wrong with the Table Four 2026-11-20 metadata, then lift the exclusion in `rules.yaml` | Owner | 3 episodes (Micron, AMAT, Intel, Nebius, CoreWeave...) are being ignored. |
@@ -42,7 +43,7 @@ Nothing here is built or enabled. The system is paper-only by design and stays t
 ## Done
 
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
-- 2026-11-29: Precise scheduled triggers at 9:35 ET and 3:07 PM ET (start the daily run on weekdays), with GitHub's cron kept as a fallback.
+- 2026-11-29: Interim precise starts (9:35 ET and 3:07 PM ET weekdays) via the Claude working session, GitHub's cron kept as a fallback. Separate unattended Claude sessions were tried and do not work (no repo access).
 - 2026-11-29: Security hardening round 1: hard order limits in code, pinned GitHub Actions and dependencies, least-privilege workflow permissions, weekly update checks, security policy tests.
 - 2026-11-29: Phone web app with 15-minute price refresh.
 - 2026-11-27: First paper orders placed (six $500 positions).

@@ -11,7 +11,7 @@ Last updated 2026-11-29.
 2. Actions tab, choose **daily** / **refresh**, menu (three dots), **Disable workflow**.
 3. Alpaca (paper view): cancel open orders, or "Close all positions".
 4. If a key might have leaked: regenerate the Alpaca key and update the GitHub secret; delete the leaked key at its provider.
-5. The two scheduled triggers (9:35 ET, 3:07 PM ET) can be paused in the Claude app under Scheduled tasks; ask Claude to disable them.
+5. The two interim scheduled starts (9:35 ET, 3:07 PM ET) can be paused in the Claude app under Scheduled tasks, or ask Claude to disable them. If you set up the external scheduler, pause its jobs there too.
 
 ## 2. What protects the system now (built, tested)
 
@@ -44,7 +44,7 @@ These are settings on websites; Claude cannot do them for you. Do them in this o
 
 - **The dashboard and phone app are public.** Anyone with the link can see (paper) positions and our reasons for each trade. There is no login. Acceptable for paper money; **not acceptable for real money**.
 - **Automatic commits go straight to `main`** (signals, state, activity), so `main` cannot yet require reviews. Fix: write bot commits to a separate data branch.
-- **Scheduled triggers use an Anthropic-hosted session** that can start our workflows. Fine for paper; for real money use a dedicated, narrowly scoped credential instead.
+- **Who can start the workflows:** the Claude working session (it can run any workflow, including placing paper orders) and, once set up, an external scheduler holding a token limited to this repo's Actions. Fine for paper. For real money, only the scheduler's narrow token (or GitHub's own scheduler) should be able to start a live run, and live runs must still need the owner's approval.
 - **LLM prompt injection**: transcripts are untrusted text that influences trades. The limits above cap the damage; stock-call tickers are not restricted to an approved list.
 - Quotes and speaker names from the AI are not verified against the transcript yet (TODO #7).
 - No alerting if a run fails or is skipped (TODO #6).

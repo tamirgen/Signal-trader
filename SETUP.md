@@ -73,3 +73,28 @@ On the secrets page, click the pencil icon next to a secret to replace its value
 ## Optional: adding anything that isn't a podcast
 
 Earnings calls, filings and letters have no feed. Save the transcript as a `.txt` or `.pdf` and upload it to the `inbox/` folder in the repo (**Add file → Upload files** on GitHub). The next daily run processes it and moves it to `inbox/processed/`. See `inbox/README.md` for the optional header lines (name, date, source).
+
+---
+
+## 5. Start the daily run on time (recommended; optional but it fixes the late-start problem)
+
+GitHub's own scheduler has been starting our runs 7 to 9 hours late, which pushes every order to the next day's open. A free outside scheduler can call GitHub at exact times instead. The risk to understand: you give that service a **token** that can start workflows in this one repo, so keep it narrow.
+
+**A. Create the token** (GitHub, profile menu, Settings, Developer settings, Personal access tokens, **Fine-grained tokens**, Generate new token)
+1. Name: `signal-trader-scheduler`. Expiration: 90 days (put a reminder in your calendar; when it expires, make a new one and replace it below).
+2. Repository access: **Only select repositories**, choose `Signal-trader`.
+3. Permissions, Repository permissions: **Actions: Read and write**. Leave everything else at "No access" (Metadata read-only is added automatically).
+4. Generate, then **copy the token now**; GitHub shows it once.
+
+**B. Create the schedule at cron-job.org** (free account; turn on its two-factor login)
+Create two cron jobs with these settings (identical except the time):
+- **URL:** `https://api.github.com/repos/tamirgen/Signal-trader/actions/workflows/daily.yml/dispatches`
+- **Request method:** POST
+- **Request body:** `{"ref":"main"}`
+- **Headers:** `Authorization: Bearer <your token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
+- **Schedule:** Monday to Friday, time zone **America/New_York**, one job at **09:35** and one at **15:07**.
+- Success looks like HTTP status **204**. Turn on failure notifications to your email.
+
+**C. Test:** run one job manually from cron-job.org, then open the repo's Actions tab: a new `daily` run should start within seconds. (On a weekend or holiday the run just fetches episodes and does not trade.)
+
+Never paste the token into a chat. If it leaks, delete it in GitHub and make a new one.

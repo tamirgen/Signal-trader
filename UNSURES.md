@@ -5,8 +5,7 @@ Last updated 2026-11-29.
 
 | # | Question | Why it matters | How to find out |
 |---|---|---|---|
-| 1 | **Why does GitHub's scheduler start our runs 7 to 9 hours late?** | Orders go in after the close and fill the next morning. | We can't see inside GitHub. GitHub documents scheduled runs as best-effort and delayed under load; our cron lines and workflow are correct. We now use precise triggers instead; Monday shows whether the fallback cron still runs late (and `refresh.yml`'s 15-minute cron, never observed yet). |
-| 2 | Do the Claude-scheduled triggers work reliably and unattended (new session, GitHub access, no approval prompt)? | They are now the main way runs start on time. | Test fire on 2026-11-29 plus Monday's two real fires. If they fail: a free Cloudflare Worker cron or cron-job.org calling GitHub's API (needs a narrowly scoped token). |
+| 1 | **Why does GitHub's scheduler start our runs 7 to 9 hours late?** | Orders go in after the close and fill the next morning. | We can't see inside GitHub. GitHub documents scheduled runs as best-effort and delayed under load; our cron lines and workflow are correct. We now start runs ourselves at exact times (interim, see TODO 1b); Monday shows whether the fallback cron still runs late (and `refresh.yml`'s 15-minute cron, never observed yet). |
 | 3 | Can Alpaca fill our kind of order outside regular hours (pre-market, after-hours, overnight)? Are dollar-amount (fractional) orders allowed there, or only whole-share limit orders? | It would allow same-day fills of episodes published after the close. | Read Alpaca's current docs and test with one tiny paper order. Likely cost: wider spreads, thin trading, more complexity. |
 | 4 | Is "two different shows" really two independent sources? | Two shows can repeat the same news; double-down would then reward one story. | Review the double-downs that actually happen; consider counting by underlying event or by speaker. |
 | 5 | Does the "strength" rating mean anything? | We filter and size on it. So far high-strength ideas did worse than low. | Shadow account, weekly; needs many more ideas. |
@@ -22,4 +21,4 @@ Last updated 2026-11-29.
 
 ## Resolved
 
-- (none yet)
+- **#2 Can separate, unattended Claude-scheduled sessions start our workflow? No.** Tested twice on 2026-11-29: a fresh session has no GitHub access to this repo (HTTP 403) and the tool that attaches it is not available there. Replaced by messages into the working session (interim) and, durably, an external scheduler (SETUP.md section 5).

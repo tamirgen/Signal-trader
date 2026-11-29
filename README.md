@@ -133,9 +133,10 @@ The same data is in `signals.csv` and `leaderboard.csv`.
 
 How the daily run is started, in order of reliability:
 
-1. **Precise triggers (primary).** Two scheduled tasks on the Claude side start the `daily` workflow on weekdays at **9:35 ET** (just after the open, so entries fill the same morning) and **3:07 PM ET** (a catch-up so an episode published during the day can still be traded before the 4 PM close). They use `gh workflow run`, which starts within seconds.
-2. **GitHub's own cron (fallback).** `daily.yml` also has two cron entries (12:17 and 13:07 UTC). GitHub's scheduler is best-effort and has been observed starting runs **7 to 9 hours late**, so it is only a safety net. Running more than once a day is safe: orders have fixed ids, state is saved, and each run's report is appended to the day's file.
-3. `refresh.yml` refreshes prices on the dashboard and phone app about every 15 minutes during market hours (read-only).
+1. **Precise starts (interim).** Two scheduled messages into the Claude working session (weekdays **9:35 ET**, just after the open so entries fill the same morning, and **3:07 PM ET**, a catch-up so an episode published during the day can still be traded before the 4 PM close) make it run `gh workflow run daily.yml`, which starts within seconds. This only works while that session exists. *Tried and failed:* separate unattended Claude sessions, which have no access to this repo.
+2. **Durable precise start (recommended, needs the owner, about 15 minutes):** a free external scheduler calls GitHub's API at the same two times with a narrowly scoped token. Steps in [`SETUP.md`](SETUP.md).
+3. **GitHub's own cron (fallback).** `daily.yml` has two cron entries (12:17 and 13:07 UTC). GitHub's scheduler is best-effort and has been observed starting runs **7 to 9 hours late**. Running more than once a day is safe: orders have fixed ids, state is saved, and each run's report is appended to the day's file.
+4. `refresh.yml` refreshes prices on the dashboard and phone app about every 15 minutes during market hours (read-only).
 
 An episode published after the close cannot be filled until the next open with market orders; same-day fills after the close would need extended-hours orders (see UNSURES.md #3).
 
