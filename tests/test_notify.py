@@ -63,6 +63,31 @@ class Send(unittest.TestCase):
         self.assertNotIn(TOPIC, buf.getvalue())
 
 
+class ServerCheck(unittest.TestCase):
+    def fake(self, body):
+        resp = mock.MagicMock()
+        resp.__enter__.return_value.read.return_value = body.encode()
+        return resp
+
+    def test_message_id_is_read_and_found_on_the_server(self):
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": TOPIC}):
+            with mock.patch("urllib.request.urlopen", return_value=self.fake('{"id":"abc123","event":"message"}')):
+                notify.send("t", "m")
+            self.assertEqual(notify.LAST_ID, "abc123")
+            lines = '{"id":"zzz","event":"message"}\n{"id":"abc123","event":"message"}\n'
+            with mock.patch("urllib.request.urlopen", return_value=self.fake(lines)):
+                self.assertTrue(notify.server_has_message("abc123"))
+            with mock.patch("urllib.request.urlopen", return_value=self.fake('{"id":"zzz"}\n')):
+                self.assertFalse(notify.server_has_message("abc123"))
+            with mock.patch("urllib.request.urlopen", side_effect=OSError("down")):
+                self.assertIsNone(notify.server_has_message("abc123"))
+
+    def test_no_check_without_an_id_or_a_valid_topic(self):
+        self.assertIsNone(notify.server_has_message(None))
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": "short"}):
+            self.assertIsNone(notify.server_has_message("abc"))
+
+
 def buy(sym, note="submitted, status accepted", book="speaker"):
     return {"symbol": sym, "notional": "500", "note": note, "book": book}
 

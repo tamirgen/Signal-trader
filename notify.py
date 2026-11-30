@@ -9,6 +9,7 @@ must never break a trading run, so failures are caught and only printed.
 """
 from __future__ import annotations
 
+import json
 import os
 import re
 import sys
@@ -16,6 +17,7 @@ import urllib.request
 
 TOPIC_RE = re.compile(r"^[A-Za-z0-9_-]{16,64}$")        # long enough that it cannot be guessed
 APP_URL = "https://tamirgen.github.io/Signal-trader/app/"
+LAST_ID: str | None = None          # id the service gave to the last message we sent
 
 
 def topic_problem(topic: str) -> str | None:
@@ -51,19 +53,47 @@ def send(title: str, message: str, *, priority: str = "default", tags: str = "",
         headers["Click"] = click
     try:
         req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"), headers=headers, method="POST")
-        with urllib.request.urlopen(req, timeout=10):
-            pass
-        print("notifications: sent")
+        global LAST_ID
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            raw = resp.read(4000)
+        try:
+            LAST_ID = json.loads(raw).get("id")
+        except Exception:
+            LAST_ID = None
+        print("notifications: sent" + (f" (message id {LAST_ID})" if LAST_ID else ""))
         return True
     except Exception as exc:                      # never print the topic or the URL
         print(f"notifications: failed ({type(exc).__name__})")
         return False
 
 
+def server_has_message(message_id: str | None) -> bool | None:
+    """Ask the push service whether it is holding our last message for the topic. True / False, or None if the
+    check itself could not be made. This separates "we never delivered it" from "your phone is not subscribed"."""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not message_id or topic_problem(topic):
+        return None
+    server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").strip().rstrip("/")
+    try:
+        req = urllib.request.Request(f"{server}/{topic}/json?poll=1&since=10m", headers={"User-Agent": "signal-trader/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            lines = resp.read(200000).decode("utf-8", "ignore").splitlines()
+        return any(json.loads(l).get("id") == message_id for l in lines if l.strip())
+    except Exception as exc:
+        print(f"notifications: server check could not run ({type(exc).__name__})")
+        return None
+
+
 def main() -> None:
     args = sys.argv[1:]
     if args[:1] == ["--test"]:
-        send("Signal Trader test", "If you can read this on your phone, notifications work.", tags="white_check_mark")
+        if send("Signal Trader test", "If you can read this on your phone, notifications work.", tags="white_check_mark"):
+            found = server_has_message(LAST_ID)
+            if found:
+                print("server check: the service is holding the message on your topic. If your phone shows nothing, "
+                      "the phone's app is not subscribed to this exact topic, or notifications are blocked on the phone.")
+            elif found is False:
+                print("server check: the service did NOT keep the message; the problem is on the sending side.")
     elif args[:1] == ["--failure"]:
         url = args[1] if len(args) > 1 else None
         send("Signal Trader: daily run FAILED", "The daily run failed. Tap to see why. No new orders from that run can be assumed.",
