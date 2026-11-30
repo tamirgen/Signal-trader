@@ -41,14 +41,15 @@ Neither changes live trading during the 60-day test.
 | P1 | Record `published_at` and `retrieved_at` for every episode, plus a hash of the transcript (transcript itself kept private, not in this public repo) | Measures the lag from signal to trade and protects against look-ahead; lets us re-check extractions. |
 | P2 | Add random-pick and momentum baselines to the shadow account | Shows whether the signals beat simply picking from the same list. |
 
-## Decision needed from the owner
+## The contest (running from 2026-12-01)
 
-- **Say "go" on the active-vs-passive contest** (DECISIONS.md, 2026-11-30) and confirm: (1) 60 *calendar* days (ends 2027-01-29) or 60 *trading* days (ends 2027-02-24); (2) the proposed risk limits. Then Claude builds: limits and trade-ticket executor, active-vs-S&P tracking and dashboard, switch off automatic rules-based buying (signals become inputs; the shadow account keeps measuring them), and a Day 0 equity snapshot.
+- **Day 0 = Tue 2026-12-01**: the snapshot at the first run after the open records the starting equity and the S&P price. Before that, nothing is traded by hand.
+- Claude manages the portfolio at 9:35 ET and 3:07 PM ET through tickets (see README, "The contest"). Watch it on the dashboard and the phone app; every trade sends a phone alert.
+- Owner: nothing required. You can tighten the limits in `rules.yaml` (`risk:`) at any time, or stop trading by deleting the `LIVE_PAPER` variable.
 
 ## Milestones
 
-- 2026-12-11: two-week review (scheduled). 2026-12-28: one-month review (scheduled).
-- **~2027-02-25 to 2027-03-01: the first 60-day results** (first six positions finish; later buys finish later). A scorecard review is scheduled for 2027-03-01.
+- **Contest checkpoints:** day 14 (2026-12-15), midpoint (2026-12-31), final result **2027-02-01** (window ends at the close Fri 2027-01-29). Reminders are scheduled.
 
 ## Later / ideas
 
@@ -66,6 +67,7 @@ Neither changes live trading during the 60-day test.
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
 - 2026-11-29: Interim precise starts (9:35 ET and 3:07 PM ET weekdays) via the Claude working session, GitHub's cron kept as a fallback. Separate unattended Claude sessions were tried and do not work (no repo access).
 - 2026-11-29: Security hardening round 1: hard order limits in code, pinned GitHub Actions and dependencies, least-privilege workflow permissions, weekly update checks, security policy tests.
+- 2026-11-30: Contest built (risk limits, scorekeeper, ticket executor, dashboard and app view, manager triggers). Automatic buying and exits switched off.
 - 2026-11-30: Phone notifications working (ntfy): an alert when orders are placed and when a daily run fails; confirmed on the owner's phone.
 - 2026-11-30: Phone app: real Refresh and Full dashboard buttons moved to the top, with a status line showing price age and the result of each refresh.
 - 2026-11-29: Phone web app with 15-minute price refresh; "60-day result" scorecard (finished positions vs the same dollars in the S&P 500) on the dashboard and the app.

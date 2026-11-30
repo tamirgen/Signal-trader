@@ -29,6 +29,10 @@ Last updated 2026-11-29.
 | **Audit trail**: every run appends what it did and why to `activity/`; manual actions (like a cancellation) are recorded too; full git history. | `activity.py`, `cancel_orders.py` | `tests/test_activity.py` |
 | **Read-only phone app and dashboard**: they only read a published JSON file; no keys reach a browser. | `app/`, `app_data.py` | `tests/test_app_data.py` |
 
+### The contest's trading path (added 2026-11-30)
+
+Claude now trades the paper account at its own judgment, long and short, with leverage. Controls: every order comes from a **reviewed ticket** committed to the repository (so anyone who can push to the repo can place paper trades: keep the GitHub account protected with two-factor login); every ticket passes `risk.py` (code ceilings the rules file cannot loosen); the paper-only guards are unchanged; a halt stops new risk after a 5% daily or 15% peak loss; all of it is covered by tests. The ticket executor is the only discretionary path. **None of this is approved for real money**: the live checklist below still applies in full, and leverage and shorting would need their own review.
+
 ## 3. What the owner must do (accounts and authentication)
 
 These are settings on websites; Claude cannot do them for you. Do them in this order.

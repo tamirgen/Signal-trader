@@ -2,6 +2,17 @@
 
 Watches finance podcasts, YouTube channels and Fed press conferences for new episodes. Claude extracts the investing views from each transcript into `signals.json`, the qualifying ones become **Alpaca paper** trades, and each trade is compared with a hypothetical SPY purchase. Every day, a dashboard and a "what and why" activity report are published.
 
+## The contest (from 2026-12-01)
+
+**Question:** is using signals plus information from the net a financial tool worth investing with, compared with a laid-back S&P 500 investment?
+
+- **For 60 calendar days** (Day 0 = 2026-12-01, measured at the close of Fri 2027-01-29), the paper account is managed **aggressively by Claude**: signals plus information from the net, long and short, up to 2x leverage, entering and exiting at its own judgment. The old automatic rules-based buying and the automatic 60-day exits are **off**; signals still arrive as ideas and the shadow account keeps measuring them ("signals alone").
+- **Compared with** the same starting money (account equity at Day 0) left in the S&P 500, and with a second line, the **S&P scaled to how invested the portfolio was on average**. Borrowing to buy the market would beat the plain S&P in a rising market with no skill at all; the second line shows whether stock selection added anything. Max drawdown and volatility are reported next to return.
+- **Every trade is a reviewed ticket** (`tickets/`), committed with a written reason before it runs, then executed by `execute_tickets.py` after the risk checks in `risk.py`: total exposure at most 2x equity, one position at most 20%, short exposure at most 50%, no new risk after a 5% loss in a day or 15% from the peak (reductions always allowed), US stocks and ordinary ETFs only, price at least $5, no leveraged/inverse funds, no S&P funds. The limits are code ceilings that `rules.yaml` can only tighten.
+- **How it runs:** at 9:35 ET and 3:07 PM ET on weekdays the working session acts as portfolio manager: it takes a fresh snapshot, reads signals and news, decides (doing nothing is allowed), commits tickets, and starts the daily run, which executes them. You get a phone alert for every trade.
+- **Where to watch:** the dashboard's "The contest" section and the phone app's top card (standing, chart, exposure, positions with the reason behind each).
+- **Caveat:** one 60-day window on a paper account proves little, and paper trading has no slippage, borrow fees or margin interest, so aggressive results are flattered. It is evidence, not proof.
+
 ## How to follow what's happening
 
 | I want to see… | Go to |
@@ -47,7 +58,9 @@ This project only ever trades Alpaca's **paper account** (simulated money). It c
 - Before any order it checks that the account number starts with `PA` (Alpaca's paper accounts) and aborts otherwise.
 - Real-account keys are rejected by Alpaca's paper server anyway. Tests in `tests/test_safety.py` cover both checks.
 
-## Test plan
+## Test plan (superseded by the contest above)
+
+*This is the earlier rules-based test, kept for the record.*
 
 The system runs unattended for about one month (from 2026-11-27) as a test of the tool: how its stock calls, theme ideas and double-down rule perform against the S&P 500.
 

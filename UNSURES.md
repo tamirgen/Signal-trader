@@ -20,6 +20,8 @@ Last updated 2026-11-29.
 | 14 | If a transcript makes Claude refuse, or Claude is overloaded, does the daily run degrade gracefully? | A bad day should not block trading or reports. | Error paths are coded and unit-tested, but not seen live. |
 | 15 | Is it legitimate to publish transcript-derived summaries and short quotes of podcasts in a public repo and dashboard? | Terms of use and copyright of the shows and the transcription service; any licensed data would be worse. | Check each show's and provider's terms; if in doubt keep transcripts and quotes private and publish only our own analysis and numbers. |
 | 16 | Does paper trading flatter aggressive tactics (shorting, leverage)? | Paper fills have no slippage, borrow fees, margin interest or short squeezes, so an aggressive result is overstated. | Treat any aggressive outperformance as an upper bound; compare risk (drawdown, volatility), not only return. |
+| 17 | Does the manager loop work unattended every day (trigger, session, snapshot, tickets, workflow)? | The contest depends on it, and it needs this working session to stay alive. | Watch the first days; the daily report and phone alerts show every step. Fallback: the daily run still executes any committed tickets. |
+| 18 | How realistic are paper shorts and margin (borrow availability, no borrow fees, no interest)? | Aggressive results are flattered on paper. | Treat results as an upper bound; compare risk-adjusted numbers. |
 
 ## Resolved
 
