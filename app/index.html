@@ -57,6 +57,8 @@ li.open .detail{display:block}
   border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-weight:600;text-decoration:none;cursor:pointer;touch-action:manipulation}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .btn:active{transform:scale(.98)} .btn[disabled]{opacity:.75;cursor:default}
+.btn.ok{background:var(--pos);border-color:var(--pos);color:var(--on-accent)}
+.btn.bad{background:var(--neg);border-color:var(--neg);color:var(--on-accent)}
 .ico{display:inline-block;font-size:18px;line-height:1} .busy .ico{animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .status{font-size:12px;color:var(--mute);text-align:center;margin:0 0 14px;min-height:18px}
@@ -77,7 +79,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <div id="err" hidden class="err"></div>
 <main id="main"><div class="skeleton"></div></main>
 <footer>
-  <div>Paper money only · app v2</div>
+  <div>Paper money only · app v3</div>
 </footer>
 <script>
 "use strict";
@@ -97,12 +99,12 @@ function ago(iso) {
   const h = Math.round(m / 60); return h < 48 ? h + " h ago" : Math.round(h / 24) + " days ago";
 }
 
-const etTime = (d) => d.toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"}) + " ET";
+const etTime = (d, secs) => d.toLocaleTimeString("en-US", secs ? {hour: "numeric", minute: "2-digit", second: "2-digit", timeZone: "America/New_York"} : {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"}) + " ET";
 function showStatus() {
   if (!data) return;
   const age = Math.round((Date.now() - new Date(data.updated_at).getTime()) / 60000);
   let t = `Prices from ${etTime(new Date(data.updated_at))} (${ago(data.updated_at)})`;
-  if (lastChecked) t += ` · checked ${etTime(lastChecked)}`;
+  if (lastChecked) t += ` · checked ${etTime(lastChecked, true)}`;
   if (data.market_open && age > 30) t += " · older than usual";
   $("status").textContent = note ? note + " · " + t : t;
 }
@@ -185,23 +187,33 @@ document.addEventListener("click", (e) => {
   else if (s) { sort = s.dataset.s; try { localStorage.setItem("sort", sort); } catch (_) {} render(); }
 });
 
+let resetTimer = null;
 async function load(manual) {
   const err = $("err"), btn = $("refresh"), label = $("refreshLabel");
-  if (manual) { btn.disabled = true; btn.classList.add("busy"); label.textContent = "Refreshing\u2026"; }
+  let outcome = "fail";
+  if (manual) { clearTimeout(resetTimer); btn.classList.remove("ok", "bad"); btn.disabled = true; btn.classList.add("busy"); label.textContent = "Refreshing\u2026"; }
   const before = data && data.updated_at;
   try {
     const res = await fetch("data.json?t=" + Date.now(), {cache: "no-store"});
     if (!res.ok) throw new Error("HTTP " + res.status);
     data = await res.json(); lastChecked = new Date(); err.hidden = true;
+    outcome = data.updated_at === before ? "same" : "new";
     render();
-    if (manual) flash(data.updated_at === before ? "No newer prices published yet" : "Updated with newer prices");
+    if (manual) flash(outcome === "same" ? "No newer prices published yet" : "Updated with newer prices");
   } catch (e) {
     err.hidden = false;
     err.textContent = data ? "Couldn't refresh. Showing the last data I have." : "Couldn't load data. Check your connection and tap Refresh.";
     if (manual) flash("Couldn't reach the server");
     render();
   } finally {
-    if (manual) { await new Promise((r) => setTimeout(r, 400)); btn.disabled = false; btn.classList.remove("busy"); label.textContent = "Refresh"; }
+    if (manual) {
+      await new Promise((r) => setTimeout(r, 450));                      // long enough to see the spinner
+      btn.classList.remove("busy"); btn.disabled = false;
+      btn.classList.add(outcome === "fail" ? "bad" : "ok");
+      label.textContent = outcome === "new" ? "\u2713 Refreshed" : outcome === "same" ? "\u2713 Up to date" : "\u2715 Couldn\u2019t refresh";
+      if (navigator.vibrate) navigator.vibrate(outcome === "fail" ? [60, 40, 60] : 30);
+      resetTimer = setTimeout(() => { btn.classList.remove("ok", "bad"); label.textContent = "Refresh"; }, 3500);
+    }
   }
 }
 
