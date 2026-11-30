@@ -1,0 +1,81 @@
+"""Tests for phone notifications. No network: the HTTP call is faked. Run: python -m unittest -v"""
+import os
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import activity  # noqa: E402
+import notify  # noqa: E402
+
+TOPIC = "abcdefgh12345678WXYZ"
+
+
+class Send(unittest.TestCase):
+    def test_without_a_topic_nothing_is_sent(self):
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": ""}), mock.patch("urllib.request.urlopen") as op:
+            self.assertFalse(notify.send("t", "m"))
+            op.assert_not_called()
+
+    def test_a_short_or_odd_topic_is_refused(self):
+        for bad in ("short", "has spaces in it and is long enough", "../../etc/passwd-and-more-chars"):
+            with mock.patch.dict(os.environ, {"NTFY_TOPIC": bad}), mock.patch("urllib.request.urlopen") as op:
+                self.assertFalse(notify.send("t", "m"), bad)
+                op.assert_not_called()
+
+    def test_builds_the_request_and_never_raises(self):
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": TOPIC}, clear=False), mock.patch("urllib.request.urlopen") as op:
+            self.assertTrue(notify.send("Hello \u20ac", "body \u20ac", priority="high", tags="warning"))
+            req = op.call_args[0][0]
+            self.assertEqual(req.full_url, f"https://ntfy.sh/{TOPIC}")
+            self.assertEqual(req.get_header("Priority"), "high")
+            self.assertEqual(req.get_header("Title"), "Hello ?")            # headers stay plain ASCII
+            self.assertEqual(req.data, "body \u20ac".encode("utf-8"))
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": TOPIC}), mock.patch("urllib.request.urlopen", side_effect=OSError("down")):
+            self.assertFalse(notify.send("t", "m"))                          # a network problem is swallowed
+
+    def test_only_https_servers_are_used(self):
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": TOPIC, "NTFY_SERVER": "http://example.com"}), \
+                mock.patch("urllib.request.urlopen") as op:
+            self.assertFalse(notify.send("t", "m"))
+            op.assert_not_called()
+
+    def test_the_topic_is_never_printed(self):
+        import io
+        from contextlib import redirect_stdout
+        buf = io.StringIO()
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": TOPIC}), mock.patch("urllib.request.urlopen", side_effect=OSError(TOPIC)), redirect_stdout(buf):
+            notify.send("t", "m")
+        self.assertNotIn(TOPIC, buf.getvalue())
+
+
+def buy(sym, note="submitted, status accepted", book="speaker"):
+    return {"symbol": sym, "notional": "500", "note": note, "book": book}
+
+
+class WhatIsWorthABuzz(unittest.TestCase):
+    def test_nothing_placed_means_no_alert(self):
+        self.assertIsNone(activity.notification({"buys": [], "exits": []}))
+
+    def test_a_dry_run_sends_nothing(self):
+        self.assertIsNone(activity.notification({"buys": [buy("NVDA", note="tradability unchecked (no keys)")], "exits": [
+            {"action": "SELL (dry run)", "symbol": "AAPL", "qty": 1}]}))
+
+    def test_placed_buys_and_sells_are_summarised(self):
+        title, msg = activity.notification({"buys": [buy("NVDA"), buy("CIBR", book="theme")],
+                                            "exits": [{"action": "SELL", "symbol": "AAPL", "qty": 2.5}]})
+        self.assertEqual(title, "Signal Trader: 2 buy orders and 1 sell order placed")
+        self.assertIn("BUY NVDA $500", msg)
+        self.assertIn("BUY CIBR $500 (theme)", msg)
+        self.assertIn("SELL AAPL 2.5000 shares", msg)
+        self.assertIn("Paper account", msg)
+
+    def test_long_lists_are_cut(self):
+        _, msg = activity.notification({"buys": [buy(f"T{i}") for i in range(11)], "exits": []})
+        self.assertIn("+3 more", msg)
+
+
+if __name__ == "__main__":
+    unittest.main()

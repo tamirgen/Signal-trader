@@ -14,7 +14,8 @@ Last updated 2026-11-29.
 | 3 | Review `universe.yaml` (19 themes, ~113 tickers): remove anything you don't want to own | Owner | Drafted by Claude, never reviewed by a human. |
 | 4 | Tell us what is wrong with the Table Four 2026-11-20 metadata, then lift the exclusion in `rules.yaml` | Owner | 3 episodes (Micron, AMAT, Intel, Nebius, CoreWeave...) are being ignored. |
 | 5 | Turn on 2-step login on GitHub, Alpaca, Anthropic, Deepgram (steps in SECURITY.md) | Owner | 10 minutes. Do this first, before anything else on the security list. |
-| 6 | Failure alerts: a phone/email message when a run fails or no run happened by 10:00 ET | Claude | Today failures are only visible if someone looks. |
+| 6 | Alert when **no run happened** by 10:00 ET (a missed run is silent today; failures and placed orders already send a phone message once ntfy is set up) | Claude | Needs an outside check; see SETUP.md section 5. |
+| 6b | Set up phone notifications (SETUP.md section 6, 5 minutes) | Owner | Install ntfy, make a topic, add the `NTFY_TOPIC` secret, run notify-test. |
 | 7 | Verify extracted quotes against the transcript and flag ones that don't appear | Claude | Quotes are currently model output, unchecked. |
 | 8 | More tests for the paths never run live: exits, partial fills, rejected orders, daylight-saving change | Claude | Exits first happen ~2027-02-25. |
 | 9 | Weekly check of the shadow account: does the "strength" rating predict anything? | Claude | High-strength ideas did worse than low so far. |

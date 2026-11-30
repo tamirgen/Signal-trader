@@ -144,6 +144,10 @@ An episode published after the close cannot be filled until the next open with m
 
 Each run: runs the tests, runs `run_daily.sh`, saves new signals and the activity log to the repo, publishes the dashboard and app, and uploads `reports/` as a build artifact. The runner keeps no database: order state is rebuilt from Alpaca using the client_order_ids, and benchmark prices are re-derived from market data.
 
+## Phone notifications
+
+A push message (via the free ntfy service) arrives when orders are placed or a daily run fails; setup in [`SETUP.md`](SETUP.md) section 6. Without the `NTFY_TOPIC` secret nothing is sent.
+
 ## Working documents
 
 - [`TODO.md`](TODO.md): what is next, what is blocked on the owner, what must happen before any real money.

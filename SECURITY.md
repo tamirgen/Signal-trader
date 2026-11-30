@@ -47,7 +47,7 @@ These are settings on websites; Claude cannot do them for you. Do them in this o
 - **Who can start the workflows:** the Claude working session (it can run any workflow, including placing paper orders) and, once set up, an external scheduler holding a token limited to this repo's Actions. Fine for paper. For real money, only the scheduler's narrow token (or GitHub's own scheduler) should be able to start a live run, and live runs must still need the owner's approval.
 - **LLM prompt injection**: transcripts are untrusted text that influences trades. The limits above cap the damage; stock-call tickers are not restricted to an approved list.
 - Quotes and speaker names from the AI are not verified against the transcript yet (TODO #7).
-- No alerting if a run fails or is skipped (TODO #6).
+- Alerts: a failed run and every placed order now send a phone message, but nothing alerts if a run is **skipped entirely** (no run at all). Notifications use a public service with a secret topic name: anyone who learns the name could read or fake alerts. Acceptable for paper money; for real money use an authenticated channel.
 
 ## 5. Before any real-money trading: required checklist
 

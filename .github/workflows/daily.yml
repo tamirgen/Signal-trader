@@ -39,6 +39,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
           YOUTUBE_PROXY_URL: ${{ secrets.YOUTUBE_PROXY_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Save new signals and activity log
         if: always()
         run: |
@@ -60,6 +61,12 @@ jobs:
         if: always()
         with:
           path: site
+      - name: Phone alert if the run failed
+        if: failure()
+        run: python notify.py --failure "$RUN_URL"
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
   # Publishes the dashboard. Needs Settings -> Pages -> Source: "GitHub Actions" (one-time).
   pages:

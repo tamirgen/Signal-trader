@@ -101,3 +101,20 @@ Create two cron jobs with these settings (identical except the time):
 `https://api.github.com/repos/tamirgen/Signal-trader/actions/workflows/refresh.yml/dispatches`, Monday to Friday, every 15 minutes between 09:30 and 16:00 America/New_York. This replaces GitHub's own 15-minute schedule, which may also run late. (The phone app's Refresh button can only show what has been published, so this is what keeps the prices current.)
 
 Never paste the token into a chat. If it leaks, delete it in GitHub and make a new one.
+
+---
+
+## 6. Phone notifications (about 5 minutes)
+
+You get a push message on your phone when **orders are actually placed** (buys or sells) and when **a daily run fails**.
+Nothing else: runs that do nothing stay silent, so a buzz always means something happened.
+
+1. **Install the free "ntfy" app** (App Store for iPhone, Google Play for Android). Allow notifications when asked.
+2. **Make up a long random topic name**, 20 to 40 letters and digits, for example from your password manager. It is the only password on the free service, so don't reuse a word you'd guess and don't share it. Never put it in the repo or in a chat with others.
+3. In the app tap **+** (Subscribe to topic), type that name, keep the default server (ntfy.sh), and subscribe.
+4. In GitHub, open https://github.com/tamirgen/Signal-trader/settings/secrets/actions, click **New repository secret**, name it **`NTFY_TOPIC`**, paste the same topic name, and save.
+5. **Test it:** Actions tab, **notify-test**, **Run workflow**. Within seconds your phone should show "Signal Trader test". If not: check the topic matches exactly in both places and notifications are allowed for the app.
+
+What a real alert looks like: "Signal Trader: 2 buy orders placed" with lines such as "BUY SMH $500" and a link that opens the phone app.
+If you ever want to stop it, delete the `NTFY_TOPIC` secret. If you think the topic leaked, make a new one and replace both.
+

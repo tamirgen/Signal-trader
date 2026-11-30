@@ -135,6 +135,25 @@ def append_report(path: Path, md: str) -> None:
     path.write_text(md)
 
 
+def notification(a: dict) -> tuple[str, str] | None:
+    """(title, message) for a phone alert, only when orders were really submitted. A dry run, a run that found
+    nothing to do, or a repeat run (orders already exist) sends nothing, so an alert always means something happened."""
+    placed = [b for b in a["buys"] if str(b.get("note", "")).startswith("submitted")]
+    sold = [x for x in a["exits"] if x.get("action") == "SELL"]
+    if not placed and not sold:
+        return None
+    parts = []
+    if placed:
+        parts.append(f"{len(placed)} buy order{'s' if len(placed) != 1 else ''}")
+    if sold:
+        parts.append(f"{len(sold)} sell order{'s' if len(sold) != 1 else ''}")
+    lines = [f"BUY {b['symbol']} ${float(b['notional']):,.0f}" + (" (theme)" if b.get("book") == "theme" else "") for b in placed]
+    lines += [f"SELL {x['symbol']} {float(x['qty']):.4f} shares" for x in sold]
+    if len(lines) > 8:
+        lines = lines[:8] + [f"+{len(lines) - 8} more"]
+    return "Signal Trader: " + " and ".join(parts) + " placed", "\n".join(lines) + "\nPaper account. Reasons are in the daily report."
+
+
 def main():
     a = build()
     md = to_markdown(a)
@@ -147,6 +166,10 @@ def main():
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             f.write(md)
     print(md)
+    msg = notification(a)
+    if msg and os.environ.get("NTFY_TOPIC"):
+        import notify
+        notify.send(msg[0], msg[1], tags="moneybag")
 
 
 if __name__ == "__main__":
