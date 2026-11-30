@@ -75,10 +75,16 @@ def server_has_message(message_id: str | None) -> bool | None:
         return None
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").strip().rstrip("/")
     try:
-        req = urllib.request.Request(f"{server}/{topic}/json?poll=1&since=10m", headers={"User-Agent": "signal-trader/1.0"})
+        req = urllib.request.Request(f"{server}/{topic}/json?poll=1&since=all", headers={"User-Agent": "signal-trader/1.0"})
         with urllib.request.urlopen(req, timeout=10) as resp:
+            status = resp.status
             lines = resp.read(200000).decode("utf-8", "ignore").splitlines()
-        return any(json.loads(l).get("id") == message_id for l in lines if l.strip())
+        events = [json.loads(l) for l in lines if l.strip()]
+        kinds = {}
+        for e in events:
+            kinds[e.get("event", "?")] = kinds.get(e.get("event", "?"), 0) + 1
+        print(f"server check: HTTP {status}, the topic holds {len(events)} item(s) {kinds}")   # counts only, no content
+        return any(e.get("id") == message_id for e in events)
     except Exception as exc:
         print(f"notifications: server check could not run ({type(exc).__name__})")
         return None
