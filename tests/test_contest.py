@@ -60,6 +60,18 @@ class Pure(unittest.TestCase):
         self.assertGreater(lev["diff"], 0)
         self.assertAlmostEqual(lev["skill_ret"], 0.0)
 
+    def test_chart_series_starts_at_zero_and_tracks_both_lines(self):
+        base = {"date": "2026-12-01", "equity": 100_000.0, "spy": 600.0}
+        rows = [{"date": "2026-12-01", "equity": "100000", "long_mv": "0", "short_mv": "0", "spy": "600"},
+                {"date": "2026-12-02", "equity": "101000", "long_mv": "0", "short_mv": "0", "spy": "606"},
+                {"date": "2026-12-03", "equity": "99000", "long_mv": "0", "short_mv": "0", "spy": "612"}]
+        pts = contest.series(rows, base)
+        self.assertEqual([p["date"] for p in pts], ["2026-12-01", "2026-12-02", "2026-12-03"])
+        self.assertEqual(pts[0]["ours"], 0.0)
+        self.assertAlmostEqual(pts[1]["ours_pct"], 0.01)
+        self.assertAlmostEqual(pts[1]["spy"], 1_000.0)                 # S&P +1% on $100,000
+        self.assertAlmostEqual(pts[2]["ours"], -1_000.0)
+
     def test_log_keeps_one_row_per_day(self):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "log.csv"

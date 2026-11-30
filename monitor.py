@@ -221,6 +221,42 @@ def finished_html(rows) -> str:
     ]) + "</div>"
 
 
+def contest_html(state) -> str:
+    if not state:
+        return '<div class="card empty">The contest view needs the Alpaca keys.</div>'
+    w, a, m = state["window"], state["account"], state.get("summary")
+    halt = f'<p class="warn"><b>Trading new risk is halted:</b> {esc(state["halt"])}. Only reductions are allowed.</p>' if state.get("halt") else ""
+    if w["state"] == "not_started" or not m:
+        return (f'<div class="card" style="padding:14px 18px">The contest starts on <b>{esc(w["start"])}</b> (Day 0): 60 calendar days, '
+                f'to {esc(w["end"])}. The account holds {money(a["equity"])} now. Both the managed portfolio and the S&amp;P comparison '
+                f'start from the equity recorded at Day 0.</div>{halt}')
+    sign = lambda v: "pos" if v and v > 0 else "neg" if v and v < 0 else ""  # noqa: E731
+    pts = lambda v: "–" if v is None else f"{v * 100:+.2f} pts"  # noqa: E731
+    k = m.get("avg_net_exposure")
+    row1 = "".join([
+        tile("Day", f"{w['day']} of {w['days_total']}" + (" · final" if w["state"] == "finished" else "")),
+        tile("Active portfolio", f"{pct(m['active_ret'])} · {money(m['active_pnl'])}", sign(m["active_pnl"])),
+        tile("S&P 500, same start", f"{pct(m['passive_ret'])} · {money(m['passive_pnl'])}", sign(m["passive_pnl"])),
+        tile("Ahead of / behind S&P", f"{money(m['diff'])} · {pts(m['diff_ret'])}", sign(m["diff"])),
+    ])
+    row2 = "".join([
+        tile("S&P at our average exposure", pct(m["matched_ret"]) if m["matched_ret"] is not None else "–"),
+        tile("Selection vs that line", pts(m["skill_ret"]), sign(m["skill_ret"])),
+        tile("Worst drop so far", pct(m["max_drawdown"]) if m["max_drawdown"] is not None else "–"),
+        tile("Exposure now", f"{(sum(abs(p['value']) for p in state['positions']) / a['equity']):.2f}x gross · "
+                              f"{(sum(p['value'] for p in state['positions']) / a['equity']) * 100:.0f}% net"),
+    ])
+    pts_series = [{"date": s["date"], "ours": s["ours"], "spy": s["spy"]} for s in state.get("series", [])]
+    chart = chart_svg(pts_series)
+    legend = ('<div class="legend"><span><i style="background:var(--accent)"></i>Active portfolio</span>'
+              '<span><i style="background:var(--mute)"></i>S&amp;P 500 (same start)</span> '
+              '<span class="mute">profit since Day 0, in dollars</span></div>') if chart else ""
+    note = ('<p class="note" style="color:var(--mute);font-size:12px">"Selection vs that line" compares the active result with the S&amp;P scaled to how '
+            'invested the portfolio was on average: it separates stock picking from simply being more or less invested. Paper trading '
+            'has no slippage, borrow fees or margin interest, so aggressive results are flattered.</p>')
+    return f'{halt}<div class="tiles">{row1}</div><div class="tiles">{row2}</div>' + (f'<div class="card chart">{legend}{chart}</div>' if chart else "") + note
+
+
 def portfolio_html(summary, points) -> str:
     if not summary:
         return '<div class="card empty">Starts with the first fills. Every dollar we invest is matched with the same dollars in SPY.</div>'
@@ -268,7 +304,7 @@ def sources_html(a: dict | None) -> str:
 
 
 def render(rows, board, n_skipped, has_keys, con=None, activity=None, shadow_data=None, shadow_on=False,
-           portfolio_data=None) -> str:
+           portfolio_data=None, contest_data=None) -> str:
     measured = [r for r in rows if "ret" in r]
     alphas = [r["alpha"] for r in measured if "alpha" in r]
     pnl = sum(r.get("pnl", 0) for r in measured)
@@ -339,7 +375,8 @@ footer {{ font-size:12px; color:var(--mute); margin-top:32px; }}
 </style></head><body><main>
 <header><h1>Signal Trader</h1><span class="badge">Paper account · updated {esc(stamp)} · <a href="app/">Phone view</a></span></header>
 {warn}{sources_html(activity)}
-<h2>Portfolio vs the S&amp;P 500 · same dollars, same days</h2>{portfolio_html(*(portfolio_data or (None, [])))}
+<h2>The contest · actively managed portfolio vs the S&amp;P 500</h2>{contest_html(contest_data)}
+<h2>Signal positions vs the S&amp;P 500 · same dollars, same days</h2>{portfolio_html(*(portfolio_data or (None, [])))}
 <h2>Finished positions · the 60-day result vs the S&amp;P 500</h2>{finished_html(rows)}
 <div class="tiles">{tiles}</div>
 <h2>Today {('· ' + today) if today else ''}</h2>{activity_html(activity)}
@@ -412,8 +449,25 @@ def main():
     from fx import usd_to_eur
     rate = usd_to_eur()
     print("  euro rate:", f"1 USD = {rate['per_usd']:.4f} EUR ({rate['source']}, {rate['date']})" if rate else "unavailable (app keeps its last rate)")
+    contest_state = None
+    reasons: dict = {}
+    if tc is not None:
+        try:
+            import contest as contest_mod
+            from execute_tickets import load_tickets, validate
+            contest_state = contest_mod.collect(tc, rules)
+            print(f"  contest view: {contest_state['window']['state']}, day {contest_state['window']['day']}, "
+                  f"{len(contest_state['positions'])} broker positions, halt: {contest_state['halt'] or 'no'}")
+            for r in rows:                                          # why a position exists: the idea behind it ...
+                if r.get("reasoning") and r.get("ticker"):
+                    reasons[r["ticker"]] = {"reason": r["reasoning"], "source": "signal"}
+            for t in sorted(load_tickets(), key=lambda t: (str(t.get("date")), str(t.get("id")))):    # ... or Claude's ticket
+                if not validate(t):
+                    reasons[t["symbol"]] = {"reason": t["reason"], "source": t["source"]}
+        except Exception as exc:
+            print(f"contest view skipped: {type(exc).__name__}: {str(exc)[:200]}")
     app = build_app_data(rows, quotes, common_now().date().isoformat(), dt.datetime.now(dt.timezone.utc).isoformat(),
-                         market_open, names, rules["benchmark"]["symbol"], rate)
+                         market_open, names, rules["benchmark"]["symbol"], rate, contest_state, reasons)
     REPORTS.mkdir(exist_ok=True)
     (REPORTS / "app_data.json").write_text(json.dumps(app))
     shadow_on = bool((rules.get("shadow") or {}).get("enabled"))
@@ -448,7 +502,7 @@ def main():
             break
         except FileNotFoundError:
             continue
-    (REPORTS / "report.html").write_text(render(rows, board, n_skipped, tc is not None, con, activity, shadow_data, shadow_on, portfolio_data))
+    (REPORTS / "report.html").write_text(render(rows, board, n_skipped, tc is not None, con, activity, shadow_data, shadow_on, portfolio_data, contest_state))
     print(f"wrote {REPORTS / 'report.html'}, signals.csv, leaderboard.csv "
           f"({sum('ret' in r for r in rows)} signals with prices)")
 

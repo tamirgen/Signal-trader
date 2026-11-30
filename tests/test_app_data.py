@@ -75,6 +75,25 @@ class Build(unittest.TestCase):
         self.assertAlmostEqual(d["summary"]["value"], 550)              # still US dollars; the app converts for display
         self.assertIsNone(app_data.build([], {}, "2026-11-30", "t", True)["fx"])
 
+    def test_contest_view_shows_longs_and_shorts_with_their_reasons(self):
+        state = {"window": {"state": "running", "day": 3, "days_total": 60}, "baseline": {"equity": 100000, "spy": 600}, "summary": {"active_ret": 0.01},
+                 "halt": None, "series": [{"date": "2026-12-01", "ours": 0, "spy": 0}],
+                 "account": {"equity": 100_000.0, "cash": 80_000.0, "buying_power": 150_000.0, "long_mv": 30_000.0, "short_mv": 10_000.0},
+                 "positions": [
+                     {"symbol": "NVDA", "side": "long", "qty": 10, "avg_entry": 100.0, "last": 110.0, "value": 1100.0, "pnl": 100.0, "day_pct": 0.02},
+                     {"symbol": "TSLA", "side": "short", "qty": 5, "avg_entry": 200.0, "last": 190.0, "value": -950.0, "pnl": 50.0, "day_pct": -0.03}]}
+        v = app_data.contest_view(state, {"TSLA": {"reason": "Margins are falling", "source": "discretionary"}})
+        nv, ts = v["positions"]
+        self.assertEqual((nv["side"], nv["value"], round(nv["pnl_pct"], 3)), ("long", 1100.0, 0.1))
+        self.assertEqual((ts["side"], ts["value"], round(ts["pnl_pct"], 3)), ("short", 950.0, 0.05))   # profit on the short: +$50 on $1,000
+        self.assertAlmostEqual(ts["day_pct"], 0.03)                                                   # price fell 3%, the short gained 3%
+        self.assertEqual((ts["why"], ts["source"]), ("Margins are falling", "discretionary"))
+        self.assertAlmostEqual(v["account"]["gross_x"], 2050 / 100_000)
+        self.assertAlmostEqual(v["account"]["net_pct"], 150 / 100_000)
+        d = app_data.build([], {}, "2026-12-02", "t", True, contest_state=state)
+        self.assertEqual(d["contest"]["window"]["day"], 3)
+        self.assertIsNone(app_data.build([], {}, "2026-12-02", "t", True)["contest"])
+
     def test_nothing_held_yet(self):
         d = app_data.build([{"ticker": "AAPL", "status": "not placed"}], {}, "2026-11-27", "t", True)
         self.assertEqual((d["positions"], d["summary"]), ([], None))

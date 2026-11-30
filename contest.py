@@ -111,6 +111,18 @@ def summarize(baseline: dict, equity_now: float, spy_now: float, curve: list[flo
     }
 
 
+def series(rows: list[dict], baseline: dict) -> list[dict]:
+    """One point per logged trading day: how far the active portfolio and the S&P (same starting money) are from Day 0."""
+    base, spy0 = float(baseline["equity"]), float(baseline["spy"])
+    out = [{"date": baseline["date"], "ours": 0.0, "spy": 0.0, "ours_pct": 0.0, "spy_pct": 0.0}]
+    for r in sorted(rows, key=lambda r: r["date"]):
+        if r["date"] <= baseline["date"]:
+            continue
+        o, s = float(r["equity"]) / base - 1, float(r["spy"]) / spy0 - 1
+        out.append({"date": r["date"], "ours": base * o, "spy": base * s, "ours_pct": o, "spy_pct": s})
+    return out
+
+
 # ---------- broker side ----------
 def _position(p) -> dict:
     side = p.side.value if hasattr(p.side, "value") else str(p.side)
@@ -161,6 +173,8 @@ def collect(tc, rules: dict, today: dt.date | None = None) -> dict:
         "halt": risk.halted_reason(equity, last_equity, peak, limits), "limits": asdict(limits),
         "spy": spy, "window": info, "baseline": read_baseline(), "summary": None,
     }
+    if out["baseline"]:
+        out["series"] = series([r for r in read_log() if start.isoformat() <= r["date"] <= end.isoformat()], out["baseline"])
     if out["baseline"] and spy:
         out["summary"] = summarize(out["baseline"], equity, spy, curve + ([equity] if not curve or curve[-1] != equity else []),
                                    [r for r in read_log() if start.isoformat() <= r["date"] <= end.isoformat()])

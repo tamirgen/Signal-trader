@@ -63,6 +63,10 @@ li.open .detail{display:block}
 @keyframes spin{to{transform:rotate(360deg)}}
 .btn.small{flex:none;min-height:36px;padding:0 14px;font-size:13px;margin:8px 0 12px}
 #fxnote{font-size:12px;line-height:1.5}
+.tag.short{background:var(--neg-bg);color:var(--neg)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 8px}
+.vs span{display:block;font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.vs b{display:block;font-size:30px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15} .vs small{color:var(--mute);font-variant-numeric:tabular-nums}
 .status{font-size:12px;color:var(--mute);text-align:center;margin:0 0 14px;min-height:18px}
 footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-height:1.9}
 .skeleton{height:120px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
@@ -82,7 +86,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <main id="main"><div class="skeleton"></div></main>
 <footer>
   <div id="fxnote"></div>
-  <div>Paper money only · app v4</div>
+  <div>Paper money only · app v5</div>
 </footer>
 <script>
 "use strict";
@@ -125,6 +129,75 @@ function showFx() {
   else msg = "Amounts shown in US dollars, the currency of the account and the test.";
   const other = cur === "EUR" ? "Show in $" : "Show in \u20ac";
   el.innerHTML = `<div>${msg}</div><button id="curBtn" class="btn small" type="button">${other}</button>`;
+}
+
+const pp = (v) => v == null || isNaN(v) ? "\u2013" : (v < 0 ? "\u2212" : "+") + Math.abs(v * 100).toFixed(2) + " pts";
+const sourceLabel = (s) => ({signal: "From a signal", theme: "From a world event", news: "From the news", discretionary: "Claude\u2019s own call"}[s] || "");
+
+function miniChart(series) {
+  if (!series || series.length < 2) return "";
+  const W = 340, H = 120, P = 6;
+  const ys = series.flatMap((s) => [s.ours_pct, s.spy_pct]).concat([0]);
+  let lo = Math.min(...ys), hi = Math.max(...ys);
+  if (hi - lo < 0.002) { hi += 0.001; lo -= 0.001; }
+  const x = (i) => P + (W - 2 * P) * i / (series.length - 1);
+  const y = (v) => P + (H - 2 * P) * (1 - (v - lo) / (hi - lo));
+  const line = (key, color, w) => `<polyline fill="none" stroke="${color}" stroke-width="${w}" stroke-linejoin="round" points="${series.map((s, i) => x(i).toFixed(1) + "," + y(s[key]).toFixed(1)).join(" ")}"/>`;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Active portfolio vs the S&amp;P 500, change since day 0" style="width:100%;height:auto;margin-top:10px">
+    <line x1="${P}" x2="${W - P}" y1="${y(0).toFixed(1)}" y2="${y(0).toFixed(1)}" stroke="var(--line)"/>${line("spy_pct", "var(--mute)", 2)}${line("ours_pct", "var(--accent)", 2.5)}</svg>
+    <div class="n" style="display:flex;gap:14px;margin-top:2px"><span><i style="display:inline-block;width:12px;height:3px;background:var(--accent);margin-right:5px;vertical-align:middle"></i>Active</span><span><i style="display:inline-block;width:12px;height:3px;background:var(--mute);margin-right:5px;vertical-align:middle"></i>S&amp;P 500</span></div>`;
+}
+
+function contestHero(c) {
+  const w = c.window, a = c.account, m = c.summary;
+  const halt = c.halt ? `<div class="err" style="margin:0 0 10px"><b>New risk is halted:</b> ${esc(c.halt)}. Only reductions are allowed.</div>` : "";
+  const exposure = `${a.gross_x.toFixed(2)}x gross \u00b7 ${(a.net_pct * 100).toFixed(0)}% net`;
+  if (w.state === "not_started" || !m) {
+    return `${halt}<section class="hero"><div class="label">Contest starts ${esc(w.start)}</div>
+      <div class="big">${usd(a.equity)}</div><div class="sub">account equity now</div>
+      <div class="stats">
+        <div class="stat"><span>Cash</span><b>${usd(a.cash)}</b></div>
+        <div class="stat"><span>Exposure</span><b>${exposure}</b></div>
+        <div class="stat"><span>Plan</span><b>60 days</b><small>to ${esc(w.end)}</small></div>
+        <div class="stat"><span>Compared with</span><b>S&amp;P 500</b><small>same start</small></div></div></section>`;
+  }
+  return `${halt}<section class="hero"><div class="label">Contest \u00b7 day ${w.day} of ${w.days_total}${w.state === "finished" ? " \u00b7 final" : ""}</div>
+    <div class="vs"><div><span>Active</span><b class="${tone(m.active_ret)}">${pct(m.active_ret)}</b><small>${usd(m.active_pnl, true)}</small></div>
+      <div><span>S&amp;P 500</span><b class="${tone(m.passive_ret)}">${pct(m.passive_ret)}</b><small>${usd(m.passive_pnl, true)}</small></div></div>
+    <div class="sub ${tone(m.diff)}">${m.diff >= 0 ? "Ahead of" : "Behind"} the S&amp;P by ${usd(Math.abs(m.diff))} (${pp(m.diff_ret)})</div>
+    ${miniChart(c.series)}
+    <div class="stats">
+      <div class="stat"><span>Value now</span><b>${usd(m.equity)}</b></div>
+      <div class="stat"><span>Same start in S&amp;P</span><b>${usd(m.passive_value)}</b></div>
+      <div class="stat"><span>S&amp;P at our exposure</span><b>${m.matched_ret == null ? "\u2013" : pct(m.matched_ret)}</b><small>selection: <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span></small></div>
+      <div class="stat"><span>Worst drop</span><b>${m.max_drawdown == null ? "\u2013" : pct(m.max_drawdown)}</b><small>${exposure}</small></div></div></section>`;
+}
+
+function posRowHtml(p) {
+  const open = openTicker === p.ticker, short = p.side === "short";
+  return `<li class="${open ? "open" : ""}">
+    <button class="row" data-t="${esc(p.ticker)}" aria-expanded="${open}">
+      <div><div class="t">${esc(p.ticker)}<span class="tag${short ? " short" : ""}">${short ? "SHORT" : "LONG"}</span></div><div class="n">${esc(sourceLabel(p.source))}</div></div>
+      <div class="r"><b>${usd(p.value)}</b><span class="pill ${cls(p.pnl)}">${usd(p.pnl, true)} \u00b7 ${pct(p.pnl_pct)}</span></div>
+    </button>
+    <div class="detail">
+      <div class="grid">
+        <div><span>Shares</span><b>${p.qty.toLocaleString("en-US", {maximumFractionDigits: 4})}</b></div>
+        <div><span>Last price</span><b>${usd(p.last)}</b></div>
+        <div><span>Avg ${short ? "sale" : "cost"} price</span><b>${usd(p.avg_cost)}</b></div>
+        <div><span>Today</span><b class="${tone(p.day_pct)}">${pct(p.day_pct)}</b></div>
+      </div>
+      ${p.why ? `<div class="why">${esc(p.why)}</div>` : ""}
+    </div></li>`;
+}
+
+function renderContest() {
+  const c = data.contest, main = $("main");
+  const list = [...c.positions].sort(sorters[sort]);
+  const sortBtn = (k, label) => `<button type="button" data-s="${k}" aria-pressed="${sort === k}">${label}</button>`;
+  main.innerHTML = contestHero(c) + (list.length
+    ? `<div class="sorts">${sortBtn("value", "Biggest")}${sortBtn("pnl", "Profit")}${sortBtn("pct", "Profit %")}${sortBtn("day", "Today")}</div><ul>${list.map(posRowHtml).join("")}</ul>`
+    : `<div class="empty" style="margin-top:12px">No open positions.</div>`);
 }
 
 function hero(s) {
@@ -177,6 +250,7 @@ function render() {
   const mk = $("mkt"); mk.className = "mkt" + (data.market_open ? " open" : "");
   mk.lastChild.textContent = data.market_open == null ? "" : data.market_open ? "Market open" : "Market closed";
   showStatus(); showFx();
+  if (data.contest && data.contest.window) { renderContest(); return; }
   if (!data.summary) {
     main.innerHTML = `<div class="empty"><b>No positions yet</b><br>Orders are placed on trading days. This page fills in once the first order is filled.</div>`;
     return;

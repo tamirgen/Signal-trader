@@ -16,8 +16,33 @@ def _lot_day_base(lot: dict, prev_close: float | None, today: str) -> float | No
     return lot["entry_px"] if lot["entry_date"] >= today else prev_close
 
 
+def contest_view(state: dict, reasons: dict | None = None) -> dict:
+    """What the phone app shows for the contest: standing, exposure, and the broker's real positions (long and short)."""
+    reasons = reasons or {}
+    positions = []
+    for p in state["positions"]:
+        invested = abs(p["avg_entry"] * p["qty"])
+        r = reasons.get(p["symbol"], {})
+        short = p["side"] == "short"
+        day = p.get("day_pct")
+        positions.append({"ticker": p["symbol"], "side": p["side"], "qty": p["qty"], "avg_cost": p["avg_entry"], "last": p["last"],
+                          "value": abs(p["value"]), "pnl": p["pnl"], "pnl_pct": p["pnl"] / invested if invested else None,
+                          "day_pct": (-day if short else day) if day is not None else None,
+                          "source": r.get("source"), "why": (r.get("reason") or "")[:400]})
+    a = state["account"]
+    gross = sum(abs(p["value"]) for p in state["positions"])
+    net = sum(p["value"] for p in state["positions"])
+    eq = a["equity"] or 1.0
+    return {"window": state["window"], "baseline": state["baseline"], "summary": state.get("summary"), "halt": state.get("halt"),
+            "series": state.get("series") or [],
+            "account": {"equity": a["equity"], "cash": a["cash"], "buying_power": a["buying_power"],
+                        "gross_x": gross / eq, "net_pct": net / eq, "short_pct": a["short_mv"] / eq},
+            "positions": positions}
+
+
 def build(rows: list[dict], quotes: dict, today: str, updated_at: str, market_open: bool | None,
-          names: dict | None = None, spy_symbol: str = "SPY", fx: dict | None = None) -> dict:
+          names: dict | None = None, spy_symbol: str = "SPY", fx: dict | None = None,
+          contest_state: dict | None = None, reasons: dict | None = None) -> dict:
     """rows: monitor.build_rows output. quotes: {symbol: {"last": float, "prev": float | None}}."""
     names = names or {}
     held, closed = {}, []
@@ -62,7 +87,8 @@ def build(rows: list[dict], quotes: dict, today: str, updated_at: str, market_op
     done = portfolio_summary([r for r in rows if r.get("status") == "closed"])
     next_exit = min((p["planned_exit"] for p in positions), default=None)
     out = {"updated_at": updated_at, "market_open": market_open, "positions": positions, "closed": closed,
-           "summary": None, "next_exit": next_exit, "fx": fx,   # fx: display-only euro rate; every amount here is in USD
+           "summary": None, "next_exit": next_exit, "fx": fx,
+           "contest": contest_view(contest_state, reasons) if contest_state else None,   # fx: display-only euro rate; every amount here is in USD
            "finished": None if not done else {
                "positions": done["positions"], "pnl": done["pnl"], "pnl_pct": done["ret"], "spy_pnl": done["spy_pnl"],
                "spy_pct": done["spy_ret"], "diff": done["diff"], "diff_pct": done["excess_ret"],
