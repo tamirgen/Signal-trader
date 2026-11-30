@@ -25,6 +25,18 @@ class Send(unittest.TestCase):
                 self.assertFalse(notify.send("t", "m"), bad)
                 op.assert_not_called()
 
+    def test_the_reason_for_refusing_a_topic_is_clear_and_does_not_leak_it(self):
+        import io
+        from contextlib import redirect_stdout
+        cases = {"abc123": "too short", "x" * 70: "too long", "has a space in it, 16+ chars": "not a letter",
+                 "ntfy.sh/my.private.topic.name": "not a letter"}
+        for topic, expect in cases.items():
+            buf = io.StringIO()
+            with mock.patch.dict(os.environ, {"NTFY_TOPIC": topic}), redirect_stdout(buf):
+                self.assertFalse(notify.send("t", "m"))
+            self.assertIn(expect, buf.getvalue(), topic)
+            self.assertNotIn(topic, buf.getvalue())
+
     def test_builds_the_request_and_never_raises(self):
         with mock.patch.dict(os.environ, {"NTFY_TOPIC": TOPIC}, clear=False), mock.patch("urllib.request.urlopen") as op:
             self.assertTrue(notify.send("Hello \u20ac", "body \u20ac", priority="high", tags="warning"))

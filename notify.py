@@ -18,14 +18,26 @@ TOPIC_RE = re.compile(r"^[A-Za-z0-9_-]{16,64}$")        # long enough that it ca
 APP_URL = "https://tamirgen.github.io/Signal-trader/app/"
 
 
+def topic_problem(topic: str) -> str | None:
+    """Why a topic is not acceptable, in words that do not reveal it. None if it is fine."""
+    if len(topic) < 16:
+        return "is too short (it needs at least 16 characters, so it cannot be guessed)"
+    if len(topic) > 64:
+        return "is too long (the limit is 64 characters)"
+    if not TOPIC_RE.match(topic):
+        return "contains a character that is not a letter, digit, underscore or hyphen (no spaces, dots or slashes, and not a web address)"
+    return None
+
+
 def send(title: str, message: str, *, priority: str = "default", tags: str = "", click: str | None = APP_URL) -> bool:
     """Returns True if the message was handed to the push service. Never raises."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic:
         print("notifications: off (NTFY_TOPIC is not set)")
         return False
-    if not TOPIC_RE.match(topic):
-        print("notifications: NTFY_TOPIC must be 16-64 letters, digits, _ or -; nothing sent")
+    problem = topic_problem(topic)
+    if problem:
+        print(f"notifications: NTFY_TOPIC {problem}; nothing sent")      # says what is wrong, never the value or its length
         return False
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").strip().rstrip("/")
     if not server.startswith("https://"):
