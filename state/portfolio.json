@@ -1,0 +1,96 @@
+{
+ "updated_at": "2026-11-30T13:29:39.230212+00:00",
+ "market_open": false,
+ "today": "2026-11-30",
+ "account": {
+  "equity": 100046.14,
+  "last_equity": 100045.44762511001,
+  "cash": 97000.05,
+  "buying_power": 196546.19,
+  "long_mv": 3046.09,
+  "short_mv": 0.0
+ },
+ "positions": [
+  {
+   "symbol": "CIBR",
+   "side": "long",
+   "qty": 5.212029604,
+   "avg_entry": 95.93,
+   "last": 99.1,
+   "value": 516.512134,
+   "pnl": 16.522134,
+   "day_pct": 0.01443
+  },
+  {
+   "symbol": "CRWD",
+   "side": "long",
+   "qty": 2.350239729,
+   "avg_entry": 212.74,
+   "last": 219.1,
+   "value": 514.937525,
+   "pnl": 14.947525,
+   "day_pct": 0.00875
+  },
+  {
+   "symbol": "QQQ",
+   "side": "long",
+   "qty": 0.782040854,
+   "avg_entry": 639.34,
+   "last": 654.97,
+   "value": 512.213298,
+   "pnl": 12.223298,
+   "day_pct": 0.00611
+  },
+  {
+   "symbol": "NVDA",
+   "side": "long",
+   "qty": 3.413600054,
+   "avg_entry": 146.47,
+   "last": 147.09,
+   "value": 502.106432,
+   "pnl": 2.116432,
+   "day_pct": -0.02259
+  },
+  {
+   "symbol": "AAPL",
+   "side": "long",
+   "qty": 1.402787675,
+   "avg_entry": 356.426,
+   "last": 357.7,
+   "value": 501.777151,
+   "pnl": 1.787151,
+   "day_pct": -0.00234
+  },
+  {
+   "symbol": "BRK.B",
+   "side": "long",
+   "qty": 0.860885076,
+   "avg_entry": 580.786,
+   "last": 579.1,
+   "value": 498.538548,
+   "pnl": -1.451452,
+   "day_pct": -0.00291
+  }
+ ],
+ "halt": null,
+ "limits": {
+  "max_gross_x": 2.0,
+  "max_position_pct": 0.2,
+  "max_net_short_pct": 0.5,
+  "halt_daily_loss_pct": 0.05,
+  "halt_drawdown_pct": 0.15,
+  "min_price": 5.0,
+  "max_orders_per_run": 12
+ },
+ "spy": 731.36,
+ "window": {
+  "state": "not_started",
+  "day": 0,
+  "days_total": 60,
+  "days_left": 60,
+  "start": "2026-12-01",
+  "end": "2027-01-30"
+ },
+ "baseline": null,
+ "summary": null
+}
