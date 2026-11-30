@@ -44,6 +44,7 @@ class Planning(unittest.TestCase):
         self.addCleanup(env.stop)
         common._alpaca_days = None
         self.rules = common.load_rules()
+        self.rules["autotrade"] = {"speaker_book": True, "theme_book": True, "exits": True}
 
     def plan(self, episodes, today="2026-11-24"):
         path = Path(self.tmp.name) / "signals.json"

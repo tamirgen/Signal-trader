@@ -68,3 +68,30 @@ thematic:
 shadow:
   enabled: true
   notional_usd: 500
+
+# ---------------------------------------------------------------------------------------------------------
+# THE CONTEST (owner's decision, 2026-11-30): for 60 calendar days, an actively managed, aggressive portfolio
+# (signals plus information from the net; long and short; up to 2x leverage; Claude decides) is compared with the
+# same starting money left in the S&P 500. Paper account only, always.
+contest:
+  start_date: "2026-12-01"     # Day 0: the equity snapshot is taken at the first run after the open
+  days: 60                     # calendar days; measured at the last close on or before start_date + days (2027-01-29)
+
+# Risk limits for the active portfolio. Code has hard ceilings (risk.py); this file can only tighten them.
+risk:
+  max_gross_x: 2.0             # longs + shorts, as a multiple of equity (the broker's own margin limit)
+  max_position_pct: 0.20       # one position, as a fraction of equity
+  max_net_short_pct: 0.50      # total short exposure, as a fraction of equity
+  halt_daily_loss_pct: 0.05    # down this much in a day: no NEW risk until the next day (reductions always allowed)
+  halt_drawdown_pct: 0.15      # down this much from the peak: no NEW risk until the owner says so
+  min_price: 5.0               # no penny stocks
+  max_orders_per_run: 12
+
+# What runs by itself. The contest is managed by Claude through reviewed trade tickets (tickets/), so the
+# old automatic rules-based buying and the automatic 60-day exits are OFF. Signals still flow in as ideas and the
+# shadow account keeps measuring them, giving a "signals alone" comparison.
+autotrade:
+  speaker_book: false          # named-stock signals: recorded as shadow ideas, not bought automatically
+  theme_book: false            # world-event ideas: recorded as shadow ideas, not bought automatically
+  exits: false                 # no automatic sell after 60 trading days
+

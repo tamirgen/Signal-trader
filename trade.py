@@ -130,12 +130,15 @@ def plan_entries(con, rules, tc) -> list[dict]:
             row.update(action="SKIP", note=why, notional=0.0)
         else:
             late = (session - intended).days
-            shadow_only = is_theme and th.get("mode", "paper") != "paper"
+            auto = rules.get("autotrade") or {}
+            shadow_only = (not auto.get("theme_book", True)) if is_theme else (not auto.get("speaker_book", True))
+            if is_theme and th.get("mode", "paper") != "paper":
+                shadow_only = True
             row.update(action="SHADOW" if shadow_only else "BUY",
                        note=(f"{late}d after intended open" if late > 0 else "")
                        + ("" if tc else ("; " if late > 0 else "") + "tradability unchecked (no keys)"))
             if shadow_only:
-                row["note"] = "theme shadow mode: not traded" + ("; " + row["note"] if row["note"] else "")
+                row["note"] = "shadow only (automatic buying is off): recorded, not traded" + ("; " + row["note"] if row["note"] else "")
             exposure[ticker] = held + delta
             if is_theme:
                 theme_tickers.setdefault(s["theme"], set()).add(ticker)

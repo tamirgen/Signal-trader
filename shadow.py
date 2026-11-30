@@ -17,13 +17,13 @@ Bars = dict  # symbol -> {iso date: (open, close)}
 
 
 def shadow_picks(con) -> list[dict]:
-    """Every theme-book pick, any strength, any age."""
+    """Every theme-book pick (any strength, any age) and every eligible named-stock signal."""
     return [dict(r) for r in con.execute(
-        """SELECT s.mention_id, s.ticker, s.theme, s.confidence AS strength, s.hold_days, s.asset AS event,
+        """SELECT s.mention_id, s.ticker, s.theme, s.book, s.confidence AS strength, s.hold_days, s.asset AS event,
                   e.date AS ep_date, e.podcast,
                   EXISTS (SELECT 1 FROM orders o WHERE o.mention_id = s.mention_id AND o.role = 'entry') AS traded
            FROM signals s JOIN episodes e ON e.id = s.episode_id
-           WHERE s.book = 'theme' ORDER BY e.date, s.ticker""")]
+           WHERE s.book = 'theme' OR (s.book = 'speaker' AND s.status = 'eligible') ORDER BY e.date, s.ticker""")]
 
 
 def fetch_bars(symbols, start: dt.date, end: dt.date, feed: str) -> Bars:
@@ -91,8 +91,10 @@ def summarize(rows: list[dict]) -> list[dict]:
             continue
         groups["All ideas"].append(r)
         groups[f"Strength: {r['strength']}"].append(r)
+        groups[f"Signals: {'named stock' if r.get('book') == 'speaker' else 'world event'}"].append(r)
         groups["Traded for real" if r["traded"] else "Not traded for real"].append(r)
-    order = ["All ideas", "Strength: high", "Strength: medium", "Strength: low", "Traded for real", "Not traded for real"]
+    order = ["All ideas", "Signals: named stock", "Signals: world event", "Strength: high", "Strength: medium", "Strength: low",
+             "Traded for real", "Not traded for real"]
     out = []
     for name in order:
         rs = groups.get(name)

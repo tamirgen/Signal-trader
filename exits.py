@@ -13,7 +13,7 @@ import datetime as dt
 import csv
 
 from common import (ET, REPORTS, add_trading_days, assert_paper, connect_alpaca, current_session, db,
-                    exit_coid, fetch_order, save_order)
+                    exit_coid, fetch_order, load_rules, save_order)
 
 
 def due_exits(con, session: dt.date) -> list[dict]:
@@ -38,6 +38,13 @@ def main():
     g.add_argument("--dry-run", action="store_true", help="list due exits only (default)")
     g.add_argument("--paper", action="store_true", help="submit sells on the Alpaca paper account")
     paper = ap.parse_args().paper
+
+    if not (load_rules().get("autotrade") or {}).get("exits", True):
+        print("Automatic exits are off (rules.yaml autotrade.exits): positions are closed only through reviewed trade tickets.")
+        REPORTS.mkdir(exist_ok=True)
+        with open(REPORTS / "exits.csv", "w", newline="") as f:
+            csv.writer(f).writerow(["action", "symbol", "qty", "entry_date", "exit_on", "client_order_id"])
+        return
 
     con = db()
     tc = connect_alpaca(con, require=paper)

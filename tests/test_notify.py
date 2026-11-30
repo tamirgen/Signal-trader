@@ -116,6 +116,15 @@ class WhatIsWorthABuzz(unittest.TestCase):
         self.assertIn("SELL AAPL 2.5000 shares", msg)
         self.assertIn("Paper account", msg)
 
+    def test_claudes_tickets_trigger_an_alert_only_when_sent(self):
+        sent = {"status": "sent", "action": "short", "symbol": "TSLA", "value": 12000, "reason": "Margins are falling and the stock is priced for perfection"}
+        refused = {"status": "refused", "action": "buy", "symbol": "NVDA", "value": 50000, "reason": "Too big"}
+        title, msg = activity.notification({"buys": [], "exits": [], "tickets": [sent, refused]})
+        self.assertEqual(title, "Signal Trader: 1 Claude trade placed")
+        self.assertIn("SHORT TSLA $12,000", msg)
+        self.assertNotIn("NVDA", msg)
+        self.assertIsNone(activity.notification({"buys": [], "exits": [], "tickets": [refused]}))
+
     def test_long_lists_are_cut(self):
         _, msg = activity.notification({"buys": [buy(f"T{i}") for i in range(11)], "exits": []})
         self.assertIn("+3 more", msg)

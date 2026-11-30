@@ -63,6 +63,7 @@ class IngestAndLimits(unittest.TestCase):
         self.addCleanup(env.stop)
         common._alpaca_days = None
         self.rules = common.load_rules()
+        self.rules["autotrade"] = {"speaker_book": True, "theme_book": True, "exits": True}
         self.rules["thematic"].update(mode="paper", max_total_usd=3000,
                                       max_positions_per_theme=2, max_age_days=7)
 
@@ -185,3 +186,35 @@ class BenchmarkIsNeverTraded(unittest.TestCase):
         ep["theme_ideas"][0]["picks"] = ["SPY"]          # even if the universe still listed it
         patched = {**UNIVERSE, "broad_us_equities": {**UNIVERSE["broad_us_equities"], "etfs": ["SPY", "QQQ"]}}
         self.assertEqual(ingest.theme_rows(ep, self.rules, patched), [])
+
+
+class AutomaticBuyingSwitch(unittest.TestCase):
+    """The contest turns automatic rules-based buying off; signals are then recorded as shadow ideas only."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        env = mock.patch.dict(os.environ, {"SIGNAL_DB": str(Path(self.tmp.name) / "t.db")})
+        env.start()
+        self.addCleanup(env.stop)
+        common._alpaca_days = None
+        self.rules = common.load_rules()
+        self.rules["thematic"]["mode"] = "paper"
+
+    def plan(self, **auto):
+        import json
+        self.rules["autotrade"] = {"speaker_book": True, "theme_book": True, "exits": True, **auto}
+        ep = {"id": "e1", "podcast": "P", "source": "S", "date": "2026-11-23", "summary": "", "theme_ideas": [idea(picks=["ITA"])],
+              "mentions": [{"asset": "Nvidia", "sentiment": "bullish", "confidence": "high", "ticker_stated": "NVDA", "speaker": "A", "horizon": "medium"}]}
+        path = Path(self.tmp.name) / "signals.json"
+        path.write_text(json.dumps([ep]))
+        ingest.ingest(path, self.rules)
+        with mock.patch.object(trade, "current_session", return_value=dt.date(2026, 11, 24)):
+            return {r["book"]: r["action"] for r in trade.plan_entries(common.db(), self.rules, None)}
+
+    def test_everything_buys_when_automatic_buying_is_on(self):
+        self.assertEqual(self.plan(), {"speaker": "BUY", "theme": "BUY"})
+
+    def test_signals_become_shadow_ideas_when_it_is_off(self):
+        self.assertEqual(self.plan(speaker_book=False, theme_book=False), {"speaker": "SHADOW", "theme": "SHADOW"})
+        self.assertEqual(self.plan(speaker_book=False), {"speaker": "SHADOW", "theme": "BUY"})

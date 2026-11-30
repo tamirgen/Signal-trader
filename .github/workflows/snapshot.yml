@@ -1,0 +1,39 @@
+name: snapshot
+# Read-only against the broker: records the contest's Day 0 (once), today's log row, and state/portfolio.json
+# (account, positions, limits, halt status) so the next decision starts from fresh numbers. Places no orders.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    permissions:
+      contents: write   # to commit the state files
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python contest.py snapshot
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          ALPACA_BASE_URL: https://paper-api.alpaca.markets
+      - name: Save the state files
+        run: |
+          git config user.name "signal-trader-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state
+          if ! git diff --cached --quiet; then
+            git commit -m "Contest snapshot $(TZ=America/New_York date +%F\ %H:%M)"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi

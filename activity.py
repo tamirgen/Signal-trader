@@ -47,6 +47,10 @@ def build() -> dict:
                 WHERE s.episode_id IN ({q}) ORDER BY s.status, s.episode_id""", new_ids)]
     buys = [r for r in plan if r.get("action") == "BUY"]
     shadow = [r for r in plan if r.get("action") == "SHADOW"]
+    try:
+        tickets = json.loads((REPORTS / "tickets_executed.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        tickets = []
     ideas = []
     try:
         for ep in json.loads((ROOT / "signals.json").read_text()):
@@ -62,6 +66,7 @@ def build() -> dict:
         "episodes": fetch.get("episodes", []),
         "new_signals": signals,
         "buys": buys,
+        "tickets": tickets,
         "shadow": shadow,
         "theme_ideas": ideas,
         "skipped_orders": [r for r in plan if r.get("action") == "SKIP"],
@@ -86,6 +91,15 @@ def to_markdown(a: dict) -> str:
         extra = f", {e['mentions']} views extracted" if e.get("mentions") is not None else ""
         L.append(f"- **{e['podcast']}**: {e['title']} ({e['date']}){link} — {e['status']}"
                  f" · transcript: {e.get('transcript_source', '–')}{extra}")
+
+    tk = a.get("tickets") or []
+    if tk:
+        L += ["", "## Trades by Claude (reviewed tickets)", ""]
+        for t in tk:
+            size = f"${float(t['usd']):,.0f}" if t.get("usd") else f"{t.get('shares')} shares"
+            L += [f"### {str(t.get('action', '')).upper()} {t.get('symbol')} {size} — {t['status']}",
+                  f"- **Why:** {t.get('reason')}  (source: {t.get('source')})",
+                  f"- **Result:** {t.get('note') or t['status']}", ""]
 
     L += ["", "## Trades placed", ""]
     if not a["buys"]:
@@ -140,15 +154,19 @@ def notification(a: dict) -> tuple[str, str] | None:
     nothing to do, or a repeat run (orders already exist) sends nothing, so an alert always means something happened."""
     placed = [b for b in a["buys"] if str(b.get("note", "")).startswith("submitted")]
     sold = [x for x in a["exits"] if x.get("action") == "SELL"]
-    if not placed and not sold:
+    sent = [t for t in a.get("tickets", []) if t.get("status") == "sent"]
+    if not placed and not sold and not sent:
         return None
     parts = []
     if placed:
         parts.append(f"{len(placed)} buy order{'s' if len(placed) != 1 else ''}")
     if sold:
         parts.append(f"{len(sold)} sell order{'s' if len(sold) != 1 else ''}")
+    if sent:
+        parts.append(f"{len(sent)} Claude trade{'s' if len(sent) != 1 else ''}")
     lines = [f"BUY {b['symbol']} ${float(b['notional']):,.0f}" + (" (theme)" if b.get("book") == "theme" else "") for b in placed]
     lines += [f"SELL {x['symbol']} {float(x['qty']):.4f} shares" for x in sold]
+    lines += [f"{str(t['action']).upper()} {t['symbol']} ${float(t.get('value') or 0):,.0f}: {str(t.get('reason'))[:60]}" for t in sent]
     if len(lines) > 8:
         lines = lines[:8] + [f"+{len(lines) - 8} more"]
     return "Signal Trader: " + " and ".join(parts) + " placed", "\n".join(lines) + "\nPaper account. Reasons are in the daily report."

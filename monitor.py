@@ -254,7 +254,7 @@ def shadow_html(shadow_data, enabled: bool) -> str:
                  ("status", "Status"), ("entry_date", "Entry"), ("ret", "Return"), ("spy_ret", "SPY"),
                  ("alpha", "Alpha"), ("pnl", "P&L")]
     recent = sorted([r for r in rows if "ret" in r], key=lambda r: r["ep_date"], reverse=True)[:15]
-    t2 = table([{**r, "theme": r["theme"].replace("_", " ")} for r in recent], pick_cols, fmt)
+    t2 = table([{**r, "theme": (r.get("theme") or "named stock").replace("_", " ")} for r in recent], pick_cols, fmt)
     return t1 + '<div style="height:12px"></div>' + t2
 
 
