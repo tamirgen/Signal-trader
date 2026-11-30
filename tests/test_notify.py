@@ -77,10 +77,17 @@ class ServerCheck(unittest.TestCase):
             lines = '{"id":"zzz","event":"message"}\n{"id":"abc123","event":"message"}\n'
             with mock.patch("urllib.request.urlopen", return_value=self.fake(lines)):
                 self.assertTrue(notify.server_has_message("abc123"))
-            with mock.patch("urllib.request.urlopen", return_value=self.fake('{"id":"zzz"}\n')):
+            with mock.patch("urllib.request.urlopen", return_value=self.fake('{"id":"zzz"}\n')), mock.patch("time.sleep"):
                 self.assertFalse(notify.server_has_message("abc123"))
             with mock.patch("urllib.request.urlopen", side_effect=OSError("down")):
                 self.assertIsNone(notify.server_has_message("abc123"))
+
+    def test_a_message_saved_a_moment_late_is_still_found(self):
+        late = [self.fake('{"id":"zzz"}\n'), self.fake('{"id":"zzz"}\n{"id":"abc123"}\n')]
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": TOPIC}), mock.patch("urllib.request.urlopen", side_effect=late), \
+                mock.patch("time.sleep") as slept:
+            self.assertTrue(notify.server_has_message("abc123"))
+            self.assertEqual(slept.call_count, 1)
 
     def test_no_check_without_an_id_or_a_valid_topic(self):
         self.assertIsNone(notify.server_has_message(None))

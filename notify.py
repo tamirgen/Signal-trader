@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 TOPIC_RE = re.compile(r"^[A-Za-z0-9_-]{16,64}$")        # long enough that it cannot be guessed
@@ -67,27 +68,30 @@ def send(title: str, message: str, *, priority: str = "default", tags: str = "",
         return False
 
 
-def server_has_message(message_id: str | None) -> bool | None:
-    """Ask the push service whether it is holding our last message for the topic. True / False, or None if the
-    check itself could not be made. This separates "we never delivered it" from "your phone is not subscribed"."""
+def server_has_message(message_id: str | None, attempts: int = 5, wait: float = 2.0) -> bool | None:
+    """Ask the push service whether it is holding our last message for the topic. The service saves messages a moment
+    after accepting them, so this retries for a few seconds. True / False, or None if the check could not be made.
+    It separates "we never delivered it" from "your phone is not subscribed to this topic"."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not message_id or topic_problem(topic):
         return None
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").strip().rstrip("/")
-    try:
-        req = urllib.request.Request(f"{server}/{topic}/json?poll=1&since=all", headers={"User-Agent": "signal-trader/1.0"})
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            status = resp.status
-            lines = resp.read(200000).decode("utf-8", "ignore").splitlines()
-        events = [json.loads(l) for l in lines if l.strip()]
-        kinds = {}
-        for e in events:
-            kinds[e.get("event", "?")] = kinds.get(e.get("event", "?"), 0) + 1
-        print(f"server check: HTTP {status}, the topic holds {len(events)} item(s) {kinds}")   # counts only, no content
-        return any(e.get("id") == message_id for e in events)
-    except Exception as exc:
-        print(f"notifications: server check could not run ({type(exc).__name__})")
-        return None
+    events: list = []
+    for attempt in range(attempts):
+        try:
+            req = urllib.request.Request(f"{server}/{topic}/json?poll=1&since=all", headers={"User-Agent": "signal-trader/1.0"})
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                lines = resp.read(200000).decode("utf-8", "ignore").splitlines()
+            events = [json.loads(l) for l in lines if l.strip()]
+        except Exception as exc:
+            print(f"notifications: server check could not run ({type(exc).__name__})")
+            return None
+        if any(e.get("id") == message_id for e in events):
+            print(f"server check: found after {attempt + 1} try/tries; the topic holds {len(events)} message(s)")   # counts only
+            return True
+        time.sleep(wait)
+    print(f"server check: not found after {attempts} tries; the topic holds {len(events)} message(s)")
+    return False
 
 
 def main() -> None:
@@ -96,10 +100,10 @@ def main() -> None:
         if send("Signal Trader test", "If you can read this on your phone, notifications work.", tags="white_check_mark"):
             found = server_has_message(LAST_ID)
             if found:
-                print("server check: the service is holding the message on your topic. If your phone shows nothing, "
-                      "the phone's app is not subscribed to this exact topic, or notifications are blocked on the phone.")
+                print("RESULT: the service is holding the message on your topic, so sending works. If your phone shows "
+                      "nothing, the phone's app is not subscribed to this exact topic, or notifications are blocked on the phone.")
             elif found is False:
-                print("server check: the service did NOT keep the message; the problem is on the sending side.")
+                print("RESULT: the service did not keep the message; the problem is on the sending side.")
     elif args[:1] == ["--failure"]:
         url = args[1] if len(args) > 1 else None
         send("Signal Trader: daily run FAILED", "The daily run failed. Tap to see why. No new orders from that run can be assumed.",
