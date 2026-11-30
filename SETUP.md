@@ -97,4 +97,7 @@ Create two cron jobs with these settings (identical except the time):
 
 **C. Test:** run one job manually from cron-job.org, then open the repo's Actions tab: a new `daily` run should start within seconds. (On a weekend or holiday the run just fetches episodes and does not trade.)
 
+**Optional third job, for fresher prices in the phone app:** a job with the same settings but the URL
+`https://api.github.com/repos/tamirgen/Signal-trader/actions/workflows/refresh.yml/dispatches`, Monday to Friday, every 15 minutes between 09:30 and 16:00 America/New_York. This replaces GitHub's own 15-minute schedule, which may also run late. (The phone app's Refresh button can only show what has been published, so this is what keeps the prices current.)
+
 Never paste the token into a chat. If it leaks, delete it in GitHub and make a new one.
