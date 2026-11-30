@@ -42,6 +42,10 @@ Neither changes live trading during the 60-day test.
 | P1 | Record `published_at` and `retrieved_at` for every episode, plus a hash of the transcript (transcript itself kept private, not in this public repo) | Measures the lag from signal to trade and protects against look-ahead; lets us re-check extractions. |
 | P2 | Add random-pick and momentum baselines to the shadow account | Shows whether the signals beat simply picking from the same list. |
 
+## Decision needed from the owner
+
+- **AI-discretion trading** (DECISIONS.md, 2026-11-30): choose A (separate $2,000 sleeve, recommended), B (apply to the main book, ends the clean test) or C (leave as is). Nothing is built until you choose.
+
 ## Milestones
 
 - 2026-12-11: two-week review (scheduled). 2026-12-28: one-month review (scheduled).
