@@ -15,7 +15,6 @@ Last updated 2026-11-29.
 | 4 | Tell us what is wrong with the Table Four 2026-11-20 metadata, then lift the exclusion in `rules.yaml` | Owner | 3 episodes (Micron, AMAT, Intel, Nebius, CoreWeave...) are being ignored. |
 | 5 | Turn on 2-step login on GitHub, Alpaca, Anthropic, Deepgram (steps in SECURITY.md) | Owner | 10 minutes. Do this first, before anything else on the security list. |
 | 6 | Alert when **no run happened** by 10:00 ET (a missed run is silent today; failures and placed orders already send a phone message once ntfy is set up) | Claude | Needs an outside check; see SETUP.md section 5. |
-| 6b | Set up phone notifications (SETUP.md section 6, 5 minutes) | Owner | Install ntfy, make a topic, add the `NTFY_TOPIC` secret, run notify-test. |
 | 7 | Verify extracted quotes against the transcript and flag ones that don't appear | Claude | Quotes are currently model output, unchecked. |
 | 8 | More tests for the paths never run live: exits, partial fills, rejected orders, daylight-saving change | Claude | Exits first happen ~2027-02-25. |
 | 9 | Weekly check of the shadow account: does the "strength" rating predict anything? | Claude | High-strength ideas did worse than low so far. |
@@ -67,6 +66,7 @@ Neither changes live trading during the 60-day test.
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
 - 2026-11-29: Interim precise starts (9:35 ET and 3:07 PM ET weekdays) via the Claude working session, GitHub's cron kept as a fallback. Separate unattended Claude sessions were tried and do not work (no repo access).
 - 2026-11-29: Security hardening round 1: hard order limits in code, pinned GitHub Actions and dependencies, least-privilege workflow permissions, weekly update checks, security policy tests.
+- 2026-11-30: Phone notifications working (ntfy): an alert when orders are placed and when a daily run fails; confirmed on the owner's phone.
 - 2026-11-30: Phone app: real Refresh and Full dashboard buttons moved to the top, with a status line showing price age and the result of each refresh.
 - 2026-11-29: Phone web app with 15-minute price refresh; "60-day result" scorecard (finished positions vs the same dollars in the S&P 500) on the dashboard and the app.
 - 2026-11-27: First paper orders placed (six $500 positions).
