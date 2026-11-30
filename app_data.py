@@ -17,7 +17,7 @@ def _lot_day_base(lot: dict, prev_close: float | None, today: str) -> float | No
 
 
 def build(rows: list[dict], quotes: dict, today: str, updated_at: str, market_open: bool | None,
-          names: dict | None = None, spy_symbol: str = "SPY") -> dict:
+          names: dict | None = None, spy_symbol: str = "SPY", fx: dict | None = None) -> dict:
     """rows: monitor.build_rows output. quotes: {symbol: {"last": float, "prev": float | None}}."""
     names = names or {}
     held, closed = {}, []
@@ -62,7 +62,7 @@ def build(rows: list[dict], quotes: dict, today: str, updated_at: str, market_op
     done = portfolio_summary([r for r in rows if r.get("status") == "closed"])
     next_exit = min((p["planned_exit"] for p in positions), default=None)
     out = {"updated_at": updated_at, "market_open": market_open, "positions": positions, "closed": closed,
-           "summary": None, "next_exit": next_exit,
+           "summary": None, "next_exit": next_exit, "fx": fx,   # fx: display-only euro rate; every amount here is in USD
            "finished": None if not done else {
                "positions": done["positions"], "pnl": done["pnl"], "pnl_pct": done["ret"], "spy_pnl": done["spy_pnl"],
                "spy_pct": done["spy_ret"], "diff": done["diff"], "diff_pct": done["excess_ret"],

@@ -61,6 +61,8 @@ li.open .detail{display:block}
 .btn.bad{background:var(--neg);border-color:var(--neg);color:var(--on-accent)}
 .ico{display:inline-block;font-size:18px;line-height:1} .busy .ico{animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.btn.small{flex:none;min-height:36px;padding:0 14px;font-size:13px;margin:8px 0 12px}
+#fxnote{font-size:12px;line-height:1.5}
 .status{font-size:12px;color:var(--mute);text-align:center;margin:0 0 14px;min-height:18px}
 footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-height:1.9}
 .skeleton{height:120px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
@@ -79,18 +81,23 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <div id="err" hidden class="err"></div>
 <main id="main"><div class="skeleton"></div></main>
 <footer>
-  <div>Paper money only · app v3</div>
+  <div id="fxnote"></div>
+  <div>Paper money only · app v4</div>
 </footer>
 <script>
 "use strict";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const usd = (v, signed) => { if (v == null || isNaN(v)) return "–"; const s = Math.abs(v).toLocaleString("en-US", {style:"currency", currency:"USD"});
-  return signed ? (v < 0 ? "−" : "+") + s : (v < 0 ? "−" + s : s); };
+const usd = (v, signed) => { if (v == null || isNaN(v)) return "\u2013"; const eur = useEur(); const x = eur ? v * fx.per_usd : v;
+  const s = Math.abs(x).toLocaleString("en-US", {style: "currency", currency: eur ? "EUR" : "USD"});
+  return signed ? (v < 0 ? "\u2212" : "+") + s : (v < 0 ? "\u2212" + s : s); };
 const pct = (v) => v == null || isNaN(v) ? "–" : (v < 0 ? "−" : "+") + Math.abs(v * 100).toFixed(2) + "%";
 const cls = (v) => v == null || Math.abs(v) < 0.00005 ? "flat" : v > 0 ? "pos" : "neg";
 const tone = (v) => cls(v) === "flat" ? "" : cls(v);
 let data = null, sort = "value", openTicker = null, lastChecked = null, note = "", noteTimer = null;
+let cur = "EUR", fx = null;   // amounts are US dollars in the data; shown in euros by default (display only)
+try { cur = localStorage.getItem("cur") || "EUR"; fx = JSON.parse(localStorage.getItem("fx") || "null"); } catch (_) {}
+const useEur = () => cur === "EUR" && fx && fx.per_usd > 0;
 
 function ago(iso) {
   if (!iso) return "–";
@@ -109,6 +116,16 @@ function showStatus() {
   $("status").textContent = note ? note + " · " + t : t;
 }
 function flash(msg) { note = msg; showStatus(); clearTimeout(noteTimer); noteTimer = setTimeout(() => { note = ""; showStatus(); }, 7000); }
+
+function showFx() {
+  const el = $("fxnote"); if (!el) return;
+  let msg;
+  if (useEur()) msg = `Amounts shown in \u20ac at the ECB rate of ${esc(fx.date)} (\u20ac1 = $${(1 / fx.per_usd).toFixed(4)}). Trades and the test are in US dollars.`;
+  else if (cur === "EUR") msg = "Euro rate not available yet, so amounts are shown in US dollars.";
+  else msg = "Amounts shown in US dollars, the currency of the account and the test.";
+  const other = cur === "EUR" ? "Show in $" : "Show in \u20ac";
+  el.innerHTML = `<div>${msg}</div><button id="curBtn" class="btn small" type="button">${other}</button>`;
+}
 
 function hero(s) {
   return `<section class="hero">
@@ -159,7 +176,7 @@ function render() {
   if (!data) return;
   const mk = $("mkt"); mk.className = "mkt" + (data.market_open ? " open" : "");
   mk.lastChild.textContent = data.market_open == null ? "" : data.market_open ? "Market open" : "Market closed";
-  showStatus();
+  showStatus(); showFx();
   if (!data.summary) {
     main.innerHTML = `<div class="empty"><b>No positions yet</b><br>Orders are placed on trading days. This page fills in once the first order is filled.</div>`;
     return;
@@ -176,14 +193,15 @@ function render() {
   const closed = (data.closed || []).map((c) => `<li><div class="row" style="cursor:default"><div><div class="t">${esc(c.ticker)}</div><div class="n">${esc(c.entry_date)} → ${esc(c.exit_date || "")}</div></div>
       <div class="r"><span class="pill ${cls(c.pnl)}">${usd(c.pnl, true)} · ${pct(c.pnl_pct)}</span></div></div></li>`).join("");
   main.innerHTML = hero(data.summary) +
-    `<div class="sorts">${sortBtn("value", "Biggest")}${sortBtn("pnl", "Profit $")}${sortBtn("pct", "Profit %")}${sortBtn("day", "Today")}</div>` +
+    `<div class="sorts">${sortBtn("value", "Biggest")}${sortBtn("pnl", "Profit")}${sortBtn("pct", "Profit %")}${sortBtn("day", "Today")}</div>` +
     `<ul>${list.map(rowHtml).join("")}</ul>` + finished +
     (closed ? `<h2>Sold</h2><ul>${closed}</ul>` : "");
 }
 
 document.addEventListener("click", (e) => {
   const r = e.target.closest(".row[data-t]"); const s = e.target.closest("button[data-s]");
-  if (r) { openTicker = openTicker === r.dataset.t ? null : r.dataset.t; render(); }
+  if (e.target.closest("#curBtn")) { cur = cur === "EUR" ? "USD" : "EUR"; try { localStorage.setItem("cur", cur); } catch (_) {} render(); }
+  else if (r) { openTicker = openTicker === r.dataset.t ? null : r.dataset.t; render(); }
   else if (s) { sort = s.dataset.s; try { localStorage.setItem("sort", sort); } catch (_) {} render(); }
 });
 
@@ -197,6 +215,7 @@ async function load(manual) {
     const res = await fetch("data.json?t=" + Date.now(), {cache: "no-store"});
     if (!res.ok) throw new Error("HTTP " + res.status);
     data = await res.json(); lastChecked = new Date(); err.hidden = true;
+    if (data.fx && data.fx.per_usd > 0) { fx = data.fx; try { localStorage.setItem("fx", JSON.stringify(fx)); } catch (_) {} }
     outcome = data.updated_at === before ? "same" : "new";
     render();
     if (manual) flash(outcome === "same" ? "No newer prices published yet" : "Updated with newer prices");

@@ -409,8 +409,11 @@ def main():
         print(f"  portfolio: invested ${ps['invested']:,.0f}, P&L ${ps['pnl']:+,.2f} ({ps['ret']:+.2%}); "
               f"same $ in SPY ${ps['spy_pnl']:+,.2f} ({ps['spy_ret']:+.2%}); difference ${ps['diff']:+,.2f}")
     from app_data import build as build_app_data
+    from fx import usd_to_eur
+    rate = usd_to_eur()
+    print("  euro rate:", f"1 USD = {rate['per_usd']:.4f} EUR ({rate['source']}, {rate['date']})" if rate else "unavailable (app keeps its last rate)")
     app = build_app_data(rows, quotes, common_now().date().isoformat(), dt.datetime.now(dt.timezone.utc).isoformat(),
-                         market_open, names, rules["benchmark"]["symbol"])
+                         market_open, names, rules["benchmark"]["symbol"], rate)
     REPORTS.mkdir(exist_ok=True)
     (REPORTS / "app_data.json").write_text(json.dumps(app))
     shadow_on = bool((rules.get("shadow") or {}).get("enabled"))

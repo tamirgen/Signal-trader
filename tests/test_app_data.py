@@ -68,6 +68,13 @@ class Build(unittest.TestCase):
         self.assertIsNone(d["finished"])
         self.assertTrue(d["next_exit"])
 
+    def test_display_rate_is_carried_and_amounts_stay_in_dollars(self):
+        fx = {"currency": "EUR", "per_usd": 0.86, "date": "2026-11-27", "source": "ECB"}
+        d = app_data.build([row("AAPL", 100, 5, 110)], {"AAPL": {"last": 110, "prev": 104}}, "2026-11-30", "t", True, fx=fx)
+        self.assertEqual(d["fx"], fx)
+        self.assertAlmostEqual(d["summary"]["value"], 550)              # still US dollars; the app converts for display
+        self.assertIsNone(app_data.build([], {}, "2026-11-30", "t", True)["fx"])
+
     def test_nothing_held_yet(self):
         d = app_data.build([{"ticker": "AAPL", "status": "not placed"}], {}, "2026-11-27", "t", True)
         self.assertEqual((d["positions"], d["summary"]), ([], None))
