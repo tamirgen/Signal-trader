@@ -19,6 +19,7 @@ Last updated 2026-11-29.
 | 13 | Should the public dashboard and app stay public during the paper test? | Positions are visible to anyone with the link (paper money only). | Owner decision; mandatory change before real money (see SECURITY.md). |
 | 14 | If a transcript makes Claude refuse, or Claude is overloaded, does the daily run degrade gracefully? | A bad day should not block trading or reports. | Error paths are coded and unit-tested, but not seen live. |
 | 15 | Is it legitimate to publish transcript-derived summaries and short quotes of podcasts in a public repo and dashboard? | Terms of use and copyright of the shows and the transcription service; any licensed data would be worse. | Check each show's and provider's terms; if in doubt keep transcripts and quotes private and publish only our own analysis and numbers. |
+| 16 | Does paper trading flatter aggressive tactics (shorting, leverage)? | Paper fills have no slippage, borrow fees, margin interest or short squeezes, so an aggressive result is overstated. | Treat any aggressive outperformance as an upper bound; compare risk (drawdown, volatility), not only return. |
 
 ## Resolved
 

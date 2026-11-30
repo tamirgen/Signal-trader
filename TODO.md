@@ -43,7 +43,7 @@ Neither changes live trading during the 60-day test.
 
 ## Decision needed from the owner
 
-- **AI-discretion trading** (DECISIONS.md, 2026-11-30): choose A (separate $2,000 sleeve, recommended), B (apply to the main book, ends the clean test) or C (leave as is). Nothing is built until you choose.
+- **Say "go" on the active-vs-passive contest** (DECISIONS.md, 2026-11-30) and confirm: (1) 60 *calendar* days (ends 2027-01-29) or 60 *trading* days (ends 2027-02-24); (2) the proposed risk limits. Then Claude builds: limits and trade-ticket executor, active-vs-S&P tracking and dashboard, switch off automatic rules-based buying (signals become inputs; the shadow account keeps measuring them), and a Day 0 equity snapshot.
 
 ## Milestones
 
