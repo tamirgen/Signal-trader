@@ -8,8 +8,8 @@ Watches finance podcasts, YouTube channels and Fed press conferences for new epi
 |---|---|
 | **My actual investments** (positions, orders, balance; paper money) | https://app.alpaca.markets → switch to **Paper** (top left) → **Positions**, **Orders**, **Portfolio** |
 | **Performance vs SPY, leaderboard, recent signals** | Dashboard: https://tamirgen.github.io/Signal-trader/ |
-| **What happened today and why** | `activity/` folder: one file per day, https://github.com/tamirgen/signal-trader/tree/main/activity |
-| **Did the daily job run, did anything fail** | https://github.com/tamirgen/signal-trader/actions |
+| **What happened today and why** | `activity/` folder: one file per day, https://github.com/tamirgen/Signal-trader/tree/main/activity |
+| **Did the daily job run, did anything fail** | https://github.com/tamirgen/Signal-trader/actions |
 | **Every signal extracted so far** | `signals.json` |
 
 Nothing here is done by hand. Each morning GitHub runs the code in this repo (no person or AI chat is involved), and the code places the orders in your Alpaca paper account.

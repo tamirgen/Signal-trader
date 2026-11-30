@@ -2,7 +2,7 @@
 
 Three one-time steps. Do them in any order; each takes a few minutes. **Never paste a key into a chat, an issue or a file in the repo.** Keys go only into GitHub's secret form (steps 1 and 2).
 
-Repo: https://github.com/tamirgen/signal-trader
+Repo: https://github.com/tamirgen/Signal-trader
 
 ---
 
@@ -16,7 +16,10 @@ Claude reads each transcript and extracts the signals. This is a separate accoun
 4. Create the key: **Settings → API keys → Create key**. Name it `signal-trader`.
 5. **Copy the key now** (starts with `sk-ant-`). It is shown only once.
 6. Add it to GitHub:
-   1. Open https://github.com/tamirgen/signal-trader/settings/secrets/actions.
+   1. Open this page (you must be signed in to GitHub as the repository owner):
+
+      https://github.com/tamirgen/Signal-trader/settings/secrets/actions
+
    2. Click **New repository secret**.
    3. **Name:** `ANTHROPIC_API_KEY` (exactly, all capitals).
    4. **Secret:** paste the key. Click **Add secret**.
@@ -35,7 +38,10 @@ Cost: roughly $0.50 per two-hour episode (check Deepgram's pricing page for the 
 
 ## 3. Turn on the dashboard (GitHub Pages)
 
-1. Open https://github.com/tamirgen/signal-trader/settings/pages.
+1. Open this page (signed in as the owner):
+
+   https://github.com/tamirgen/Signal-trader/settings/pages
+
 2. Under **Build and deployment**, find **Source** and choose **GitHub Actions** from the dropdown. It saves automatically.
 3. Next time the daily job runs, the dashboard appears at **https://tamirgen.github.io/Signal-trader/**.
 
@@ -45,7 +51,10 @@ The repo is public, so the dashboard is public: it shows paper positions, P&L an
 
 ## 4. Test it
 
-1. Open https://github.com/tamirgen/signal-trader/actions/workflows/daily.yml.
+1. Open this page:
+
+   https://github.com/tamirgen/Signal-trader/actions/workflows/daily.yml
+
 2. Click **Run workflow** (grey button, right side), then the green **Run workflow** in the dropdown.
 3. Wait 2–10 minutes (episodes take longer to transcribe), then click the run to open it.
 4. Check the results:
@@ -112,9 +121,22 @@ Nothing else: runs that do nothing stay silent, so a buzz always means something
 1. **Install the free "ntfy" app** (App Store for iPhone, Google Play for Android). Allow notifications when asked.
 2. **Make up a long random topic name**, 20 to 40 letters and digits, for example from your password manager. It is the only password on the free service, so don't reuse a word you'd guess and don't share it. Never put it in the repo or in a chat with others.
 3. In the app tap **+** (Subscribe to topic), type that name, keep the default server (ntfy.sh), and subscribe.
-4. In GitHub, open https://github.com/tamirgen/Signal-trader/settings/secrets/actions, click **New repository secret**, name it **`NTFY_TOPIC`**, paste the same topic name, and save.
+4. In GitHub, open this page (signed in as the owner):
+
+   https://github.com/tamirgen/Signal-trader/settings/secrets/actions
+
+   Click **New repository secret**, name it **`NTFY_TOPIC`**, paste the same topic name, and save.
 5. **Test it:** Actions tab, **notify-test**, **Run workflow**. Within seconds your phone should show "Signal Trader test". If not: check the topic matches exactly in both places and notifications are allowed for the app.
 
 What a real alert looks like: "Signal Trader: 2 buy orders placed" with lines such as "BUY SMH $500" and a link that opens the phone app.
 If you ever want to stop it, delete the `NTFY_TOPIC` secret. If you think the topic leaked, make a new one and replace both.
+
+---
+
+## If a GitHub link does not open
+
+- **Pages under Settings need you to be signed in as the repository owner** (`tamirgen`). Signed out or on another account, GitHub shows "404 Not Found". Sign in first, then open the link again.
+- If a link ends with a full stop or comma when you paste it, delete that last character.
+- Without links: go to github.com, click your profile picture, **Your repositories**, **Signal-trader**. Then:
+  **Settings** tab, then **Secrets and variables**, then **Actions** (for secrets and variables), or **Pages** (for the dashboard); the **Actions** tab (to run a workflow).
 
