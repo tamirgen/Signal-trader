@@ -1,0 +1,39 @@
+name: tickets-check
+# Dry run of the ticket executor against the REAL paper account's data (assets, prices, positions, limits) using
+# throw-away example tickets created on the runner. Places no orders and never reads tickets/.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Write example tickets (not committed)
+        run: |
+          mkdir -p /tmp/dry
+          TODAY=$(TZ=America/New_York date +%F)
+          cat > /tmp/dry/example.yaml <<EOF
+          date: $TODAY
+          tickets:
+            - {id: dry-buy-msft, action: buy, symbol: MSFT, usd: 5000, source: discretionary, reason: "Dry run: ordinary large-cap purchase"}
+            - {id: dry-short-tsla, action: short, symbol: TSLA, usd: 5000, source: discretionary, reason: "Dry run: short a liquid large-cap"}
+            - {id: dry-sell-aapl, action: sell, symbol: AAPL, shares: all, source: signal, reason: "Dry run: close an existing long position"}
+            - {id: dry-too-big, action: buy, symbol: NVDA, usd: 60000, source: signal, reason: "Dry run: must be refused (over 20% of equity)"}
+            - {id: dry-benchmark, action: buy, symbol: SPY, usd: 1000, source: news, reason: "Dry run: must be refused (benchmark fund)"}
+            - {id: dry-leveraged, action: buy, symbol: TQQQ, usd: 1000, source: news, reason: "Dry run: must be refused (leveraged fund)"}
+            - {id: dry-penny, action: buy, symbol: SNDL, usd: 1000, source: news, reason: "Dry run: low-priced stock, refused if under five dollars"}
+          EOF
+      - run: TICKETS_DIR=/tmp/dry python execute_tickets.py
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          ALPACA_BASE_URL: https://paper-api.alpaca.markets

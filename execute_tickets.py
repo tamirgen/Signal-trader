@@ -24,6 +24,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import math
+import os
 import re
 import sys
 from pathlib import Path
@@ -33,7 +34,7 @@ import yaml
 import risk
 from common import REPORTS, ROOT, assert_paper, connect_alpaca, fetch_order, latest_prices, load_rules, now_et
 
-TICKETS_DIR = ROOT / "tickets"
+TICKETS_DIR = ROOT / "tickets"          # a dry run may point elsewhere with the TICKETS_DIR environment variable
 OUT = REPORTS / "tickets_executed.json"
 ACTIONS = {"buy", "sell", "short", "cover"}
 SOURCES = {"signal", "theme", "news", "discretionary"}
@@ -164,7 +165,7 @@ def run(tc, rules: dict, tickets: list[dict], today: dt.date, paper: bool, state
             market_open = bool(tc.get_clock().is_open)
         except Exception:
             market_open = False
-    if not market_open:
+    if not market_open and paper:                      # a dry run sends nothing, so it can show the plan at any time
         return results + [{**res, "status": "waiting", "note": "market is closed; will run at the next scheduled run"} for _, res in pending]
 
     state = state or contest.collect(tc, rules, today)
@@ -220,7 +221,7 @@ def run(tc, rules: dict, tickets: list[dict], today: dt.date, paper: bool, state
 def main() -> None:
     paper = "--paper" in sys.argv[1:]
     rules = load_rules()
-    tickets = load_tickets()
+    tickets = load_tickets(Path(os.environ["TICKETS_DIR"]) if (not paper and os.environ.get("TICKETS_DIR")) else TICKETS_DIR)
     if not tickets:
         print("tickets: none")
         REPORTS.mkdir(exist_ok=True)
