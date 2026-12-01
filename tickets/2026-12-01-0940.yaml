@@ -1,0 +1,39 @@
+# Day 0 opening book (2026-12-01, 9:40 ET). About 30% invested, 70% cash kept for the Fed week (Dec 8-9).
+date: 2026-12-01
+tickets:
+  - id: 20261201-0940-01
+    action: buy
+    symbol: MU
+    usd: 6000
+    source: signal
+    reason: "Table Four (high confidence): about 75% of 2027 memory supply already sold under long-term deals, large free cash flow, low multiple. Wrong if AI capex guidance is cut or memory prices roll over."
+  - id: 20261201-0940-02
+    action: buy
+    symbol: AMAT
+    usd: 5000
+    source: signal
+    reason: "Table Four (high confidence): chip-equipment market guided to grow over 30% in 2027, advanced packaging exposure, Q4 revenue up 53%. Wrong if equipment orders slow or new export limits hit sales."
+  - id: 20261201-0940-03
+    action: buy
+    symbol: XLF
+    usd: 5000
+    source: signal
+    reason: "Fed chair said inflation is too high and growth strong, a December hike is live; banks tend to gain from higher rates and strong growth. Wrong if credit losses rise (private-credit stress) or the Fed pauses and yields fall."
+  - id: 20261201-0940-04
+    action: short
+    symbol: TLT
+    usd: 5000
+    source: signal
+    reason: "Two sources agree: the Fed chair sees hike risk, and Table Four's Eichhorn says long yields rise on heavy government and hyperscaler debt issuance. Also offsets rate risk in the stock longs. Wrong if growth scares or a Fed pause pushes long bonds up."
+  - id: 20261201-0940-05
+    action: short
+    symbol: USO
+    usd: 4000
+    source: signal
+    reason: "Two sources lean bearish on oil: All-In (Brent 110 to 70 if the Iran war ends) and Table Four (oil back near 82, China demand may have peaked). Wrong if the war flares and oil spikes; small size for that reason."
+  - id: 20261201-0940-06
+    action: buy
+    symbol: JETS
+    usd: 4000
+    source: theme
+    reason: "Same macro view as the oil short from two sources: lower fuel and an end to the Iran war help airlines. Wrong if oil rises or demand weakens; small size."
