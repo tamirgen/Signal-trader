@@ -7,7 +7,6 @@ Last updated 2026-12-01.
 
 | # | Item | Owner | Notes |
 |---|---|---|---|
-| 1b | Set up the durable on-time start with a free external scheduler (SETUP.md section 5, about 15 minutes) | Owner | The interim start stops working if the Claude session ends. |
 | 2 | Open the phone app on a real phone and confirm it looks right and installs. Close and reopen it once after the update so the new buttons load | Owner | https://tamirgen.github.io/Signal-trader/app/ |
 | 2b | Confirm the outside 15-minute refresh job (cron-job.org) keeps arriving each trading day; its token expires 2027-03-01 | Claude | Set up 2026-12-01; test run returned 204. |
 | 3 | Review `universe.yaml` (19 themes, ~113 tickers): remove anything you don't want to own | Owner | Drafted by Claude, never reviewed by a human. |
@@ -64,6 +63,7 @@ Neither changes live trading during the 60-day test.
 
 ## Done
 
+- 2026-12-01: Outside backup for the daily run on cron-job.org (9:45, 15:45, 16:45 ET weekdays); test run succeeded.
 - 2026-12-01: App v6: the market badge says pre-market, after hours, or when it next opens (in your time).
 - 2026-12-01: Two-step login on GitHub, Alpaca, cron-job.org and the email account; Anthropic spend limit advised. Outside 15-minute refresh job created on cron-job.org (token scoped to Actions on this repo). Daily heartbeat messages at the open and close, with a 4:10 PM closing run.
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
