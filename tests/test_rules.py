@@ -51,14 +51,17 @@ class SignalFilter(unittest.TestCase):
         self.assertIsNone(normalize_ticker("AMD, MU"))
         self.assertIsNone(normalize_ticker(""))
 
-    def test_table_four_2026_11_20_is_excluded(self):
-        self.assertIsNotNone(episode_exclusion({"podcast": "Table Four", "date": "2026-11-20"}, RULES))
-        self.assertIsNotNone(episode_exclusion({"podcast": "Table Four Weekly", "date": "2026-11-20"}, RULES))
-        self.assertIsNone(episode_exclusion({"podcast": "Table Four", "date": "2026-11-21"}, RULES))
-        self.assertIsNone(episode_exclusion({"podcast": "All-In", "date": "2026-11-20"}, RULES))
+    def test_the_three_hand_made_table_four_entries_are_excluded(self):
+        for eid in ("table-four-2026-11-20-1jyu", "table-four-2026-11-20-dtu0", "table-four-2026-11-20-t5gq"):
+            self.assertIsNotNone(episode_exclusion({"id": eid, "podcast": "Table Four", "date": "2026-11-20"}, RULES), eid)
+        self.assertIsNone(episode_exclusion({"id": "table-four-2026-11-21-abcd", "podcast": "Table Four", "date": "2026-11-21"}, RULES))
+        self.assertIsNone(episode_exclusion({"id": "all-in-2026-11-20-x", "podcast": "All-In", "date": "2026-11-20"}, RULES))
+
+    def test_the_real_11_20_episode_from_the_feed_is_not_excluded(self):
+        self.assertIsNone(episode_exclusion({"id": "table-four-2026-11-20-9f3a", "podcast": "Table Four", "date": "2026-11-20"}, RULES))
 
     def test_excluded_episode_mentions_are_all_skipped(self):
-        ep = {"id": "t4", "podcast": "Table Four", "date": "2026-11-20", "mentions": [mention()]}
+        ep = {"id": "table-four-2026-11-20-1jyu", "podcast": "Table Four", "date": "2026-11-20", "mentions": [mention()]}
         [(_, _, _, reason)] = classify_episode(ep, RULES)
         self.assertTrue(reason.startswith("episode excluded"))
 

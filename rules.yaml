@@ -9,6 +9,7 @@ eligibility:
 episode_exclusions:
   - podcast_prefix: "Table Four"
     date: "2026-11-20"
+    ids: [table-four-2026-11-20-1jyu, table-four-2026-11-20-dtu0, table-four-2026-11-20-t5gq]   # the three hand-made entries; the real episode, fetched from the feed, is not excluded
     reason: "Table Four 2026-11-20 metadata is wrong, pending fix"
 
 # Position sizing, for every trade in both books. Orders are market orders (time in force DAY).

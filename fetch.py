@@ -376,7 +376,7 @@ def run(dry: bool) -> dict:
                 getter = lambda it: (lambda: (pdf_text(http_get(it["pdf"])), "Fed transcript PDF"))  # noqa: E731
             else:
                 raise ValueError(f"unknown source type {src['type']}")
-            new = select_new(items, set(s_state.get("seen", [])), st["lookback_days"], 50, today)
+            new = select_new(items, set(s_state.get("seen", [])), src.get("lookback_days", st["lookback_days"]), 50, today)
             entry.update(status="ok", latest=max((i["published"] for i in items if i["published"]), default=None),
                          new=len(new))
             if entry["latest"]:

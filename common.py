@@ -108,6 +108,8 @@ def normalize_ticker(raw: str | None, aliases: dict | None = None) -> str | None
 def episode_exclusion(ep: dict, rules: dict) -> str | None:
     for ex in rules.get("episode_exclusions") or []:
         if (ep.get("podcast") or "").startswith(ex["podcast_prefix"]) and ep.get("date") == ex["date"]:
+            if ex.get("ids") and ep.get("id") not in ex["ids"]:      # a rule with ids covers only those episodes
+                continue
             return ex.get("reason") or "episode excluded"
     return None
 

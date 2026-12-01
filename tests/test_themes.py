@@ -98,7 +98,7 @@ class IngestAndLimits(unittest.TestCase):
         self.assertEqual([r["confidence"] for r in rows], ["high"])
 
     def test_excluded_episode_gets_no_theme_rows(self):
-        con = self.load([episode(date="2026-11-20", podcast="Table Four", ideas=[idea()])])
+        con = self.load([episode(ep_id="table-four-2026-11-20-1jyu", date="2026-11-20", podcast="Table Four", ideas=[idea()])])
         self.assertEqual(con.execute("SELECT COUNT(*) FROM signals WHERE book = 'theme'").fetchone()[0], 0)
 
     def test_order_ids_differ_between_books_and_repeat_runs_are_stable(self):
