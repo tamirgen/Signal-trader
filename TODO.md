@@ -1,24 +1,24 @@
 # To-do list
 
 Living list. Keep it short and current: move finished items to "Done", add the date. Owner = who has to act.
-Last updated 2026-11-29.
+Last updated 2026-12-01.
 
-## Next up (test period: 2026-11-27 to about 2026-12-28)
+## Next up (contest: 2026-12-01 to 2027-01-29)
 
 | # | Item | Owner | Notes |
 |---|---|---|---|
-| 1 | Check Monday 2026-11-30: did the 9:35 ET start fire and run on time? Did `SMH` fill? Is the SPY order gone? | Claude | Interim starts run through the Claude working session (UNSURES #1). |
 | 1b | Set up the durable on-time start with a free external scheduler (SETUP.md section 5, about 15 minutes) | Owner | The interim start stops working if the Claude session ends. |
 | 2 | Open the phone app on a real phone and confirm it looks right and installs. Close and reopen it once after the update so the new buttons load | Owner | https://tamirgen.github.io/Signal-trader/app/ |
-| 2b | Watch Monday whether `refresh.yml`'s own 15-minute schedule runs on time; if not, add the optional third job in SETUP.md section 5 | Claude / Owner | Decides how fresh the app's prices can be. |
+| 2b | Confirm the outside 15-minute refresh job (cron-job.org) keeps arriving each trading day; its token expires 2027-03-01 | Claude | Set up 2026-12-01; test run returned 204. |
 | 3 | Review `universe.yaml` (19 themes, ~113 tickers): remove anything you don't want to own | Owner | Drafted by Claude, never reviewed by a human. |
 | 4 | Tell us what is wrong with the Table Four 2026-11-20 metadata, then lift the exclusion in `rules.yaml` | Owner | 3 episodes (Micron, AMAT, Intel, Nebius, CoreWeave...) are being ignored. |
-| 5 | Turn on 2-step login on GitHub, Alpaca, Anthropic, Deepgram (steps in SECURITY.md) | Owner | 10 minutes. Do this first, before anything else on the security list. |
 | 6 | Alert when **no run happened** by 10:00 ET (a missed run is silent today; failures and placed orders already send a phone message once ntfy is set up) | Claude | Needs an outside check; see SETUP.md section 5. |
 | 7 | Verify extracted quotes against the transcript and flag ones that don't appear | Claude | Quotes are currently model output, unchecked. |
 | 8 | More tests for the paths never run live: exits, partial fills, rejected orders, daylight-saving change | Claude | Exits first happen ~2027-02-25. |
 | 9 | Weekly check of the shadow account: does the "strength" rating predict anything? | Claude | High-strength ideas did worse than low so far. |
 | 10 | `activity/latest.json` appears after the next daily run; confirm the dashboard "Today" panel shows | Claude | Known gap until then. |
+
+| 11 | Add the heartbeat messages' first live check (open 9:35 ET and close 4:10 PM ET on 2026-12-01) | Claude | Built 2026-12-01. |
 
 ## Before any real-money trading (hard blockers; full list in SECURITY.md)
 
@@ -64,6 +64,7 @@ Neither changes live trading during the 60-day test.
 
 ## Done
 
+- 2026-12-01: Two-step login on GitHub, Alpaca, cron-job.org and the email account; Anthropic spend limit advised. Outside 15-minute refresh job created on cron-job.org (token scoped to Actions on this repo). Daily heartbeat messages at the open and close, with a 4:10 PM closing run.
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
 - 2026-11-29: Interim precise starts (9:35 ET and 3:07 PM ET weekdays) via the Claude working session, GitHub's cron kept as a fallback. Separate unattended Claude sessions were tried and do not work (no repo access).
 - 2026-11-29: Security hardening round 1: hard order limits in code, pinned GitHub Actions and dependencies, least-privilege workflow permissions, weekly update checks, security policy tests.
