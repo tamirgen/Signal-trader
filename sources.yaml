@@ -32,6 +32,7 @@ sources:
     search: "Table Four"
     match: [Adiri]
     feed_url: ""
+    language: he        # a Hebrew show: transcribed as Hebrew (as English it came out as 435 characters of nonsense)
 
   - name: "Masters in Business"
     type: podcast

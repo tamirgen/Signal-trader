@@ -133,3 +133,22 @@ class EndToEnd(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DeepgramLanguage(unittest.TestCase):
+    def test_language_is_sent_only_when_set(self):
+        seen = []
+
+        class R:
+            def __enter__(s): return s
+            def __exit__(s, *a): return False
+            def read(s): return b'{"results":{"channels":[{"alternatives":[{"transcript":"x"}]}]}}'
+
+        def fake(req, timeout=0):
+            seen.append(req.full_url)
+            return R()
+        with mock.patch.dict(os.environ, {"DEEPGRAM_API_KEY": "k"}), mock.patch("urllib.request.urlopen", fake):
+            fetch.deepgram_transcribe("https://x/a.mp3")
+            fetch.deepgram_transcribe("https://x/a.mp3", "he")
+        self.assertNotIn("language=", seen[0])
+        self.assertIn("language=he", seen[1])

@@ -150,8 +150,12 @@ def resolve_feed(src: dict, state: dict) -> str | None:
     return None
 
 
-def deepgram_transcribe(audio_url: str) -> str:
-    q = urllib.parse.urlencode({"model": "nova-3", "smart_format": "true", "diarize": "true", "paragraphs": "true"})
+def deepgram_transcribe(audio_url: str, language: str | None = None) -> str:
+    """language: a Deepgram language code such as "he" for a non-English show; the default is English."""
+    params = {"model": "nova-3", "smart_format": "true", "diarize": "true", "paragraphs": "true"}
+    if language:
+        params["language"] = language
+    q = urllib.parse.urlencode(params)
     req = urllib.request.Request(
         f"https://api.deepgram.com/v1/listen?{q}", data=json.dumps({"url": audio_url}).encode(),
         headers={"Authorization": f"Token {os.environ['DEEPGRAM_API_KEY'].strip()}",
@@ -161,7 +165,7 @@ def deepgram_transcribe(audio_url: str) -> str:
     return (alt.get("paragraphs") or {}).get("transcript") or alt.get("transcript", "")
 
 
-def podcast_transcript(item: dict) -> tuple[str | None, str]:
+def podcast_transcript(item: dict, language: str | None = None) -> tuple[str | None, str]:
     """(text, how) - how names the transcript source, or why there is none."""
     if item["transcript_url"]:
         raw = http_get(item["transcript_url"]).decode("utf-8", "ignore")
@@ -170,7 +174,7 @@ def podcast_transcript(item: dict) -> tuple[str | None, str]:
         return None, "no audio or transcript in feed"
     if not os.environ.get("DEEPGRAM_API_KEY", "").strip():
         return None, "feed has no transcript and DEEPGRAM_API_KEY is not set"
-    return deepgram_transcribe(item["audio_url"]), "Deepgram speech-to-text"
+    return deepgram_transcribe(item["audio_url"], language), "Deepgram speech-to-text" + (f" ({language})" if language else "")
 
 
 # ---------- YouTube ----------
@@ -352,7 +356,7 @@ def run(dry: bool) -> dict:
                     continue
                 entry["feed"] = s_state.get("feed_title") or url
                 items = parse_feed(http_get(url))
-                getter = lambda it: (lambda: podcast_transcript(it))  # noqa: E731
+                getter = lambda it: (lambda: podcast_transcript(it, src.get("language")))  # noqa: E731
             elif src["type"] == "youtube":
                 cid = resolve_channel(src, s_state)
                 if not cid:
