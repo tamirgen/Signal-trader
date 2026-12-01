@@ -20,11 +20,11 @@ MARKER = STATE / "heartbeat.json"
 
 
 def slot_for(now: dt.datetime) -> str | None:
-    """'open' from 9:30 to 12:00 ET, 'close' from 15:00 ET on, otherwise None."""
+    """'open' from 9:30 to 12:00 ET, 'close' from 16:00 ET on (the 4:10 PM closing run), otherwise None."""
     t = now.hour * 60 + now.minute
     if 9 * 60 + 30 <= t < 12 * 60:
         return "open"
-    if t >= 15 * 60:
+    if t >= 16 * 60:
         return "close"
     return None
 

@@ -26,7 +26,8 @@ class Slots(unittest.TestCase):
         self.assertIsNone(heartbeat.slot_for(at(9, 29)))
         self.assertEqual(heartbeat.slot_for(at(9, 35)), "open")
         self.assertIsNone(heartbeat.slot_for(at(12, 0)))
-        self.assertEqual(heartbeat.slot_for(at(15, 7)), "close")
+        self.assertIsNone(heartbeat.slot_for(at(15, 7)))
+        self.assertEqual(heartbeat.slot_for(at(16, 10)), "close")
         self.assertEqual(heartbeat.slot_for(at(18, 0)), "close")
 
 
