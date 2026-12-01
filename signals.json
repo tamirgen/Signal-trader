@@ -2122,5 +2122,414 @@
     "speakers": "Holly MacDonald"
    }
   ]
+ },
+ {
+  "id": "table-four-2026-11-27-6426",
+  "podcast": "Table Four",
+  "source": "Podcasts",
+  "date": "2026-11-27",
+  "title": "פרק 83: טראמפ מתערב באנבידיה, מס המיליארדרים נופל, מה עצר את ההמראות בארה״ב? ישראל בדרך לטריליון",
+  "url": "https://podcasters.spotify.com/pod/show/table49/episodes/83-e3t32mg",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796134241491,
+  "summary": "Hosts Gili Beiman and Yonatan Adiri discuss Nvidia's governance crisis after Trump pushed the board to reinstate Jensen Huang while an internal probe into chips sold through Singapore is still open. They frame it as a possible 'Watergate' that could bring congressional and journalistic scrutiny. Adiri's market signals include lender worries over collateral on SpaceX's $43B data-center debt (priced near 8.5%), gold down 37% since January and bitcoin down about 30% year to date despite geopolitical stress, and Boom building its own jet engine. Other segments cover California's failed billionaire tax, Israel's tax structure, a wave of self-inflicted IT outages in the US (FAA, United, Microsoft, Apple) driven by AI-accelerated cyber threats, and Israel becoming the world's 25th-largest economy, with Switzerland as the model for reaching a $1T economy.",
+  "themes": [
+   {
+    "theme": "Nvidia corporate governance and possible China export-control scandal",
+    "market_impact": "Headline, legal and congressional-investigation risk for Nvidia; Delaware fiduciary-duty questions for the board."
+   },
+   {
+    "theme": "AI infrastructure overbuild risk vs. the 'winner-takes-all' bet",
+    "market_impact": "Possible data-center/compute glut hurting hyperscaler capex returns if leading AI labs need less power; China's AI stocks already lost about $1T."
+   },
+   {
+    "theme": "Safe havens failing: gold and bitcoin falling together",
+    "market_impact": "Fed returning to rate hikes, dollar at a 19-month high, AI margin calls and Turkish central-bank selling push gold and BTC down about 30-37% YTD."
+   },
+   {
+    "theme": "Novel collateral risk in AI/space debt",
+    "market_impact": "SpaceX Project Saturn bonds price nearly a full point above regular SpaceX debt on concerns that the collateral (chips) could be launched to orbit."
+   },
+   {
+    "theme": "Megacap concentration and possible future antitrust push",
+    "market_impact": "Long-term regulatory risk for dominant tech companies under a future administration."
+   },
+   {
+    "theme": "AI-accelerated cyber threats causing self-inflicted outages",
+    "market_impact": "Operational risk for airlines, banks and big tech; heightened security urgency."
+   },
+   {
+    "theme": "Israel's economic rise and tax reform",
+    "market_impact": "Long-term growth story for Israel, contingent on decentralization and tax/institutional reform."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-11-29",
+    "event": "Spanish general election",
+    "related_assets": "Spanish equities, EUR"
+   },
+   {
+    "date": "Upcoming (about a month away)",
+    "event": "Anthropic IPO at a reported $1T+ valuation",
+    "related_assets": "Anthropic, AI sector, bitcoin (rotation)"
+   },
+   {
+    "date": "Next two years",
+    "event": "Congressional/Senate committee hearings and investigative reporting on Nvidia chip sales via Singapore and the White House's role",
+    "related_assets": "NVDA"
+   },
+   {
+    "date": "Coming months",
+    "event": "Elections in Nigeria and Sweden",
+    "related_assets": "Nigerian and Swedish markets"
+   },
+   {
+    "date": "Ongoing",
+    "event": "Fed's return to rate hikes",
+    "related_assets": "Gold, USD, bitcoin"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Nvidia",
+    "sentiment": "bearish",
+    "speaker": "Gili Beiman",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "Congressional hearings / completion of the internal investigation",
+    "reasoning": "He argues the board breached its Delaware fiduciary duties by reinstating Huang under presidential pressure while the probe is ongoing. He also says the Singapore chip-diversion questions cannot be swept under the rug and could become a major scandal.",
+    "quote": "18% מהזמנות הצ'יפים של Nvidia הגיעו מסינגפור",
+    "timestamp": "25:30"
+   },
+   {
+    "asset": "Nvidia",
+    "sentiment": "mixed",
+    "speaker": "Yonatan Adiri",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "Senate changes and investigative journalism",
+    "reasoning": "He praises Jensen Huang's leadership and results. He also predicts the alleged foul play will not stay under the radar and will carry consequences.",
+    "quote": "יש פה פוליצר",
+    "timestamp": "25:30"
+   },
+   {
+    "asset": "Dominant big-tech companies (antitrust risk)",
+    "sentiment": "bearish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "long (next decade)",
+    "claim_type": "prediction",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "NVDA,TSLA,GOOGL,AAPL,AMZN,META,MSFT",
+    "catalyst_date": "",
+    "reasoning": "He expects America to recalibrate and issue rulings similar to the robber-baron breakups. His view is that a world run by 6-7 giant players is bad for innovation.",
+    "quote": "אנחנו נראה פסיקה דומה לפסיקת הרובר ברנס",
+    "timestamp": "25:30"
+   },
+   {
+    "asset": "SpaceX Project Saturn debt",
+    "sentiment": "mixed",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The $43B data-center debt is collateralized by processors Musk may launch to space, which the prospectus does not prevent. As a result it yields nearly 8.5%, about a full point above regular SpaceX bonds.",
+    "quote": "מה קורה כשהקולאטרל שלי עולה לחלל?",
+    "timestamp": "11:19"
+   },
+   {
+    "asset": "Gold",
+    "sentiment": "neutral",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "GLD",
+    "catalyst_date": "",
+    "reasoning": "Gold has fallen 37% since January to about $3,500. He cites the Fed's return to rate hikes, a dollar at a 19-month high, margin calls on AI stocks and Turkey's 140-ton sale, while China keeps quietly buying; he declines to call it an opportunity.",
+    "quote": "לא יודע אם זאת הזדמנות השקעה או לא, לא כשיר כדי לתת עצה",
+    "timestamp": "11:19"
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Gili Beiman",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "Anthropic IPO",
+    "reasoning": "Bitcoin is down about 30% YTD to roughly 60k and falling together with gold. He jokes that young holders are emptying bitcoin wallets to buy hot IPOs such as SpaceX and Anthropic.",
+    "quote": "רוקנו את הארנק של הביטקוין כדי לקנות אנטרופיק",
+    "timestamp": "11:19"
+   },
+   {
+    "asset": "US dollar",
+    "sentiment": "bullish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "UUP",
+    "catalyst_date": "Fed rate hikes",
+    "reasoning": "The dollar is at a 19-month high as the Fed returns to hiking, pulling investors away from gold.",
+    "quote": "הדולר בשיא של 19 חודשים",
+    "timestamp": "11:19"
+   },
+   {
+    "asset": "Boom Supersonic",
+    "sentiment": "neutral",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Boom is building its own jet engine (Symphony) and claims about 130 orders. He calls it a signal worth tracking but notes the deep physical moat of the jet-engine club.",
+    "quote": "סיגנל שווה לעקוב, יהיה מאוד מאוד מעניין",
+    "timestamp": "11:19"
+   },
+   {
+    "asset": "Rare earths / US supply chains",
+    "sentiment": "bearish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Expiry of China's two-month freeze extension",
+    "reasoning": "New research shows US supply chains are highly sensitive to Chinese rare earths. Xi extended the freeze on production restrictions by only two months.",
+    "quote": "הן רגישות מאוד גילי",
+    "timestamp": "11:19"
+   },
+   {
+    "asset": "Anthropic",
+    "sentiment": "bullish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Anthropic IPO",
+    "reasoning": "A roughly 5-year-old company going public at a $1T+ valuation shows incumbents could not block a new entrant. To him that is evidence the system works.",
+    "quote": "מנפיקה בטריליון דולר פלוס",
+    "timestamp": "25:30"
+   },
+   {
+    "asset": "AI data centers / hyperscaler compute buildout",
+    "sentiment": "bearish",
+    "speaker": "Gili Beiman",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "GOOGL,AMZN,MSFT,META",
+    "catalyst_date": "",
+    "reasoning": "Anthropic says it needs no more than 1.5GW, and China's AI stocks lost about $1T. He raises the risk of a 2007-style 'server farm crisis', with data-center financing tapping American pensions much like subprime.",
+    "quote": "שיהיה הקרייסס של חוות השרתים",
+    "timestamp": "25:30"
+   },
+   {
+    "asset": "AI data centers / hyperscaler compute buildout",
+    "sentiment": "bullish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "GOOGL,AMZN,MSFT,META",
+    "catalyst_date": "",
+    "reasoning": "The US is building about 200 data centers, more than the next nine countries combined, in a winner-takes-all bet. He likens the risk to Zuckerberg's Instagram and WhatsApp bets and argues there is no gain without that risk.",
+    "quote": "אין לנו no pay no gain אתה חייב לקחת את הסיכונים האלו",
+    "timestamp": "25:30"
+   },
+   {
+    "asset": "Chinese AI stocks",
+    "sentiment": "bearish",
+    "speaker": "Gili Beiman",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He reports a meltdown in Chinese AI companies with about $1T of value lost, likening it to the 2000 Nasdaq crash, though he is unsure of the figures.",
+    "quote": "סוג של שנת 2000 של נאסדק",
+    "timestamp": "25:30"
+   },
+   {
+    "asset": "California billionaire tax (Proposition 40)",
+    "sentiment": "neutral",
+    "speaker": "Gili Beiman",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The one-time wealth tax on billionaires, including illiquid assets, failed 52% to 48%. He sees this as Americans defending property rights; the prospect had already driven billionaires such as Page and Brin out of California.",
+    "quote": "ההצעה לא עברה",
+    "timestamp": "46:11"
+   },
+   {
+    "asset": "Israeli tax system",
+    "sentiment": "bearish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Israel loses ₪100B a year to tax benefits and VAT now out-collects personal income tax. He calls for removing benefits and cutting everyone's tax by 20%.",
+    "quote": "הגיע הזמן לרפורמת מס רצינית",
+    "timestamp": "46:11"
+   },
+   {
+    "asset": "Israel economy",
+    "sentiment": "bullish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "EIS",
+    "catalyst_date": "",
+    "reasoning": "Israel already has world-class deep tech and strong patriotism. Freeing it from centralization and the lack of institutional trust, on the Swiss model, would carry it to a $1T economy on its own.",
+    "quote": "שחרר את 2º החסמים האלה, הכלכלה הישראלית תגיע לשם לבד",
+    "timestamp": "01:17:53"
+   },
+   {
+    "asset": "Cyber risk to US infrastructure and corporates",
+    "sentiment": "bearish",
+    "speaker": "Yonatan Adiri",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He believes the accelerating pace of AI-driven cyber incidents is real, not a frequency illusion, and expects an AI/cyber 'Chernobyl' event.",
+    "quote": "יהיה את צ'רנוביל שהוא בא מעולם הAI והסייבר, זה יקרה",
+    "timestamp": "01:01:10"
+   },
+   {
+    "asset": "2028 US presidential election (Democratic win)",
+    "sentiment": "neutral",
+    "speaker": "Gili Beiman",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He cites Polymarket pricing a 68% chance of a Democratic president.",
+    "quote": "פולימרקט אומר שלא רק שיהיה, אלא 68 אחוז שיהיה",
+    "timestamp": "25:30"
+   }
+  ],
+  "published_at": "2026-11-27T06:00:00+00:00",
+  "retrieved_at": "2026-12-01T14:10:41+00:00",
+  "transcript_sha256": "37e64ea4acfaad7db5774f722bc03e43227422395110257e6148eed62700b46b",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "A wave of self-inflicted IT outages at US entities (FAA, United, Microsoft, Apple) is being linked to AI-accelerated cyber threats, and one host expects an AI/cyber 'Chernobyl' event.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "AI-driven attacks and outages multiply -> boards and regulators prioritize resilience and security -> higher spending on endpoint, network and zero-trust vendors",
+    "invalidation": "Outages are shown to be unrelated to cyber threats, or enterprise security budgets and cyber vendor guidance weaken over the next quarter.",
+    "picks": [
+     "CIBR",
+     "CRWD"
+    ],
+    "speakers": "Yonatan Adiri, Gili Beiman"
+   },
+   {
+    "theme": "critical_minerals_copper",
+    "event": "New research shows US supply chains are highly sensitive to Chinese rare earths, and Xi extended the freeze on export restrictions by only two months.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Short extension keeps the threat of renewed Chinese rare-earth controls alive -> US pushes to secure non-Chinese supply -> domestic rare-earth producers gain pricing power and policy support",
+    "invalidation": "China agrees to a long-term extension or lifts the restrictions, easing supply fears.",
+    "picks": [
+     "REMX",
+     "MP"
+    ],
+    "speakers": "Yonatan Adiri"
+   },
+   {
+    "theme": "banks_rates_up",
+    "event": "The Fed has returned to rate hikes, pushing the dollar to a 19-month high.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Fed hikes -> higher short rates lift bank net interest income -> large banks with strong deposit franchises benefit",
+    "invalidation": "The Fed pauses or reverses course, or credit losses rise sharply on tighter policy.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Yonatan Adiri"
+   },
+   {
+    "theme": "gold_safe_haven",
+    "event": "Gold is down about 37% since January amid Fed hikes, a strong dollar, AI-stock margin calls and Turkish central-bank selling.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Rising real rates and a strong dollar -> higher opportunity cost of holding gold -> forced selling and central-bank sales pressure gold and miners",
+    "invalidation": "The Fed pivots to cuts, the dollar weakens, or central-bank buying (e.g., China) clearly outweighs selling.",
+    "picks": [],
+    "speakers": "Yonatan Adiri"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "There are worries about an AI data-center overbuild: Anthropic says it needs only about 1.5GW, Chinese AI stocks have lost about $1T, and lenders are uneasy about collateral on SpaceX's $43B data-center debt.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Leading AI labs need less compute and power than feared -> data-center financing tightens and returns fall -> power and data-center infrastructure demand expectations get cut",
+    "invalidation": "Hyperscaler capex guidance keeps rising and data-center financing spreads tighten.",
+    "picks": [],
+    "speakers": "Gili Beiman"
+   }
+  ]
  }
 ]
