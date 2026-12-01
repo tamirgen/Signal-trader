@@ -32,7 +32,6 @@ sources:
     search: "Table Four"
     match: [Adiri]
     feed_url: ""
-    lookback_days: 12   # ONE-OFF (2026-12-01): reach back to the 11-20 episode, then remove this line
     language: he        # a Hebrew show: transcribed as Hebrew (as English it came out as 435 characters of nonsense)
 
   - name: "Masters in Business"

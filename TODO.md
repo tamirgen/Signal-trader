@@ -10,7 +10,6 @@ Last updated 2026-12-01.
 | 2 | Open the phone app on a real phone and confirm it looks right and installs. Close and reopen it once after the update so the new buttons load | Owner | https://tamirgen.github.io/Signal-trader/app/ |
 | 2b | Confirm the outside 15-minute refresh job (cron-job.org) keeps arriving each trading day; its token expires 2027-03-01 | Claude | Set up 2026-12-01; test run returned 204. |
 | 3 | Review `universe.yaml` (19 themes, ~113 tickers): remove anything you don't want to own | Owner | Drafted by Claude, never reviewed by a human. |
-| 4 | Tell us what is wrong with the Table Four 2026-11-20 metadata, then lift the exclusion in `rules.yaml` | Owner | 3 episodes (Micron, AMAT, Intel, Nebius, CoreWeave...) are being ignored. |
 | 6 | Alert when **no run happened** by 10:00 ET (a missed run is silent today; failures and placed orders already send a phone message once ntfy is set up) | Claude | Needs an outside check; see SETUP.md section 5. |
 | 7 | Verify extracted quotes against the transcript and flag ones that don't appear | Claude | Quotes are currently model output, unchecked. |
 | 8 | More tests for the paths never run live: exits, partial fills, rejected orders, daylight-saving change | Claude | Exits first happen ~2027-02-25. |
