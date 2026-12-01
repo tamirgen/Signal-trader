@@ -64,6 +64,7 @@ Neither changes live trading during the 60-day test.
 
 - 2026-12-01: Outside backup for the daily run on cron-job.org (9:45, 15:45, 16:45 ET weekdays); test run succeeded.
 - 2026-12-01: Episodes now record published_at, retrieved_at and a transcript hash (P1, approved by the owner). New episodes only; older ones stay blank.
+- 2026-12-01: App v7: clearer top card (profit since start first, then the S&P verdict, plain wording, a "What is this contest?" explainer). Positions list unchanged.
 - 2026-12-01: App v6: the market badge says pre-market, after hours, or when it next opens (in your time).
 - 2026-12-01: Two-step login on GitHub, Alpaca, cron-job.org and the email account; Anthropic spend limit advised. Outside 15-minute refresh job created on cron-job.org (token scoped to Actions on this repo). Daily heartbeat messages at the open and close, with a 4:10 PM closing run.
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.

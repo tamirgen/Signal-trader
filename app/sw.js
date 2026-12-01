@@ -1,6 +1,6 @@
 // Offline support. The page and data are fetched from the network first (so updates appear immediately) and
 // fall back to the last saved copy when offline. Icons are cache-first.
-const CACHE = "signal-trader-v6";
+const CACHE = "signal-trader-v7";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {

@@ -32,6 +32,9 @@ h1{font-size:17px;margin:0;font-weight:700;letter-spacing:-.01em}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
 .stat span{display:block;font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
 .stat b{font-size:16px;font-variant-numeric:tabular-nums;font-weight:650} .stat small{display:block;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.hero .verdict{margin:6px 0 10px;font-size:14px;line-height:1.45}
+.hero .help{margin-top:12px;font-size:13px;color:var(--mute);line-height:1.5}
+.hero .help summary{cursor:pointer;color:var(--text,inherit);font-weight:600}
 .pos{color:var(--pos)} .neg{color:var(--neg)}
 .sorts{display:flex;gap:6px;margin:18px 0 8px;overflow-x:auto}
 .sorts button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px}
@@ -86,7 +89,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <main id="main"><div class="skeleton"></div></main>
 <footer>
   <div id="fxnote"></div>
-  <div>Paper money only · app v6</div>
+  <div>Paper money only · app v7</div>
 </footer>
 <script>
 "use strict";
@@ -151,26 +154,32 @@ function miniChart(series) {
 function contestHero(c) {
   const w = c.window, a = c.account, m = c.summary;
   const halt = c.halt ? `<div class="err" style="margin:0 0 10px"><b>New risk is halted:</b> ${esc(c.halt)}. Only reductions are allowed.</div>` : "";
-  const exposure = `${a.gross_x.toFixed(2)}x gross \u00b7 ${(a.net_pct * 100).toFixed(0)}% net`;
+  const invested = `${(a.gross_x * 100).toFixed(0)}%`;
+  const investedHint = `of your money${a.net_pct != null ? " · " + (a.net_pct * 100).toFixed(0) + "% net of shorts" : ""}`;
+  const help = `<details class="help"><summary>What is this contest?</summary>
+    <p>For ${w.days_total} days, Claude manages this paper-money account (no real money) using podcast signals and news, buying and also shorting. The same starting money is left in the S&amp;P 500 for comparison. The question: does this approach beat simply holding the S&amp;P?</p>
+    <p><b>Invested</b> is how much of your money is in stocks. 100% means fully invested; up to 200% is allowed by borrowing. A portfolio that is 150% invested gains more than the S&amp;P in a rising market without any skill, so the line <b>S&amp;P if invested like us</b> shows the fair comparison, and <b>stock-picking edge</b> is what is left after that.</p></details>`;
   if (w.state === "not_started" || !m) {
-    return `${halt}<section class="hero"><div class="label">Contest starts ${esc(w.start)}</div>
-      <div class="big">${usd(a.equity)}</div><div class="sub">account equity now</div>
+    const when = w.state === "not_started" ? `Starts ${esc(w.start)}` : "Starting today";
+    return `${halt}<section class="hero"><div class="label">Contest · ${when} · ${w.days_total} days</div>
+      <div class="big">${usd(a.equity)}</div><div class="sub">Your account value. The score starts at the first check after the US market opens.</div>
       <div class="stats">
-        <div class="stat"><span>Cash</span><b>${usd(a.cash)}</b></div>
-        <div class="stat"><span>Exposure</span><b>${exposure}</b></div>
-        <div class="stat"><span>Plan</span><b>60 days</b><small>to ${esc(w.end)}</small></div>
-        <div class="stat"><span>Compared with</span><b>S&amp;P 500</b><small>same start</small></div></div></section>`;
+        <div class="stat"><span>Not invested (cash)</span><b>${usd(a.cash)}</b></div>
+        <div class="stat"><span>Invested</span><b>${invested}</b><small>${investedHint}</small></div>
+        <div class="stat"><span>Contest ends</span><b>${esc(w.end)}</b><small>${w.days_total} calendar days</small></div>
+        <div class="stat"><span>Compared with</span><b>S&amp;P 500</b><small>same start money</small></div></div>${help}</section>`;
   }
-  return `${halt}<section class="hero"><div class="label">Contest \u00b7 day ${w.day} of ${w.days_total}${w.state === "finished" ? " \u00b7 final" : ""}</div>
-    <div class="vs"><div><span>Active</span><b class="${tone(m.active_ret)}">${pct(m.active_ret)}</b><small>${usd(m.active_pnl, true)}</small></div>
-      <div><span>S&amp;P 500</span><b class="${tone(m.passive_ret)}">${pct(m.passive_ret)}</b><small>${usd(m.passive_pnl, true)}</small></div></div>
-    <div class="sub ${tone(m.diff)}">${m.diff >= 0 ? "Ahead of" : "Behind"} the S&amp;P by ${usd(Math.abs(m.diff))} (${pp(m.diff_ret)})</div>
+  const left = w.state === "finished" ? "final result" : `${w.days_left} days left`;
+  return `${halt}<section class="hero"><div class="label">Contest · day ${w.day} of ${w.days_total} · ${left}</div>
+    <div class="big ${tone(m.active_pnl)}">${usd(m.active_pnl, true)}</div>
+    <div class="sub ${tone(m.active_ret)}">${pct(m.active_ret)} since the start · account ${usd(m.equity)}</div>
+    <div class="verdict">S&amp;P 500 with the same money: <b>${pct(m.passive_ret)}</b><br><b class="${tone(m.diff)}">${m.diff >= 0 ? "You are ahead by " : "You are behind by "}${usd(Math.abs(m.diff))}</b></div>
     ${miniChart(c.series)}
     <div class="stats">
-      <div class="stat"><span>Value now</span><b>${usd(m.equity)}</b></div>
-      <div class="stat"><span>Same start in S&amp;P</span><b>${usd(m.passive_value)}</b></div>
-      <div class="stat"><span>S&amp;P at our exposure</span><b>${m.matched_ret == null ? "\u2013" : pct(m.matched_ret)}</b><small>selection: <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span></small></div>
-      <div class="stat"><span>Worst drop</span><b>${m.max_drawdown == null ? "\u2013" : pct(m.max_drawdown)}</b><small>${exposure}</small></div></div></section>`;
+      <div class="stat"><span>Invested</span><b>${invested}</b><small>${investedHint}</small></div>
+      <div class="stat"><span>Not invested (cash)</span><b>${usd(a.cash)}</b></div>
+      <div class="stat"><span>S&amp;P if invested like us</span><b>${m.matched_ret == null ? "–" : pct(m.matched_ret)}</b><small>stock-picking edge: <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span></small></div>
+      <div class="stat"><span>Worst fall so far</span><b>${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</b><small>from a previous peak</small></div></div>${help}</section>`;
 }
 
 function posRowHtml(p) {
