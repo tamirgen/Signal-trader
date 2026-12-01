@@ -1,5 +1,6 @@
 """Heartbeat slots and wording. Run: python -m unittest -v"""
 import datetime as dt
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -52,3 +53,21 @@ class Wording(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Marker(unittest.TestCase):
+    def test_new_day_and_old_format(self):
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            old = heartbeat.MARKER
+            heartbeat.MARKER = Path(d) / "hb.json"
+            try:
+                self.assertEqual(heartbeat.load_marker("2026-12-02"), {"date": "2026-12-02", "slots": [], "trades": 0})
+                heartbeat.MARKER.write_text(json.dumps({"2026-12-01": ["open", "close"]}))
+                self.assertEqual(heartbeat.load_marker("2026-12-01")["slots"], ["open", "close"])
+                self.assertEqual(heartbeat.load_marker("2026-12-02")["slots"], [])        # a new day starts fresh
+                heartbeat.MARKER.write_text(json.dumps({"date": "2026-12-02", "slots": ["open"], "trades": 6}))
+                self.assertEqual(heartbeat.load_marker("2026-12-02")["trades"], 6)
+            finally:
+                heartbeat.MARKER = old

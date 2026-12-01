@@ -57,10 +57,33 @@ def message(state: dict, slot: str, trades_today: int) -> tuple[str, str]:
     return title, "\n".join(lines)
 
 
+def load_marker(today: str) -> dict:
+    """{"date", "slots": [...], "trades": N} for today. Starts fresh on a new day; reads the first version's format too."""
+    try:
+        raw = json.loads(MARKER.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        raw = {}
+    if raw.get("date") == today:
+        return {"date": today, "slots": list(raw.get("slots", [])), "trades": int(raw.get("trades", 0))}
+    if today in raw and isinstance(raw[today], list):                 # first format: {date: [slots]}
+        return {"date": today, "slots": list(raw[today]), "trades": 0}
+    return {"date": today, "slots": [], "trades": 0}
+
+
 def main() -> None:
     if os.environ.get("MARKET_STATUS") != "open":
         print("heartbeat: not a trading day")
         return
+    today = now_et().date().isoformat()
+    marker = load_marker(today)
+    try:
+        tickets = json.loads((REPORTS / "tickets_executed.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        tickets = []
+    # Every run adds the orders it sent; a repeat run sees them as "already", so nothing is counted twice.
+    marker["trades"] += sum(1 for t in tickets if t.get("status") == "sent")
+    STATE.mkdir(exist_ok=True)
+    MARKER.write_text(json.dumps(marker))
     slot = slot_for(now_et())
     if not slot:
         print("heartbeat: outside the open and close windows")
@@ -70,25 +93,15 @@ def main() -> None:
     except (FileNotFoundError, json.JSONDecodeError):
         print("heartbeat: no portfolio snapshot yet")
         return
-    today = now_et().date().isoformat()
-    try:
-        done = json.loads(MARKER.read_text())
-    except (FileNotFoundError, json.JSONDecodeError):
-        done = {}
-    if slot in done.get(today, []):
+    if slot in marker["slots"]:
         print(f"heartbeat: {slot} message already sent today")
         return
-    try:
-        tickets = json.loads((REPORTS / "tickets_executed.json").read_text())
-    except (FileNotFoundError, json.JSONDecodeError):
-        tickets = []
-    trades = sum(1 for t in tickets if t.get("status") == "sent")
-    title, body = message(state, slot, trades)
+    title, body = message(state, slot, marker["trades"])
     print(f"heartbeat ({slot}): {title}\n{body}")
     import notify
     if notify.send(title, body, tags="bar_chart"):
-        STATE.mkdir(exist_ok=True)
-        MARKER.write_text(json.dumps({today: done.get(today, []) + [slot]}))     # keeps only today
+        marker["slots"].append(slot)
+        MARKER.write_text(json.dumps(marker))
 
 
 if __name__ == "__main__":
