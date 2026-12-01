@@ -1,85 +1,145 @@
 {
- "updated_at": "2026-12-01T14:36:36.040172+00:00",
+ "updated_at": "2026-12-01T14:38:35.717773+00:00",
  "market_open": true,
  "today": "2026-12-01",
  "account": {
-  "equity": 100125.01,
+  "equity": 100129.82,
   "last_equity": 100110.7579515724,
-  "cash": 96500.05,
-  "buying_power": 196625.06,
-  "long_mv": 3624.96,
-  "short_mv": 0.0
+  "cash": 85443.06,
+  "buying_power": 167777.39,
+  "long_mv": 23538.71,
+  "short_mv": 8851.94
  },
  "positions": [
+  {
+   "symbol": "MU",
+   "side": "long",
+   "qty": 8.614115687,
+   "avg_entry": 696.53,
+   "last": 696.765,
+   "value": 6002.014317,
+   "pnl": 2.024318,
+   "day_pct": 0.00913
+  },
+  {
+   "symbol": "AMAT",
+   "side": "long",
+   "qty": 15.005963082,
+   "avg_entry": 333.200207,
+   "last": 333.6,
+   "value": 5005.989284,
+   "pnl": 5.999279,
+   "day_pct": 0.00594
+  },
+  {
+   "symbol": "XLF",
+   "side": "long",
+   "qty": 87.566549912,
+   "avg_entry": 57.099314,
+   "last": 57.09,
+   "value": 4999.174334,
+   "pnl": -0.815595,
+   "day_pct": 0.00387
+  },
+  {
+   "symbol": "TLT",
+   "side": "short",
+   "qty": 62.0,
+   "avg_entry": 80.52,
+   "last": 80.525,
+   "value": -4992.55,
+   "pnl": -0.31,
+   "day_pct": -0.01208
+  },
+  {
+   "symbol": "JETS",
+   "side": "long",
+   "qty": 139.0,
+   "avg_entry": 28.117914,
+   "last": 28.09,
+   "value": 3904.51,
+   "pnl": -3.880046,
+   "day_pct": -0.01714
+  },
+  {
+   "symbol": "USO",
+   "side": "short",
+   "qty": 27.0,
+   "avg_entry": 142.930741,
+   "last": 142.9405,
+   "value": -3859.3935,
+   "pnl": -0.263493,
+   "day_pct": 0.03979
+  },
   {
    "symbol": "CRWD",
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 234.685,
-   "value": 551.566011,
-   "pnl": 51.576011,
-   "day_pct": -0.00236
+   "last": 234.455,
+   "value": 551.025456,
+   "pnl": 51.035456,
+   "day_pct": -0.00334
   },
   {
    "symbol": "NVDA",
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 156.55,
-   "value": 534.399088,
-   "pnl": 34.409088,
-   "day_pct": 0.02622
+   "last": 156.84,
+   "value": 535.389032,
+   "pnl": 35.399032,
+   "day_pct": 0.02812
   },
   {
    "symbol": "CIBR",
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 100.5,
-   "value": 523.808975,
-   "pnl": 23.818975,
-   "day_pct": -0.00692
+   "last": 100.39,
+   "value": 523.235652,
+   "pnl": 23.245652,
+   "day_pct": -0.008
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 659.85,
-   "value": 516.029658,
-   "pnl": 16.039658,
-   "day_pct": 0.00258
+   "last": 660.7041,
+   "value": 516.697599,
+   "pnl": 16.707599,
+   "day_pct": 0.00388
   },
   {
    "symbol": "SMH",
    "side": "long",
    "qty": 1.122160876,
    "avg_entry": 445.56,
-   "last": 455.455,
-   "value": 511.093782,
-   "pnl": 11.103782,
-   "day_pct": 0.01388
+   "last": 455.6932,
+   "value": 511.36108,
+   "pnl": 11.37108,
+   "day_pct": 0.01441
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 576.365,
-   "value": 496.184027,
-   "pnl": -3.805973,
-   "day_pct": 0.00391
+   "last": 576.875,
+   "value": 496.623078,
+   "pnl": -3.366922,
+   "day_pct": 0.0048
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 350.64,
-   "value": 491.87347,
-   "pnl": -8.11653,
-   "day_pct": -0.00949
+   "last": 351.22,
+   "value": 492.687087,
+   "pnl": -7.302913,
+   "day_pct": -0.00785
   }
  ],
  "halt": null,
@@ -92,7 +152,7 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 734.535,
+ "spy": 735.27,
  "window": {
   "state": "running",
   "day": 0,
@@ -110,18 +170,18 @@
  },
  "summary": {
   "baseline_equity": 100125.43,
-  "equity": 100125.01,
-  "active_pnl": -0.41999999999825377,
-  "active_ret": -4.194738539409215e-06,
-  "passive_value": 100124.74844807634,
-  "passive_pnl": -0.6815519236573343,
-  "passive_ret": -6.806981240004006e-06,
-  "diff": 0.26155192365908053,
-  "diff_ret": 2.6122427005947912e-06,
-  "avg_net_exposure": 0.03620549606277664,
-  "matched_ret": -2.4645013248435953e-07,
-  "matched_pnl": -0.024675925488553463,
-  "skill_ret": -3.948288406924855e-06,
+  "equity": 100129.82,
+  "active_pnl": 4.39000000001397,
+  "active_ret": 4.384500521004142e-05,
+  "passive_value": 100224.93658085332,
+  "passive_pnl": 99.50658085332607,
+  "passive_ret": 0.0009938192610341456,
+  "diff": -95.1165808533121,
+  "diff_ret": -0.0009499742558241042,
+  "avg_net_exposure": 0.1463946871249548,
+  "matched_ret": 0.00014548985977784753,
+  "matched_pnl": 14.567234770896686,
+  "skill_ret": -0.0001016448545678061,
   "max_drawdown": 0.0,
   "daily_vol": null
  },
