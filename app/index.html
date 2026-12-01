@@ -97,7 +97,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <main id="main"><div class="skeleton"></div></main>
 <footer>
   <div id="fxnote"></div>
-  <div>Paper money only · app v8</div>
+  <div>Paper money only · app v9</div>
 </footer>
 <script>
 "use strict";
@@ -216,15 +216,15 @@ function contestHero(c) {
   const left = w.state === "finished" ? "final result" : `${w.days_left} days left`;
   const opts = PERIODS.map(([k, label]) => `<option value="${k}"${k === period ? " selected" : ""}>${label}</option>`).join("");
   return `${halt}<section class="hero"><div class="label">Contest · day ${w.day} of ${w.days_total} · ${left}</div>
-    <div class="periodrow"><label for="period">Show</label><select id="period" aria-label="Time period">${opts}</select><span class="n">${esc(v.note)}</span></div>
-    ${pre ? `<div class="n" style="margin:4px 0">Day 0: the score starts at the first check after the US market opens, so profit and loss show 0 until then.</div>` : ""}
+    <div class="periodrow"><label for="period">Show</label><select id="period" aria-label="Time period">${opts}</select><span class="n" style="white-space:normal;overflow:visible;text-overflow:clip">${esc(v.note)}</span></div>
+    ${pre ? `<div class="n" style="margin:4px 0;white-space:normal;overflow:visible;text-overflow:clip">Day 0: the score starts at the first check after the US market opens, so profit and loss show 0 until then.</div>` : ""}
     <div class="pcards">
       <div class="pc"><span>Account value</span><b>${usd(m.equity)}</b><small>${usd(a.gross_x * a.equity)} in stocks (${invested}) · ${usd(a.cash)} cash</small></div>
       <div class="pc"><span>Our profit / loss</span><b class="${tone(v.ours)}">${usd(v.ours, true)}</b><small>${pct(v.ours_pct)}</small></div>
       <div class="pc"><span>Same money in the S&amp;P 500</span><b class="${tone(v.spy)}">${usd(v.spy, true)}</b><small>${pct(v.spy_pct)}</small></div>
       <div class="pc"><span>Ahead of / behind the S&amp;P</span><b class="${tone(v.diff)}">${usd(v.diff, true)}</b><small>${pct(v.ours_pct - v.spy_pct)} pts</small></div></div>
     ${miniChart(v.series)}
-    <div class="n" style="margin-top:8px;line-height:1.5">Whole contest: S&amp;P if invested like us ${m.matched_ret == null ? "–" : pct(m.matched_ret)} · stock-picking edge <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span> · worst fall ${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</div>${help}</section>`;
+    <div class="n" style="margin-top:8px;line-height:1.5;white-space:normal;overflow:visible;text-overflow:clip">Whole contest: S&amp;P if invested like us ${m.matched_ret == null ? "–" : pct(m.matched_ret)} · stock-picking edge <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span> · worst fall ${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</div>${help}</section>`;
 }
 
 function posRowHtml(p) {
@@ -249,7 +249,10 @@ function renderContest() {
   const c = data.contest, main = $("main");
   const list = [...c.positions].sort(sorters[sort]);
   const sortBtn = (k, label) => `<button type="button" data-s="${k}" aria-pressed="${sort === k}">${label}</button>`;
-  main.innerHTML = contestHero(c) + (list.length
+  const s0 = data.summary, olds = s0 ? `<div class="pc" style="margin-top:10px"><span>Your original picks, since bought (before the contest, still held)</span>
+    <b class="${tone(s0.pnl)}">${usd(s0.pnl, true)} \u00b7 ${pct(s0.pnl_pct)}</b>
+    <small>Same money in the S&amp;P 500: ${pct(s0.spy_pct)} \u00b7 ${s0.diff >= 0 ? "ahead" : "behind"} by ${usd(Math.abs(s0.diff))}</small></div>` : "";
+  main.innerHTML = contestHero(c) + olds + (list.length
     ? `<div class="sorts">${sortBtn("value", "Biggest")}${sortBtn("pnl", "Profit")}${sortBtn("pct", "Profit %")}${sortBtn("day", "Today")}</div><ul>${list.map(posRowHtml).join("")}</ul>`
     : `<div class="empty" style="margin-top:12px">No open positions.</div>`);
 }
