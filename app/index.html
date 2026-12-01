@@ -32,6 +32,14 @@ h1{font-size:17px;margin:0;font-weight:700;letter-spacing:-.01em}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
 .stat span{display:block;font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
 .stat b{font-size:16px;font-variant-numeric:tabular-nums;font-weight:650} .stat small{display:block;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.periodrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 4px}
+.periodrow select{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:inherit}
+.periodrow label{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.pcards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.pc{border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+.pc span{display:block;font-size:12px;color:var(--mute)}
+.pc b{display:block;font-size:19px;margin-top:3px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.pc small{font-size:12px;color:var(--mute)}
 .hero .verdict{margin:6px 0 10px;font-size:14px;line-height:1.45}
 .hero .help{margin-top:12px;font-size:13px;color:var(--mute);line-height:1.5}
 .hero .help summary{cursor:pointer;color:var(--text,inherit);font-weight:600}
@@ -89,7 +97,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <main id="main"><div class="skeleton"></div></main>
 <footer>
   <div id="fxnote"></div>
-  <div>Paper money only · app v7</div>
+  <div>Paper money only · app v8</div>
 </footer>
 <script>
 "use strict";
@@ -151,6 +159,36 @@ function miniChart(series) {
     <div class="n" style="display:flex;gap:14px;margin-top:2px"><span><i style="display:inline-block;width:12px;height:3px;background:var(--accent);margin-right:5px;vertical-align:middle"></i>Active</span><span><i style="display:inline-block;width:12px;height:3px;background:var(--mute);margin-right:5px;vertical-align:middle"></i>S&amp;P 500</span></div>`;
 }
 
+const PERIODS = [["today", "Today"], ["month", "This month"], ["d30", "Last 30 days"], ["d60", "Last 60 days"], ["all", "All time (since day 0)"]];
+let period = "all";
+try { const q = localStorage.getItem("period"); if (PERIODS.some((x) => x[0] === q)) period = q; } catch (_) {}
+
+// What happened over the chosen period, from the daily closes (one point per trading day, measured from day 0) plus the live numbers.
+function periodView(c) {
+  const m = c.summary, base = m.equity - m.active_pnl;
+  const nowDate = c.today || new Intl.DateTimeFormat("en-CA", {timeZone: "America/New_York"}).format(new Date());
+  const now = {date: nowDate, ours: m.active_pnl, spy: m.passive_pnl, ours_pct: m.active_ret, spy_pct: m.passive_ret};
+  const pts = (c.series || []).filter((x) => x.date < nowDate); pts.push(now);
+  const first = pts[0].date;
+  const shift = (d, n) => { const t = new Date(d + "T00:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  let cut, note;                          // cut: the period starts after the last point on or before this date
+  if (period === "today") { cut = shift(nowDate, -1); note = "since yesterday's close"; }
+  else if (period === "month") { cut = shift(nowDate.slice(0, 8) + "01", -1); note = "since the end of last month"; }
+  else if (period === "d30") { cut = shift(nowDate, -30); note = "last 30 days"; }
+  else if (period === "d60") { cut = shift(nowDate, -60); note = "last 60 days (the whole contest so far)"; }
+  else { cut = shift(first, -1); note = "since day 0"; }
+  let ref = pts[0];
+  for (const x of pts) if (x.date <= cut) ref = x;
+  if (period === "today") { ref = [...pts].reverse().find((x) => x.date < nowDate) || pts[0]; }
+  const refIdx = pts.indexOf(ref);
+  const slice = pts.slice(refIdx);
+  const o0 = base + ref.ours, s0 = base + ref.spy;
+  const ours = m.active_pnl - ref.ours, spy = m.passive_pnl - ref.spy;
+  const series = slice.map((x) => ({date: x.date, ours_pct: (base + x.ours) / o0 - 1, spy_pct: (base + x.spy) / s0 - 1}));
+  if (ref.date === first && ref.ours === 0 && period !== "all" && period !== "d60") note += " (the contest started " + first + ")";
+  return {ours, spy, diff: ours - spy, ours_pct: ours / o0, spy_pct: spy / s0, series, note};
+}
+
 function contestHero(c) {
   const w = c.window, a = c.account, m = c.summary;
   const halt = c.halt ? `<div class="err" style="margin:0 0 10px"><b>New risk is halted:</b> ${esc(c.halt)}. Only reductions are allowed.</div>` : "";
@@ -169,17 +207,18 @@ function contestHero(c) {
         <div class="stat"><span>Contest ends</span><b>${esc(w.end)}</b><small>${w.days_total} calendar days</small></div>
         <div class="stat"><span>Compared with</span><b>S&amp;P 500</b><small>same start money</small></div></div>${help}</section>`;
   }
+  const v = periodView(c);
   const left = w.state === "finished" ? "final result" : `${w.days_left} days left`;
+  const opts = PERIODS.map(([k, label]) => `<option value="${k}"${k === period ? " selected" : ""}>${label}</option>`).join("");
   return `${halt}<section class="hero"><div class="label">Contest · day ${w.day} of ${w.days_total} · ${left}</div>
-    <div class="big ${tone(m.active_pnl)}">${usd(m.active_pnl, true)}</div>
-    <div class="sub ${tone(m.active_ret)}">${pct(m.active_ret)} since the start · account ${usd(m.equity)}</div>
-    <div class="verdict">S&amp;P 500 with the same money: <b>${pct(m.passive_ret)}</b><br><b class="${tone(m.diff)}">${m.diff >= 0 ? "You are ahead by " : "You are behind by "}${usd(Math.abs(m.diff))}</b></div>
-    ${miniChart(c.series)}
-    <div class="stats">
-      <div class="stat"><span>Invested</span><b>${invested}</b><small>${investedHint}</small></div>
-      <div class="stat"><span>Not invested (cash)</span><b>${usd(a.cash)}</b></div>
-      <div class="stat"><span>S&amp;P if invested like us</span><b>${m.matched_ret == null ? "–" : pct(m.matched_ret)}</b><small>stock-picking edge: <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span></small></div>
-      <div class="stat"><span>Worst fall so far</span><b>${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</b><small>from a previous peak</small></div></div>${help}</section>`;
+    <div class="periodrow"><label for="period">Show</label><select id="period" aria-label="Time period">${opts}</select><span class="n">${esc(v.note)}</span></div>
+    <div class="pcards">
+      <div class="pc"><span>Account value</span><b>${usd(m.equity)}</b><small>${invested} invested</small></div>
+      <div class="pc"><span>Our profit / loss</span><b class="${tone(v.ours)}">${usd(v.ours, true)}</b><small>${pct(v.ours_pct)}</small></div>
+      <div class="pc"><span>Same money in the S&amp;P 500</span><b class="${tone(v.spy)}">${usd(v.spy, true)}</b><small>${pct(v.spy_pct)}</small></div>
+      <div class="pc"><span>Ahead of / behind the S&amp;P</span><b class="${tone(v.diff)}">${usd(v.diff, true)}</b><small>${pct(v.ours_pct - v.spy_pct)} pts</small></div></div>
+    ${miniChart(v.series)}
+    <div class="n" style="margin-top:8px;line-height:1.5">Whole contest: S&amp;P if invested like us ${m.matched_ret == null ? "–" : pct(m.matched_ret)} · stock-picking edge <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span> · worst fall ${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</div>${help}</section>`;
 }
 
 function posRowHtml(p) {
@@ -340,6 +379,9 @@ $("refresh").addEventListener("click", () => load(true));
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 setInterval(() => load(), 60000);
 setInterval(showStatus, 30000);
+document.addEventListener("change", (e) => {
+  if (e.target && e.target.id === "period") { period = e.target.value; try { localStorage.setItem("period", period); } catch (_) {} if (data) render(); }
+});
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 load();
 </script>

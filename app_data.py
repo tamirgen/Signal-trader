@@ -34,7 +34,7 @@ def contest_view(state: dict, reasons: dict | None = None) -> dict:
     net = sum(p["value"] for p in state["positions"])
     eq = a["equity"] or 1.0
     return {"window": state["window"], "baseline": state["baseline"], "summary": state.get("summary"), "halt": state.get("halt"),
-            "series": state.get("series") or [],
+            "series": state.get("series") or [], "today": state.get("today"),
             "account": {"equity": a["equity"], "cash": a["cash"], "buying_power": a["buying_power"],
                         "gross_x": gross / eq, "net_pct": net / eq, "short_pct": a["short_mv"] / eq},
             "positions": positions}
