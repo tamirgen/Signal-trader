@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-01T14:11:05.696240+00:00",
+ "updated_at": "2026-12-01T14:19:03.658198+00:00",
  "market_open": false,
  "today": "2026-12-01",
  "account": {
-  "equity": 100114.32,
+  "equity": 100114.33,
   "last_equity": 100110.7579515724,
   "cash": 96500.05,
-  "buying_power": 196614.37,
-  "long_mv": 3614.27,
+  "buying_power": 196614.38,
+  "long_mv": 3614.28,
   "short_mv": 0.0
  },
  "positions": [
@@ -16,20 +16,20 @@
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 158.22,
-   "value": 540.099801,
-   "pnl": 40.109801,
-   "day_pct": 0.03717
+   "last": 158.16,
+   "value": 539.894985,
+   "pnl": 39.904985,
+   "day_pct": 0.03677
   },
   {
    "symbol": "CRWD",
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 228.27,
-   "value": 536.489223,
-   "pnl": 36.499223,
-   "day_pct": -0.02963
+   "last": 228.4344,
+   "value": 536.875602,
+   "pnl": 36.885602,
+   "day_pct": -0.02893
   },
   {
    "symbol": "CIBR",
@@ -46,40 +46,40 @@
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 660.61,
-   "value": 516.624009,
-   "pnl": 16.634009,
-   "day_pct": 0.00374
+   "last": 660.69,
+   "value": 516.686572,
+   "pnl": 16.696572,
+   "day_pct": 0.00386
   },
   {
    "symbol": "SMH",
    "side": "long",
    "qty": 1.122160876,
    "avg_entry": 445.56,
-   "last": 457.55,
-   "value": 513.444709,
-   "pnl": 13.454709,
-   "day_pct": 0.01854
-  },
-  {
-   "symbol": "AAPL",
-   "side": "long",
-   "qty": 1.402787675,
-   "avg_entry": 356.426,
-   "last": 352.04,
-   "value": 493.837373,
-   "pnl": -6.152627,
-   "day_pct": -0.00554
+   "last": 457.5283,
+   "value": 513.420358,
+   "pnl": 13.430358,
+   "day_pct": 0.01849
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 573.38,
-   "value": 493.614285,
-   "pnl": -6.375715,
-   "day_pct": -0.00129
+   "last": 573.6038,
+   "value": 493.806951,
+   "pnl": -6.183049,
+   "day_pct": -0.0009
+  },
+  {
+   "symbol": "AAPL",
+   "side": "long",
+   "qty": 1.402787675,
+   "avg_entry": 356.426,
+   "last": 351.75,
+   "value": 493.430565,
+   "pnl": -6.559435,
+   "day_pct": -0.00636
   }
  ],
  "halt": null,
@@ -92,7 +92,7 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 735.8,
+ "spy": 734.84,
  "window": {
   "state": "running",
   "day": 0,
