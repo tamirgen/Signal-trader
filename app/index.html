@@ -164,8 +164,8 @@ let period = "all";
 try { const q = localStorage.getItem("period"); if (PERIODS.some((x) => x[0] === q)) period = q; } catch (_) {}
 
 // What happened over the chosen period, from the daily closes (one point per trading day, measured from day 0) plus the live numbers.
-function periodView(c) {
-  const m = c.summary, base = m.equity - m.active_pnl;
+function periodView(c, m) {
+  const base = m.equity - m.active_pnl;
   const nowDate = c.today || new Intl.DateTimeFormat("en-CA", {timeZone: "America/New_York"}).format(new Date());
   const now = {date: nowDate, ours: m.active_pnl, spy: m.passive_pnl, ours_pct: m.active_ret, spy_pct: m.passive_ret};
   const pts = (c.series || []).filter((x) => x.date < nowDate); pts.push(now);
@@ -190,7 +190,12 @@ function periodView(c) {
 }
 
 function contestHero(c) {
-  const w = c.window, a = c.account, m = c.summary;
+  const w = c.window, a = c.account;
+  let m = c.summary, pre = false;
+  if (!m && w.state === "running") {      // Day 0, before the first score: same layout with zeros
+    pre = true;
+    m = {equity: a.equity, active_pnl: 0, active_ret: 0, passive_pnl: 0, passive_ret: 0, diff: 0, matched_ret: null, skill_ret: null, max_drawdown: null};
+  }
   const halt = c.halt ? `<div class="err" style="margin:0 0 10px"><b>New risk is halted:</b> ${esc(c.halt)}. Only reductions are allowed.</div>` : "";
   const invested = `${(a.gross_x * 100).toFixed(0)}%`;
   const investedHint = `of your money${a.net_pct != null ? " · " + (a.net_pct * 100).toFixed(0) + "% net of shorts" : ""}`;
@@ -207,11 +212,12 @@ function contestHero(c) {
         <div class="stat"><span>Contest ends</span><b>${esc(w.end)}</b><small>${w.days_total} calendar days</small></div>
         <div class="stat"><span>Compared with</span><b>S&amp;P 500</b><small>same start money</small></div></div>${help}</section>`;
   }
-  const v = periodView(c);
+  const v = periodView(c, m);
   const left = w.state === "finished" ? "final result" : `${w.days_left} days left`;
   const opts = PERIODS.map(([k, label]) => `<option value="${k}"${k === period ? " selected" : ""}>${label}</option>`).join("");
   return `${halt}<section class="hero"><div class="label">Contest · day ${w.day} of ${w.days_total} · ${left}</div>
     <div class="periodrow"><label for="period">Show</label><select id="period" aria-label="Time period">${opts}</select><span class="n">${esc(v.note)}</span></div>
+    ${pre ? `<div class="n" style="margin:4px 0">Day 0: the score starts at the first check after the US market opens, so profit and loss show 0 until then.</div>` : ""}
     <div class="pcards">
       <div class="pc"><span>Account value</span><b>${usd(m.equity)}</b><small>${usd(a.gross_x * a.equity)} in stocks (${invested}) · ${usd(a.cash)} cash</small></div>
       <div class="pc"><span>Our profit / loss</span><b class="${tone(v.ours)}">${usd(v.ours, true)}</b><small>${pct(v.ours_pct)}</small></div>
