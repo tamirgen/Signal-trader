@@ -29,4 +29,5 @@ else
 fi
 
 python activity.py
+python heartbeat.py || echo "heartbeat failed; continuing"
 python monitor.py
