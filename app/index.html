@@ -213,7 +213,7 @@ function contestHero(c) {
   return `${halt}<section class="hero"><div class="label">Contest · day ${w.day} of ${w.days_total} · ${left}</div>
     <div class="periodrow"><label for="period">Show</label><select id="period" aria-label="Time period">${opts}</select><span class="n">${esc(v.note)}</span></div>
     <div class="pcards">
-      <div class="pc"><span>Account value</span><b>${usd(m.equity)}</b><small>${invested} invested</small></div>
+      <div class="pc"><span>Account value</span><b>${usd(m.equity)}</b><small>${usd(a.gross_x * a.equity)} in stocks (${invested}) · ${usd(a.cash)} cash</small></div>
       <div class="pc"><span>Our profit / loss</span><b class="${tone(v.ours)}">${usd(v.ours, true)}</b><small>${pct(v.ours_pct)}</small></div>
       <div class="pc"><span>Same money in the S&amp;P 500</span><b class="${tone(v.spy)}">${usd(v.spy, true)}</b><small>${pct(v.spy_pct)}</small></div>
       <div class="pc"><span>Ahead of / behind the S&amp;P</span><b class="${tone(v.diff)}">${usd(v.diff, true)}</b><small>${pct(v.ours_pct - v.spy_pct)} pts</small></div></div>
