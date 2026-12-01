@@ -71,6 +71,8 @@ def db_path() -> Path:
 
 MIGRATIONS = [  # columns added after the first release; ignored if already present
     "ALTER TABLE episodes ADD COLUMN title TEXT", "ALTER TABLE episodes ADD COLUMN url TEXT",
+    "ALTER TABLE episodes ADD COLUMN published_at TEXT", "ALTER TABLE episodes ADD COLUMN retrieved_at TEXT",
+    "ALTER TABLE episodes ADD COLUMN transcript_sha256 TEXT",
     "ALTER TABLE signals ADD COLUMN reasoning TEXT", "ALTER TABLE signals ADD COLUMN quote TEXT",
     "ALTER TABLE signals ADD COLUMN book TEXT NOT NULL DEFAULT 'speaker'", "ALTER TABLE signals ADD COLUMN theme TEXT",
     "DROP INDEX IF EXISTS uq_signal_episode_ticker",

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+from datetime import datetime as _datetime, timezone as _tz       # (tests replace the dt module)
 import email.utils
 import hashlib
 import html
@@ -277,6 +278,15 @@ def build_episode(podcast, source, date, title, link, how, extracted) -> dict:
             "transcript_source": how, "savedAt": int(time.time() * 1000), **extracted}
 
 
+def provenance(item: dict, text: str) -> dict:
+    """When the episode went public, when we retrieved it, and a SHA-256 of the transcript (the transcript itself
+    is not stored in this public repository). Lets us measure the lag from signal to trade and re-check extractions."""
+    pub = item.get("published")
+    return {"published_at": pub.astimezone(_tz.utc).isoformat(timespec="seconds") if pub else None,
+            "retrieved_at": _datetime.now(_tz.utc).isoformat(timespec="seconds"),
+            "transcript_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest()}
+
+
 def run(dry: bool) -> dict:
     load_env()
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text())
@@ -317,6 +327,7 @@ def run(dry: bool) -> dict:
             from extract import extract
             data = extract(podcast, item["title"], date, item.get("description", ""), text)
             e = build_episode(podcast, source, date, item["title"], item.get("link"), how, data)
+            e.update(provenance(item, text))
             e["id"] = episode_id(podcast, date, item["guid"])
             if e["id"] not in known_ids:
                 signals.append(e)

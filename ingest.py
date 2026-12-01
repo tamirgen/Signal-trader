@@ -70,11 +70,14 @@ def ingest(path, rules) -> dict:
     for ep in json.load(open(path)):
         counts["episodes"] += 1
         con.execute(
-            """INSERT INTO episodes (id, podcast, source, date, summary, title, url) VALUES (?,?,?,?,?,?,?)
+            """INSERT INTO episodes (id, podcast, source, date, summary, title, url, published_at, retrieved_at, transcript_sha256)
+               VALUES (?,?,?,?,?,?,?,?,?,?)
                ON CONFLICT(id) DO UPDATE SET podcast=excluded.podcast, source=excluded.source,
-               date=excluded.date, summary=excluded.summary, title=excluded.title, url=excluded.url""",
+               date=excluded.date, summary=excluded.summary, title=excluded.title, url=excluded.url,
+               published_at=COALESCE(excluded.published_at, published_at), retrieved_at=COALESCE(excluded.retrieved_at, retrieved_at),
+               transcript_sha256=COALESCE(excluded.transcript_sha256, transcript_sha256)""",
             (ep["id"], ep.get("podcast"), ep.get("source") or "unknown", ep["date"], ep.get("summary"),
-             ep.get("title"), ep.get("url")))
+             ep.get("title"), ep.get("url"), ep.get("published_at"), ep.get("retrieved_at"), ep.get("transcript_sha256")))
         for i, m, ticker, reason in classify_episode(ep, rules):
             mid = f"{ep['id']}#{i}"
             bucket = horizon_bucket(m.get("horizon"), rules)
