@@ -86,7 +86,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <main id="main"><div class="skeleton"></div></main>
 <footer>
   <div id="fxnote"></div>
-  <div>Paper money only · app v5</div>
+  <div>Paper money only · app v6</div>
 </footer>
 <script>
 "use strict";
@@ -244,11 +244,27 @@ const sorters = {
   day: (a, b) => (b.day_pct ?? -9) - (a.day_pct ?? -9),
 };
 
+// Says what kind of "closed" it is, using the New York clock (US market: 9:30-16:00 ET, Mon-Fri).
+function sessionLabel(now) {
+  now = now || new Date();
+  const parts = (tz) => { const o = {}; new Intl.DateTimeFormat("en-GB", {timeZone: tz, weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false})
+    .formatToParts(now).forEach((x) => { o[x.type] = x.value; }); return o; };
+  const et = parts("America/New_York"), loc = parts(undefined);
+  const mins = (o) => (parseInt(o.hour, 10) % 24) * 60 + parseInt(o.minute, 10);
+  const t = mins(et), weekday = !["Sat", "Sun"].includes(et.weekday);
+  if (weekday && t >= 240 && t < 570) return "Pre-market";
+  if (weekday && t >= 960 && t < 1200) return "After hours";
+  if (weekday && t >= 570 && t < 960) return "Closed (holiday?)";
+  let d = (mins(loc) - t) % 1440; if (d > 720) d -= 1440; if (d < -720) d += 1440;   // local minus New York
+  const open = (570 + d + 1440) % 1440, hh = String(Math.floor(open / 60)).padStart(2, "0"), mm = String(open % 60).padStart(2, "0");
+  const nextDay = weekday && t >= 960 ? (et.weekday === "Fri" ? "Mon" : "tomorrow") : (weekday ? "today" : "Mon");
+  return "Closed · opens " + nextDay + " " + hh + ":" + mm;
+}
 function render() {
   const main = $("main");
   if (!data) return;
   const mk = $("mkt"); mk.className = "mkt" + (data.market_open ? " open" : "");
-  mk.lastChild.textContent = data.market_open == null ? "" : data.market_open ? "Market open" : "Market closed";
+  mk.lastChild.textContent = data.market_open == null ? "" : data.market_open ? "Market open" : sessionLabel();
   showStatus(); showFx();
   if (data.contest && data.contest.window) { renderContest(); return; }
   if (!data.summary) {

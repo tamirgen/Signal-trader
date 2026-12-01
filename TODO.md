@@ -64,6 +64,7 @@ Neither changes live trading during the 60-day test.
 
 ## Done
 
+- 2026-12-01: App v6: the market badge says pre-market, after hours, or when it next opens (in your time).
 - 2026-12-01: Two-step login on GitHub, Alpaca, cron-job.org and the email account; Anthropic spend limit advised. Outside 15-minute refresh job created on cron-job.org (token scoped to Actions on this repo). Daily heartbeat messages at the open and close, with a 4:10 PM closing run.
 - 2026-11-29: S&P 500 funds (SPY, VOO, IVV, SPLG) can never be traded by either book; SPY removed from the theme universe; the queued SPY order was cancelled and recorded.
 - 2026-11-29: Interim precise starts (9:35 ET and 3:07 PM ET weekdays) via the Claude working session, GitHub's cron kept as a fallback. Separate unattended Claude sessions were tried and do not work (no repo access).
