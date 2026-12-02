@@ -32,6 +32,9 @@ def topic_problem(topic: str) -> str | None:
     return None
 
 
+RETRY_WAIT = 4.0       # seconds between attempts
+
+
 def send(title: str, message: str, *, priority: str = "default", tags: str = "", click: str | None = APP_URL) -> bool:
     """Returns True if the message was handed to the push service. Never raises."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
@@ -52,21 +55,24 @@ def send(title: str, message: str, *, priority: str = "default", tags: str = "",
         headers["Tags"] = tags
     if click:
         headers["Click"] = click
-    try:
-        req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"), headers=headers, method="POST")
-        global LAST_ID
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            raw = resp.read(4000)
+    global LAST_ID
+    for attempt in range(3):                      # a rejected or timed-out message is tried again, 3 times in all
         try:
-            LAST_ID = json.loads(raw).get("id")
-        except Exception:
-            LAST_ID = None
-        print("notifications: sent" + (f" (message id {LAST_ID})" if LAST_ID else ""))
-        return True
-    except Exception as exc:                      # never print the topic or the URL
-        code = getattr(exc, "code", None)         # an HTTP status such as 429 (too many requests) or 403
-        print(f"notifications: failed ({type(exc).__name__}{f' {code}' if code else ''})")
-        return False
+            req = urllib.request.Request(f"{server}/{topic}", data=message.encode("utf-8"), headers=headers, method="POST")
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                raw = resp.read(4000)
+            try:
+                LAST_ID = json.loads(raw).get("id")
+            except Exception:
+                LAST_ID = None
+            print("notifications: sent" + (f" (message id {LAST_ID})" if LAST_ID else ""))
+            return True
+        except Exception as exc:                  # never print the topic or the URL
+            code = getattr(exc, "code", None)     # an HTTP status such as 429 (too many requests) or 403
+            print(f"notifications: failed ({type(exc).__name__}{f' {code}' if code else ''})" + (", trying again" if attempt < 2 else ""))
+            if attempt < 2:
+                time.sleep(RETRY_WAIT)
+    return False
 
 
 def server_has_message(message_id: str | None, attempts: int = 5, wait: float = 2.0) -> bool | None:

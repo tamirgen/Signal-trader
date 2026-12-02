@@ -10,6 +10,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import activity  # noqa: E402
 import notify  # noqa: E402
 
+notify.RETRY_WAIT = 0       # no waiting between retries in tests
+
 TOPIC = "abcdefgh12345678WXYZ"
 
 
@@ -132,3 +134,32 @@ class WhatIsWorthABuzz(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Retry(unittest.TestCase):
+    def test_a_temporary_failure_is_retried(self):
+        import io
+        import urllib.error
+        from unittest import mock
+        calls = []
+
+        class R:
+            def __enter__(s): return s
+            def __exit__(s, *a): return False
+            def read(s, n=0): return b'{"id":"abc"}'
+
+        def fake(req, timeout=0):
+            calls.append(1)
+            if len(calls) < 3:
+                raise urllib.error.HTTPError("https://x", 429, "too many", {}, io.BytesIO(b""))
+            return R()
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": "a_valid_topic_name_1234"}), mock.patch("urllib.request.urlopen", fake):
+            self.assertTrue(notify.send("t", "m"))
+        self.assertEqual(len(calls), 3)
+
+    def test_gives_up_after_three_tries(self):
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": "a_valid_topic_name_1234"}), \
+             mock.patch("urllib.request.urlopen", side_effect=OSError("down")) as m:
+            self.assertFalse(notify.send("t", "m"))
+        self.assertEqual(m.call_count, 3)
