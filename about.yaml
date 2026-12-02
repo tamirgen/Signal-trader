@@ -1,0 +1,15 @@
+# Plain-words "what is this" notes for the phone app (shown when you open a position). Display only: no effect on trading.
+# kind: Company or Fund. Add a ticker here when we buy something new; the app falls back to our reason if one is missing.
+MU:    {kind: Company, text: "Micron. US maker of computer memory chips (DRAM and flash), including the high-speed memory used in AI servers. Its profits swing with chip prices."}
+AMAT:  {kind: Company, text: "Applied Materials. Builds the machines that factories use to make computer chips. Sells more when chip makers expand."}
+XLF:   {kind: Fund, text: "Financial Select Sector SPDR. One fund holding about 70 big US financial companies: banks, insurers and payment firms such as Berkshire Hathaway, JPMorgan and Visa."}
+TLT:   {kind: Fund, text: "iShares 20+ Year Treasury Bond fund. Holds long-term US government bonds. Its price falls when interest rates rise, which is why we are short it."}
+JETS:  {kind: Fund, text: "U.S. Global Jets fund. Holds airline and airplane-related companies around the world, such as Delta, United and Southwest. Rises with travel demand and cheaper fuel."}
+USO:   {kind: Fund, text: "United States Oil Fund. Tracks the price of US crude oil (WTI) through futures contracts, so it moves up and down with oil. We are short, betting oil falls."}
+CRWD:  {kind: Company, text: "CrowdStrike. Sells cloud-based cybersecurity software that protects company computers from hackers. Subscription business."}
+CIBR:  {kind: Fund, text: "First Trust Cybersecurity fund. Holds a basket of cybersecurity companies, such as Cisco, CrowdStrike, Palo Alto Networks and Broadcom."}
+QQQ:   {kind: Fund, text: "Invesco QQQ. Tracks the 100 largest non-financial companies on the Nasdaq, so it is heavy in Apple, Microsoft, Nvidia, Amazon and Alphabet."}
+NVDA:  {kind: Company, text: "Nvidia. Designs the graphics chips (GPUs) that power AI training and data centers. One of the most valuable companies in the world."}
+SMH:   {kind: Fund, text: "VanEck Semiconductor fund. Holds the largest chip companies, such as Nvidia, TSMC, Broadcom and ASML. A broad bet on chips."}
+BRK.B: {kind: Company, text: "Berkshire Hathaway. Warren Buffett's holding company: owns GEICO insurance, the BNSF railroad, utilities and a large stock portfolio, plus lots of cash."}
+AAPL:  {kind: Company, text: "Apple. Makes the iPhone, Mac and iPad, and earns growing income from services such as the App Store and iCloud."}

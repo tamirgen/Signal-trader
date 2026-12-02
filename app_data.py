@@ -6,6 +6,9 @@ Written to reports/app_data.json by monitor.py and published as app/data.json. P
 from __future__ import annotations
 
 import datetime as dt
+from pathlib import Path
+
+import yaml
 
 from common import add_trading_days
 from portfolio import summary as portfolio_summary
@@ -16,9 +19,16 @@ def _lot_day_base(lot: dict, prev_close: float | None, today: str) -> float | No
     return lot["entry_px"] if lot["entry_date"] >= today else prev_close
 
 
-def contest_view(state: dict, reasons: dict | None = None) -> dict:
+def load_about() -> dict:
+    """Short plain-words descriptions of each holding (about.yaml). Display only."""
+    f = Path(__file__).with_name("about.yaml")
+    return (yaml.safe_load(f.read_text()) or {}) if f.exists() else {}
+
+
+def contest_view(state: dict, reasons: dict | None = None, about: dict | None = None) -> dict:
     """What the phone app shows for the contest: standing, exposure, and the broker's real positions (long and short)."""
     reasons = reasons or {}
+    about = load_about() if about is None else about
     positions = []
     for p in state["positions"]:
         invested = abs(p["avg_entry"] * p["qty"])
@@ -28,7 +38,8 @@ def contest_view(state: dict, reasons: dict | None = None) -> dict:
         positions.append({"ticker": p["symbol"], "side": p["side"], "qty": p["qty"], "avg_cost": p["avg_entry"], "last": p["last"],
                           "value": abs(p["value"]), "pnl": p["pnl"], "pnl_pct": p["pnl"] / invested if invested else None,
                           "day_pct": (-day if short else day) if day is not None else None,
-                          "source": r.get("source"), "why": (r.get("reason") or "")[:400]})
+                          "source": r.get("source"), "why": (r.get("reason") or "")[:400],
+                          "about": (about.get(p["symbol"]) or {}).get("text"), "kind": (about.get(p["symbol"]) or {}).get("kind")})
     a = state["account"]
     gross = sum(abs(p["value"]) for p in state["positions"])
     net = sum(p["value"] for p in state["positions"])

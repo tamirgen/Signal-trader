@@ -42,7 +42,7 @@ h1{font-size:17px;margin:0;font-weight:700;letter-spacing:-.01em}
 .pc small{font-size:12px;color:var(--mute)}
 .hero .verdict{margin:6px 0 10px;font-size:14px;line-height:1.45}
 .hero .help{margin-top:12px;font-size:13px;color:var(--mute);line-height:1.5}
-.hero .help summary{cursor:pointer;color:var(--text,inherit);font-weight:600}
+.hero .help summary{cursor:pointer;color:var(--fg);font-weight:600}
 .pos{color:var(--pos)} .neg{color:var(--neg)}
 .sorts{display:flex;gap:6px;margin:18px 0 8px;overflow-x:auto}
 .sorts button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px}
@@ -59,6 +59,7 @@ li{border-bottom:1px solid var(--line)} li:last-child{border-bottom:0}
 li.open .detail{display:block}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin-bottom:10px}
 .grid span{display:block;font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em} .grid b{font-weight:600;font-variant-numeric:tabular-nums}
+.why b{color:var(--fg)}
 .why{color:var(--mute);background:var(--bg);border-radius:10px;padding:8px 10px;margin-top:6px}
 .tag{font-size:10px;font-weight:700;letter-spacing:.04em;padding:1px 6px;border-radius:6px;background:var(--bg);color:var(--mute);margin-left:6px;vertical-align:1px}
 .empty,.err{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px;text-align:center;color:var(--mute)}
@@ -97,7 +98,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <main id="main"><div class="skeleton"></div></main>
 <footer>
   <div id="fxnote"></div>
-  <div>Paper money only · app v9</div>
+  <div>Paper money only · app v10</div>
 </footer>
 <script>
 "use strict";
@@ -241,7 +242,7 @@ function posRowHtml(p) {
         <div><span>Avg ${short ? "sale" : "cost"} price</span><b>${usd(p.avg_cost)}</b></div>
         <div><span>Today</span><b class="${tone(p.day_pct)}">${pct(p.day_pct)}</b></div>
       </div>
-      ${p.why ? `<div class="why">${esc(p.why)}</div>` : ""}
+      ${p.about ? `<div class="why"><b>${esc(p.kind || "About")}.</b> ${esc(p.about)}</div>` : p.why ? `<div class="why">${esc(p.why)}</div>` : ""}
     </div></li>`;
 }
 
