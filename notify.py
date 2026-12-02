@@ -64,7 +64,8 @@ def send(title: str, message: str, *, priority: str = "default", tags: str = "",
         print("notifications: sent" + (f" (message id {LAST_ID})" if LAST_ID else ""))
         return True
     except Exception as exc:                      # never print the topic or the URL
-        print(f"notifications: failed ({type(exc).__name__})")
+        code = getattr(exc, "code", None)         # an HTTP status such as 429 (too many requests) or 403
+        print(f"notifications: failed ({type(exc).__name__}{f' {code}' if code else ''})")
         return False
 
 
