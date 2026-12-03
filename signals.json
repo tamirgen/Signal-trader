@@ -2858,5 +2858,266 @@
     "speakers": "Yehonatan Adiri"
    }
   ]
+ },
+ {
+  "id": "masters-in-business-2026-12-03-3754",
+  "podcast": "Masters in Business",
+  "source": "Masters in Business",
+  "date": "2026-12-03",
+  "title": "Looking to Emerging Markets for Higher Yielding Debt",
+  "url": "https://omny.fm/shows/masters-in-business/looking-to-emerging-markets-for-higher-yielding-debt",
+  "transcript_source": "feed transcript",
+  "savedAt": 1796328609389,
+  "summary": "Barry Ritholtz interviews VanEck's Eric Fine on emerging market debt, which Fine argues offers higher carry and lower volatility than developed market bonds. He says the asset class is in good shape and that zero allocation is the biggest mistake individual investors make. He favors EM high yield corporates over US high yield, wants to be underweight or zero in Indian local currency bonds, and exited a Venezuela trade after the bonds doubled. Fine also warns that fiscal dominance now applies to reserve currency countries and suggests investors reduce developed market exposure.",
+  "themes": [
+   {
+    "theme": "EM debt offers higher carry and lower volatility than DM bonds",
+    "market_impact": "Supports allocations to EM sovereign and corporate bonds within 60/40 portfolios, improving Sharpe ratios."
+   },
+   {
+    "theme": "Fiscal dominance in reserve currency countries",
+    "market_impact": "Argues for reducing developed market sovereign bond exposure given debt sustainability and inflation risks."
+   },
+   {
+    "theme": "Chinese yuan appreciation dampening EM FX volatility",
+    "market_impact": "Most EM countries trade more with China, so a stronger yuan supports EM local currency bonds; Chinese government bonds are up 8% YTD."
+   },
+   {
+    "theme": "Commodity-exporter EM countries are resilient in global selloffs",
+    "market_impact": "Lower rates in risk-off episodes support local EM bonds, while Asia EM exporters of value-added goods are more exposed."
+   },
+   {
+    "theme": "Active management to avoid benchmark mistakes",
+    "market_impact": "Favors underweighting index constituents such as Indian local bonds (no floating FX) and sanctioned markets like Russia."
+   }
+  ],
+  "catalysts": [],
+  "mentions": [
+   {
+    "asset": "Emerging market debt",
+    "sentiment": "bullish",
+    "speaker": "Eric Fine",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "EMB, EMLC, EMBX",
+    "catalyst_date": "",
+    "reasoning": "EM bonds offer higher yield/carry with lower volatility than DM bonds, and the asset class is fundamentally in good shape. Most individual investors hold zero, which he calls the wrong answer.",
+    "quote": "Biggest mistake is they don't invest. Most exposures are zero among individual investors. Zero is the wrong answer.",
+    "timestamp": ""
+   },
+   {
+    "asset": "VanEck Emerging Markets Bond ETF",
+    "sentiment": "neutral",
+    "speaker": "Eric Fine",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "kind": "stock",
+    "ticker_stated": "EMBX",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Fine says the fund's strategy returned about 5% a year over 10 years versus roughly 3% for the benchmark. He also tells investors not to necessarily invest in the fund but to reduce DM exposure instead.",
+    "quote": "Our fund was up about 5% the last 10 years.",
+    "timestamp": ""
+   },
+   {
+    "asset": "EM high yield corporates",
+    "sentiment": "bullish",
+    "speaker": "Eric Fine",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "EMHY, CEMB",
+    "catalyst_date": "",
+    "reasoning": "On an apples-to-apples basis, EM high yield corporates offer higher spreads than US high yield and are rated too low. He says the same applies to investment grade.",
+    "quote": "you should own EM high yield corporates instead, because the spread is higher and the rating is too low",
+    "timestamp": ""
+   },
+   {
+    "asset": "US high yield corporate bonds",
+    "sentiment": "bearish",
+    "speaker": "Eric Fine",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "HYG, JNK",
+    "catalyst_date": "",
+    "reasoning": "Relative to EM high yield corporates, US high yield offers lower spreads for comparable ratings, so investors should swap out of it.",
+    "quote": "if you own, for example, US high yield corporates, you should own EM high yield corporates instead",
+    "timestamp": ""
+   },
+   {
+    "asset": "India local currency bonds",
+    "sentiment": "bearish",
+    "speaker": "Eric Fine",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "India is a huge part of the local currency benchmark but lacks a floating exchange rate. Active managers should be able to be severely underweight or zero.",
+    "quote": "So in some ways, it's not ready for prime time. You should have an ability to be severely underweight or zero.",
+    "timestamp": ""
+   },
+   {
+    "asset": "EM local currency bonds",
+    "sentiment": "bullish",
+    "speaker": "Eric Fine",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "EMLC",
+    "catalyst_date": "",
+    "reasoning": "Stock selloffs generally bring lower rates, which supports local EM bonds. FX volatility has been low because most EM countries trade with China, whose currency is appreciating.",
+    "quote": "stocks down generally means rates lower. That's supportive of EM, especially local EM.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Chinese government bonds",
+    "sentiment": "neutral",
+    "speaker": "Eric Fine",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He cites the 8% year-to-date gain in Chinese government bonds as a standout outcome tied to yuan appreciation, while calling it a very risky market.",
+    "quote": "One of the mic drop market outcomes of the year is the Chinese government bonds are up 8% year-to-date",
+    "timestamp": ""
+   },
+   {
+    "asset": "Chinese yuan",
+    "sentiment": "bullish",
+    "speaker": "Eric Fine",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "CYB",
+    "catalyst_date": "",
+    "reasoning": "He notes that China's currency has been appreciating, which has kept EM FX volatility low for China trading partners.",
+    "quote": "China's currency has been appreciating",
+    "timestamp": ""
+   },
+   {
+    "asset": "Venezuela sovereign bonds",
+    "sentiment": "neutral",
+    "speaker": "Eric Fine",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The team bought on signs of US military interest in the region, the bonds roughly doubled, and they exited. He now views the bonds as fairly priced with very wide outcome dispersion.",
+    "quote": "we come to the conclusion that we shouldn't have exposure there, that they're kind of perfectly priced",
+    "timestamp": ""
+   },
+   {
+    "asset": "Developed market sovereign bonds",
+    "sentiment": "bearish",
+    "speaker": "Eric Fine",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "TLT, AGG",
+    "catalyst_date": "",
+    "reasoning": "Fiscal dominance now applies to reserve currency countries, raising debt sustainability and inflation concerns. The Agg and Treasuries returned roughly zero over 10 years, so he urges investors to reduce DM exposure.",
+    "quote": "Maybe the most important thing you can do is invest less in some of these developed markets where you have all of your exposure",
+    "timestamp": ""
+   },
+   {
+    "asset": "Asia EM in global selloff",
+    "sentiment": "bearish",
+    "speaker": "Eric Fine",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "In a global stock selloff, Asian EM is exposed because of its large stock markets and exports of value-added goods tied to global demand. Commodity exporters, by contrast, face inelastic demand.",
+    "quote": "But Asia, though, Asia EM is exposed in that scenario, obviously",
+    "timestamp": ""
+   },
+   {
+    "asset": "Russia sovereign debt",
+    "sentiment": "bearish",
+    "speaker": "Eric Fine",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He cites Russia as an example of a benchmark weight investors should be able to hold at zero, since sanctions eliminated access to money.",
+    "quote": "Russia, when sanctions happened was eliminated, you lost complete access to your money",
+    "timestamp": ""
+   },
+   {
+    "asset": "Emerging market debt in 60/40 portfolios",
+    "sentiment": "bullish",
+    "speaker": "Barry Ritholtz",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "EMB",
+    "catalyst_date": "",
+    "reasoning": "He concludes that EM debt adds yield and further diversification against stock drawdowns, inflation and duration risk.",
+    "quote": "you might want to think about emerging market debt not only because it generates additional yield, but it also provides further diversification",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-03T17:31:55+00:00",
+  "retrieved_at": "2026-12-03T20:10:09+00:00",
+  "transcript_sha256": "b2f2fbe006aaa0c39d76876417a270e58b92123081449aeddb169859b508d3f5",
+  "theme_ideas": [
+   {
+    "theme": "gold_safe_haven",
+    "event": "Fiscal dominance is spreading to reserve-currency countries, raising debt sustainability and inflation concerns about developed market sovereign debt.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Fiscal dominance in reserve-currency countries -> investors lose confidence in DM sovereign bonds and fiat currencies -> demand shifts toward real-asset stores of value like gold",
+    "invalidation": "Developed market governments credibly consolidate their budgets, real yields rise sharply, or the dollar strengthens broadly while inflation expectations fall.",
+    "picks": [
+     "GLD",
+     "NEM"
+    ],
+    "speakers": "Eric Fine"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "Fiscal dominance and debt sustainability risks in developed markets argue for cutting exposure to Treasuries and other DM sovereign bonds, which returned roughly zero over 10 years.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Large deficits and fiscal dominance -> investors demand a higher term premium on DM bonds -> long yields and mortgage rates stay elevated, hurting long bonds and housing",
+    "invalidation": "Long-term Treasury yields fall meaningfully on fiscal restraint or a growth scare, and mortgage rates decline.",
+    "picks": [],
+    "speakers": "Eric Fine"
+   }
+  ]
  }
 ]

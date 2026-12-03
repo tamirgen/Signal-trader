@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-03T16:20:42.049742+00:00",
+ "updated_at": "2026-12-03T20:10:26.628560+00:00",
  "market_open": true,
  "today": "2026-12-03",
  "account": {
   "equity": 10000.0,
-  "last_equity": 9121.044478693017,
-  "cash": 6244.845598,
-  "buying_power": 6244.845598,
-  "long_mv": 3755.15,
+  "last_equity": 10000.0,
+  "cash": 6233.167157,
+  "buying_power": 6233.167157,
+  "long_mv": 3766.77,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 101246.51
+  "raw_equity": 101258.13
  },
  "positions": [
   {
@@ -18,70 +18,70 @@
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 271.29,
-   "value": 637.596536,
-   "pnl": 137.606536,
-   "day_pct": 0.13392
+   "last": 274.125,
+   "value": 644.259466,
+   "pnl": 144.269466,
+   "day_pct": 0.14577
   },
   {
    "symbol": "CIBR",
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 111.215,
-   "value": 579.655872,
-   "pnl": 79.665872,
-   "day_pct": 0.088
-  },
-  {
-   "symbol": "SMH",
-   "side": "long",
-   "qty": 1.122160876,
-   "avg_entry": 445.56,
-   "last": 469.16,
-   "value": 526.472997,
-   "pnl": 26.482997,
-   "day_pct": 0.03017
+   "last": 111.6599,
+   "value": 581.974704,
+   "pnl": 81.984704,
+   "day_pct": 0.09235
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 672.25,
-   "value": 525.726964,
-   "pnl": 25.736964,
-   "day_pct": 0.00899
+   "last": 672.18,
+   "value": 525.672221,
+   "pnl": 25.682221,
+   "day_pct": 0.00889
+  },
+  {
+   "symbol": "SMH",
+   "side": "long",
+   "qty": 1.122160876,
+   "avg_entry": 445.56,
+   "last": 467.575,
+   "value": 524.694372,
+   "pnl": 24.704372,
+   "day_pct": 0.02669
   },
   {
    "symbol": "NVDA",
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 149.69,
-   "value": 510.981792,
-   "pnl": 10.991792,
-   "day_pct": -0.01338
+   "last": 149.67,
+   "value": 510.91352,
+   "pnl": 10.92352,
+   "day_pct": -0.01351
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 569.525,
-   "value": 490.295573,
-   "pnl": -9.694427,
-   "day_pct": -0.01117
+   "last": 573.35,
+   "value": 493.588458,
+   "pnl": -6.401542,
+   "day_pct": -0.00453
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 345.33,
-   "value": 484.424668,
-   "pnl": -15.565332,
-   "day_pct": -0.01601
+   "last": 346.2606,
+   "value": 485.730102,
+   "pnl": -14.259898,
+   "day_pct": -0.01336
   }
  ],
  "halt": null,
@@ -94,7 +94,7 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 737.84,
+ "spy": 738.51,
  "window": {
   "state": "not_started",
   "day": 0,
