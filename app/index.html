@@ -98,7 +98,7 @@ footer{margin-top:20px;font-size:12px;color:var(--mute);text-align:center;line-h
 <main id="main"><div class="skeleton"></div></main>
 <footer>
   <div id="fxnote"></div>
-  <div>Paper money only · app v10</div>
+  <div>Paper money only · app v11</div>
 </footer>
 <script>
 "use strict";
@@ -185,9 +185,11 @@ function periodView(c, m) {
   const slice = pts.slice(refIdx);
   const o0 = base + ref.ours, s0 = base + ref.spy;
   const ours = m.active_pnl - ref.ours, spy = m.passive_pnl - ref.spy;
-  const series = slice.map((x) => ({date: x.date, ours_pct: (base + x.ours) / o0 - 1, spy_pct: (base + x.spy) / s0 - 1}));
+  const cap = m.capital;                    // budget test: percentages are on the dollars actually put to work
+  const series = slice.map((x) => cap ? {date: x.date, ours_pct: (x.ours - ref.ours) / cap, spy_pct: (x.spy - ref.spy) / cap}
+                                      : {date: x.date, ours_pct: (base + x.ours) / o0 - 1, spy_pct: (base + x.spy) / s0 - 1});
   if (ref.date === first && ref.ours === 0 && period !== "all" && period !== "d60") note += " (the contest started " + first + ")";
-  return {ours, spy, diff: ours - spy, ours_pct: ours / o0, spy_pct: spy / s0, series, note};
+  return {ours, spy, diff: ours - spy, ours_pct: cap ? ours / cap : ours / o0, spy_pct: cap ? spy / cap : spy / s0, series, note};
 }
 
 function contestHero(c) {
@@ -198,14 +200,17 @@ function contestHero(c) {
     m = {equity: a.equity, active_pnl: 0, active_ret: 0, passive_pnl: 0, passive_ret: 0, diff: 0, matched_ret: null, skill_ret: null, max_drawdown: null};
   }
   const halt = c.halt ? `<div class="err" style="margin:0 0 10px"><b>New risk is halted:</b> ${esc(c.halt)}. Only reductions are allowed.</div>` : "";
+  const budget = a.budget != null, inv = a.gross_x * a.equity;
   const invested = `${(a.gross_x * 100).toFixed(0)}%`;
   const investedHint = `of your money${a.net_pct != null ? " · " + (a.net_pct * 100).toFixed(0) + "% net of shorts" : ""}`;
-  const help = `<details class="help"><summary>What is this contest?</summary>
+  const help = budget ? `<details class="help"><summary>What is this test?</summary>
+    <p>A pretend account with a fixed budget of ${usd(a.budget)} (no real money) that mirrors what a small real account would do: stocks only, no borrowing, no shorting. For ${w.days_total} days Claude buys and sells using podcast signals and news.</p>
+    <p><b>Same dollars in the S&amp;P 500:</b> every time we put money in, the same amount goes into the S&amp;P at that moment. When we sell a stock, the S&amp;P is <b>not</b> sold, because an index fund just keeps running. Money from a sale that we reinvest is not counted twice. So both sides always have the same dollars at work, and the question is: do our picks beat the S&amp;P?</p></details>` : `<details class="help"><summary>${budget ? "What is this test?" : "What is this contest?"}</summary>
     <p>For ${w.days_total} days, Claude manages this paper-money account (no real money) using podcast signals and news, buying and also shorting. The same starting money is left in the S&amp;P 500 for comparison. The question: does this approach beat simply holding the S&amp;P?</p>
     <p><b>Invested</b> is how much of your money is in stocks. 100% means fully invested; up to 200% is allowed by borrowing. A portfolio that is 150% invested gains more than the S&amp;P in a rising market without any skill, so the line <b>S&amp;P if invested like us</b> shows the fair comparison, and <b>stock-picking edge</b> is what is left after that.</p></details>`;
   if (w.state === "not_started" || !m) {
     const when = w.state === "not_started" ? `Starts ${esc(w.start)}` : "Starting today";
-    return `${halt}<section class="hero"><div class="label">Contest · ${when} · ${w.days_total} days</div>
+    return `${halt}<section class="hero"><div class="label">${budget ? usd(a.budget) + " test" : "Contest"} · ${when} · ${w.days_total} days</div>
       <div class="big">${usd(a.equity)}</div><div class="sub">Your account value. The score starts at the first check after the US market opens.</div>
       <div class="stats">
         <div class="stat"><span>Not invested (cash)</span><b>${usd(a.cash)}</b></div>
@@ -216,16 +221,17 @@ function contestHero(c) {
   const v = periodView(c, m);
   const left = w.state === "finished" ? "final result" : `${w.days_left} days left`;
   const opts = PERIODS.map(([k, label]) => `<option value="${k}"${k === period ? " selected" : ""}>${label}</option>`).join("");
-  return `${halt}<section class="hero"><div class="label">Contest · day ${w.day} of ${w.days_total} · ${left}</div>
+  return `${halt}<section class="hero"><div class="label">${budget ? usd(a.budget) + " test" : "Contest"} · day ${w.day} of ${w.days_total} · ${left}</div>
     <div class="periodrow"><label for="period">Show</label><select id="period" aria-label="Time period">${opts}</select><span class="n" style="white-space:normal;overflow:visible;text-overflow:clip">${esc(v.note)}</span></div>
     ${pre ? `<div class="n" style="margin:4px 0;white-space:normal;overflow:visible;text-overflow:clip">Day 0: the score starts at the first check after the US market opens, so profit and loss show 0 until then.</div>` : ""}
     <div class="pcards">
-      <div class="pc"><span>Account value</span><b>${usd(m.equity)}</b><small>${usd(a.gross_x * a.equity)} in stocks (${invested}) · ${usd(a.cash)} cash</small></div>
+      <div class="pc"><span>${budget ? "Test account" : "Account value"}</span><b>${usd(m.equity)}</b><small>${usd(inv)} in stocks · ${usd(a.cash)} cash</small></div>
       <div class="pc"><span>Our profit / loss</span><b class="${tone(v.ours)}">${usd(v.ours, true)}</b><small>${pct(v.ours_pct)}</small></div>
-      <div class="pc"><span>Same money in the S&amp;P 500</span><b class="${tone(v.spy)}">${usd(v.spy, true)}</b><small>${pct(v.spy_pct)}</small></div>
+      <div class="pc"><span>${budget ? "Same dollars in the S&amp;P 500" : "Same money in the S&amp;P 500"}</span><b class="${tone(v.spy)}">${usd(v.spy, true)}</b><small>${pct(v.spy_pct)}</small></div>
       <div class="pc"><span>Ahead of / behind the S&amp;P</span><b class="${tone(v.diff)}">${usd(v.diff, true)}</b><small>${pct(v.ours_pct - v.spy_pct)} pts</small></div></div>
     ${miniChart(v.series)}
-    <div class="n" style="margin-top:8px;line-height:1.5;white-space:normal;overflow:visible;text-overflow:clip">Whole contest: S&amp;P if invested like us ${m.matched_ret == null ? "–" : pct(m.matched_ret)} · stock-picking edge <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span> · worst fall ${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</div>${help}</section>`;
+    ${budget ? `<div class="n" style="margin-top:8px;line-height:1.5;white-space:normal;overflow:visible;text-overflow:clip">Worst fall so far ${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</div>`
+      : `<div class="n" style="margin-top:8px;line-height:1.5;white-space:normal;overflow:visible;text-overflow:clip">Whole contest: S&amp;P if invested like us ${m.matched_ret == null ? "–" : pct(m.matched_ret)} · stock-picking edge <span class="${tone(m.skill_ret)}" style="display:inline;text-transform:none;letter-spacing:0;font-size:inherit">${pp(m.skill_ret)}</span> · worst fall ${m.max_drawdown == null ? "–" : pct(m.max_drawdown)}</div>`}${help}</section>`;
 }
 
 function posRowHtml(p) {
