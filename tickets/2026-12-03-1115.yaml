@@ -1,0 +1,39 @@
+# Owner restart (2026-12-03): the $100K contest ends; new test is a $10K budget, long only. Close the six contest positions; keep the original seven picks.
+date: 2026-12-03
+tickets:
+  - id: 20261203-1115-01
+    action: sell
+    symbol: MU
+    shares: all
+    source: discretionary
+    reason: "Owner restarted the experiment with a realistic $10K long-only budget; close the old contest position (not a view on the stock)."
+  - id: 20261203-1115-02
+    action: sell
+    symbol: AMAT
+    shares: all
+    source: discretionary
+    reason: "Owner restarted the experiment with a realistic $10K long-only budget; close the old contest position (not a view on the stock)."
+  - id: 20261203-1115-03
+    action: sell
+    symbol: XLF
+    shares: all
+    source: discretionary
+    reason: "Owner restarted the experiment with a realistic $10K long-only budget; close the old contest position (not a view on the stock)."
+  - id: 20261203-1115-04
+    action: sell
+    symbol: JETS
+    shares: all
+    source: discretionary
+    reason: "Owner restarted the experiment with a realistic $10K long-only budget; close the old contest position (not a view on the stock)."
+  - id: 20261203-1115-05
+    action: cover
+    symbol: TLT
+    shares: all
+    source: discretionary
+    reason: "Owner restarted the experiment with a realistic $10K long-only budget; close the old contest position (not a view on the stock)."
+  - id: 20261203-1115-06
+    action: cover
+    symbol: USO
+    shares: all
+    source: discretionary
+    reason: "Owner restarted the experiment with a realistic $10K long-only budget; close the old contest position (not a view on the stock)."
