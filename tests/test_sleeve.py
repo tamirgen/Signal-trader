@@ -101,6 +101,11 @@ class BudgetMode(unittest.TestCase):
         self.assertAlmostEqual(s2["summary"]["nav"], 10_150)
         self.assertAlmostEqual(s2["summary"]["capital"], 3200)
 
+    def test_no_fake_day_change_before_day_zero(self):
+        D = __import__("datetime").date
+        s = contest.collect(self.broker(101_000.0), self.rules, D(2026, 12, 3))
+        self.assertEqual(s["account"]["equity"], s["account"]["last_equity"])
+
     def tmp_path(self, n):
         return Path(self.tmp.name) / n
 

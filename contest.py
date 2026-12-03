@@ -165,6 +165,8 @@ def collect(tc, rules: dict, today: dt.date | None = None) -> dict:
         eq0 = float(base0["eq_raw"]) if base0 and base0.get("eq_raw") else equity
         budget = float(budget)
         equity, last_equity = sleeve.nav(budget, eq0, equity), sleeve.nav(budget, eq0, last_equity)
+        if not base0:                                  # before Day 0 there is no "yesterday" for the new test
+            last_equity = equity
         curve_all = [sleeve.nav(budget, eq0, e) for e in curve_all]
     start, end = window(rules)
     info = day_info(today, start, end)
