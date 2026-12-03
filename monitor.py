@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import csv
 import datetime as dt
+from zoneinfo import ZoneInfo
 import html
 import json
 from collections import defaultdict
@@ -321,7 +322,7 @@ def render(rows, board, n_skipped, has_keys, con=None, activity=None, shadow_dat
         tile("Mentions screened", str(n_skipped + len(rows))),
     ])
     warn = "" if has_keys else '<p class="warn">No Alpaca keys: showing signals only, no fills or prices.</p>'
-    stamp = dt.datetime.now().astimezone().strftime("%b %d, %Y · %H:%M %Z")
+    stamp = dt.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%b %d, %Y · %H:%M") + " Berlin"
     board_cols = [("by", "Group"), ("name", "Name"), ("signals", "Signals"), ("hit_rate", "Hit rate"),
                   ("avg_return", "Avg return"), ("avg_alpha", "Avg alpha"), ("pnl", "P&L")]
     pos_cols = [("ticker", "Ticker"), ("book", "Book"), ("status", "Status"), ("speaker", "Speaker"), ("podcast", "Source"),
