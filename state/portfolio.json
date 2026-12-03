@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-02T21:11:59.929861+00:00",
- "market_open": false,
- "today": "2026-12-02",
+ "updated_at": "2026-12-03T14:36:56.497331+00:00",
+ "market_open": true,
+ "today": "2026-12-03",
  "account": {
-  "equity": 100347.05,
-  "last_equity": 100702.69072760757,
+  "equity": 100800.4,
+  "last_equity": 100367.55447869301,
   "cash": 85351.26,
-  "buying_power": 167949.25,
-  "long_mv": 23870.33,
-  "short_mv": 8874.53
+  "buying_power": 168606.58,
+  "long_mv": 24221.68,
+  "short_mv": 8772.54
  },
  "positions": [
   {
@@ -16,130 +16,130 @@
    "side": "long",
    "qty": 8.614115687,
    "avg_entry": 696.53,
-   "last": 717.7,
-   "value": 6182.350829,
-   "pnl": 182.36083,
-   "day_pct": -0.01897
-  },
-  {
-   "symbol": "XLF",
-   "side": "long",
-   "qty": 87.566549912,
-   "avg_entry": 57.099315,
-   "last": 57.19,
-   "value": 5007.930989,
-   "pnl": 7.940972,
-   "day_pct": 0.00616
+   "last": 751.68,
+   "value": 6475.05848,
+   "pnl": 475.068481,
+   "day_pct": 0.04471
   },
   {
    "symbol": "AMAT",
    "side": "long",
    "qty": 15.005963082,
    "avg_entry": 333.200207,
-   "last": 331.06,
-   "value": 4967.874138,
-   "pnl": -32.115867,
-   "day_pct": -0.04196
+   "last": 334.84,
+   "value": 5024.596678,
+   "pnl": 24.606673,
+   "day_pct": 0.0109
   },
   {
    "symbol": "TLT",
    "side": "short",
    "qty": 62.0,
    "avg_entry": 80.52,
-   "last": 79.7878,
-   "value": -4946.8436,
-   "pnl": 45.3964,
-   "day_pct": -0.00115
+   "last": 79.95,
+   "value": -4956.9,
+   "pnl": 35.34,
+   "day_pct": 0.00188
+  },
+  {
+   "symbol": "XLF",
+   "side": "long",
+   "qty": 87.566549912,
+   "avg_entry": 57.099315,
+   "last": 56.305,
+   "value": 4930.434593,
+   "pnl": -69.555424,
+   "day_pct": -0.01582
   },
   {
    "symbol": "JETS",
    "side": "long",
    "qty": 142.260946956,
    "avg_entry": 28.117274,
-   "last": 28.68,
-   "value": 4080.043959,
-   "pnl": 80.053934,
-   "day_pct": 0.00245
+   "last": 28.58,
+   "value": 4065.817864,
+   "pnl": 65.827839,
+   "day_pct": -0.00349
   },
   {
    "symbol": "USO",
    "side": "short",
    "qty": 27.0,
    "avg_entry": 142.930741,
-   "last": 145.47,
-   "value": -3927.69,
-   "pnl": -68.559993,
-   "day_pct": 0.01338
+   "last": 141.32,
+   "value": -3815.64,
+   "pnl": 43.490007,
+   "day_pct": -0.02846
   },
   {
    "symbol": "CRWD",
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 237.8,
-   "value": 558.887008,
-   "pnl": 58.897008,
-   "day_pct": 0.02073
+   "last": 270.49,
+   "value": 635.716344,
+   "pnl": 135.726344,
+   "day_pct": 0.13057
   },
   {
    "symbol": "CIBR",
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 102.8,
-   "value": 535.796643,
-   "pnl": 35.806643,
-   "day_pct": 0.01471
+   "last": 109.455,
+   "value": 570.4827,
+   "pnl": 70.4927,
+   "day_pct": 0.07078
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 665.48,
-   "value": 520.432548,
-   "pnl": 20.442548,
-   "day_pct": -0.00676
-  },
-  {
-   "symbol": "NVDA",
-   "side": "long",
-   "qty": 3.413600054,
-   "avg_entry": 146.47,
-   "last": 151.68,
-   "value": 517.774856,
-   "pnl": 17.784856,
-   "day_pct": -0.03185
+   "last": 666.63,
+   "value": 521.331895,
+   "pnl": 21.341895,
+   "day_pct": 0.00056
   },
   {
    "symbol": "SMH",
    "side": "long",
    "qty": 1.122160876,
    "avg_entry": 445.56,
-   "last": 454.82,
-   "value": 510.38121,
-   "pnl": 10.39121,
-   "day_pct": -0.02635
+   "last": 459.975,
+   "value": 516.165949,
+   "pnl": 16.175949,
+   "day_pct": 0.01
+  },
+  {
+   "symbol": "NVDA",
+   "side": "long",
+   "qty": 3.413600054,
+   "avg_entry": 146.47,
+   "last": 147.4199,
+   "value": 503.232579,
+   "pnl": 3.242579,
+   "day_pct": -0.02834
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 576.82,
-   "value": 496.57573,
-   "pnl": -3.41427,
-   "day_pct": 0.0054
+   "last": 570.905,
+   "value": 491.483594,
+   "pnl": -8.506406,
+   "day_pct": -0.00878
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 350.93,
-   "value": 492.280279,
-   "pnl": -7.709721,
-   "day_pct": -0.00074
+   "last": 347.42,
+   "value": 487.356494,
+   "pnl": -12.633506,
+   "day_pct": -0.01006
   }
  ],
  "halt": null,
@@ -152,12 +152,12 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 738.845,
+ "spy": 734.3,
  "window": {
   "state": "running",
-  "day": 1,
+  "day": 2,
   "days_total": 60,
-  "days_left": 59,
+  "days_left": 58,
   "start": "2026-12-01",
   "end": "2027-01-30"
  },
@@ -170,20 +170,20 @@
  },
  "summary": {
   "baseline_equity": 100125.43,
-  "equity": 100347.05,
-  "active_pnl": 221.6200000000099,
-  "active_ret": 0.002213423702649875,
-  "passive_value": 100712.24620626516,
-  "passive_pnl": 586.8162062651631,
-  "passive_ret": 0.00586081084760548,
-  "diff": -365.19620626515325,
-  "diff_ret": -0.003647387144955605,
-  "avg_net_exposure": 0.15055639833004458,
-  "matched_ret": 0.0008823825725091368,
-  "matched_pnl": 88.34893449698349,
-  "skill_ret": 0.001331041130140738,
-  "max_drawdown": -0.003531583913001679,
-  "daily_vol": null
+  "equity": 100800.4,
+  "active_pnl": 674.9700000000012,
+  "active_ret": 0.006741244457077578,
+  "passive_value": 100092.71550766464,
+  "passive_pnl": -32.714492335340836,
+  "passive_ret": -0.0003267350995180829,
+  "diff": 707.684492335342,
+  "diff_ret": 0.0070679795565956605,
+  "avg_net_exposure": 0.15145509529910942,
+  "matched_ret": -4.9485695635075244e-05,
+  "matched_pnl": -4.954776554311032,
+  "skill_ret": 0.0067907301527126524,
+  "max_drawdown": -0.003328014375782784,
+  "daily_vol": 0.005402764786161304
  },
  "series": [
   {
@@ -199,6 +199,13 @@
    "spy": 587.4977581887982,
    "ours_pct": 0.002213423702649875,
    "spy_pct": 0.005867617828845262
+  },
+  {
+   "date": "2026-12-03",
+   "ours": 673.519999999995,
+   "spy": -32.714492335340836,
+   "ours_pct": 0.006726762621643623,
+   "spy_pct": -0.0003267350995180829
   }
  ]
 }
