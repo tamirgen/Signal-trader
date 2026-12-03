@@ -14,7 +14,7 @@ import common  # noqa: E402
 import contest  # noqa: E402
 
 D = dt.date.fromisoformat
-RULES = common.load_rules()
+RULES = {**common.load_rules(), "contest": {"start_date": "2026-12-01", "days": 60}, "risk": {}}   # the old $100K contest settings, independent of the live rules
 
 
 class Pure(unittest.TestCase):

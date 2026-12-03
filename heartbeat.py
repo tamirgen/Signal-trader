@@ -37,9 +37,9 @@ def message(state: dict, slot: str, trades_today: int) -> tuple[str, str]:
     a, w, m = state["account"], state["window"], state.get("summary")
     equity, day_pl = a["equity"], a["equity"] - a["last_equity"]
     gross = (a["long_mv"] + abs(a["short_mv"])) / equity if equity else 0.0
-    lines = [f"Account ${equity:,.0f} (today {day_pl:+,.0f}$); invested {gross:.0%} of equity, {len(state['positions'])} positions."]
+    lines = [f"Test account ${equity:,.0f} (today {day_pl:+,.0f}$); {gross:.0%} invested, {len(state['positions'])} positions."]
     if m:
-        lines.append(f"Contest: you {_pct(m['active_ret'])} vs S&P {_pct(m['passive_ret'])} ({m['diff']:+,.0f}$).")
+        lines.append(f"You {_pct(m['active_ret'])} vs same dollars in S&P {_pct(m['passive_ret'])} ({m['diff']:+,.0f}$).")
     if w["state"] == "running":
         head = f"day {w['day']} of {w['days_total']}"
     elif w["state"] == "not_started":
@@ -47,10 +47,10 @@ def message(state: dict, slot: str, trades_today: int) -> tuple[str, str]:
     else:
         head = "finished"
     if slot == "open":
-        title = f"Market open - contest {head}"
+        title = f"Market open - test {head}"
         lines.append("Next: Claude reviews signals and news; you get an alert for every trade.")
     else:
-        title = f"Market close - contest {head}"
+        title = f"Market close - test {head}"
         lines.append(f"Trades today: {trades_today}." if trades_today else "No trades today.")
     if state.get("halt"):
         lines.append(f"HALTED: {state['halt']}")

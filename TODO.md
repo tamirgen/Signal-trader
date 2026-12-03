@@ -1,9 +1,14 @@
 # To-do list
 
 Living list. Keep it short and current: move finished items to "Done", add the date. Owner = who has to act.
-Last updated 2026-12-01.
+Last updated 2026-12-03.
 
-## Next up (contest: 2026-12-01 to 2027-01-29)
+## Next up ($10K budget test: 2026-12-04 to 2027-02-02; the $100K contest ended 2026-12-03, see DECISIONS.md)
+
+| # | Item | Owner | Notes |
+|---|---|---|---|
+| 0 | Verify Day 0 on 2026-12-04: baseline recorded, ledger seeded with the seven picks, app shows the new $10K card | Claude | Needs the phone-app preview approved (branch app-v11-budget). |
+| 0b | Before real money: sizing rules for a real $10K account (PDT limit under $25K, no shorts, fees) | Owner + Claude | Decided for the test: long only, 20% cap, no day trades. |
 
 | # | Item | Owner | Notes |
 |---|---|---|---|

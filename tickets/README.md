@@ -16,6 +16,8 @@ tickets:
     reason: "Plain-words reason: what we expect and what would prove it wrong."
 ```
 
+Current test (2026-12-03): a $10K budget, long only (`buy` and `sell` only; shorts are refused), no leverage, at most $2,000 per position, no same-day round trips. The rules below are the code ceilings; rules.yaml tightens them.
+
 Rules enforced in code (`risk.py`, ceilings that the rules file can only tighten):
 total exposure at most 2x equity; one position at most 20% of equity; short exposure at most 50% of equity;
 no new risk after a 5% loss in a day or a 15% fall from the peak (reducing is always allowed); US stocks and ordinary ETFs

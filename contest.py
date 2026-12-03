@@ -22,13 +22,14 @@ from dataclasses import asdict
 
 from common import ET, ROOT, assert_paper, connect_alpaca, is_trading_day, latest_prices, load_rules, now_et
 import risk
+import sleeve
 
 STATE = ROOT / "state"
 BASELINE_PATH = STATE / "contest.json"
 LOG_PATH = STATE / "contest_log.csv"
 PORTFOLIO_PATH = STATE / "portfolio.json"
 FINAL_PATH = STATE / "contest_final.json"
-LOG_FIELDS = ["date", "equity", "long_mv", "short_mv", "spy"]
+LOG_FIELDS = ["date", "equity", "long_mv", "short_mv", "spy", "ours_pnl", "spy_pnl", "capital"]
 
 
 # ---------- pure helpers ----------
@@ -84,13 +85,13 @@ def upsert_log(row: dict, path=None) -> None:
     """One row per date; a later snapshot the same day replaces the earlier one."""
     path = path or LOG_PATH
     rows = {r["date"]: r for r in read_log(path)}
-    rows[row["date"]] = {k: row[k] for k in LOG_FIELDS}
+    rows[row["date"]] = {k: row.get(k, "") for k in LOG_FIELDS}
     path.parent.mkdir(exist_ok=True)
     with open(path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=LOG_FIELDS)
         w.writeheader()
         for d in sorted(rows):
-            w.writerow(rows[d])
+            w.writerow({k: rows[d].get(k, "") for k in LOG_FIELDS})
 
 
 def summarize(baseline: dict, equity_now: float, spy_now: float, curve: list[float], log_rows: list[dict]) -> dict:
@@ -154,9 +155,17 @@ def collect(tc, rules: dict, today: dt.date | None = None) -> dict:
     acct = tc.get_account()
     equity, last_equity = float(acct.equity), float(acct.last_equity)
     positions = [_position(p) for p in tc.get_all_positions()]
+    budget = (rules.get("contest") or {}).get("budget_usd")          # budget mode: a fixed budget is treated as the whole account
     spy_symbol = rules["benchmark"]["symbol"]
     spy = latest_prices([spy_symbol], rules["data_feed"]).get(spy_symbol)
     dates, curve_all = _history(tc)
+    base0 = read_baseline()
+    raw_equity = equity
+    if budget:
+        eq0 = float(base0["eq_raw"]) if base0 and base0.get("eq_raw") else equity
+        budget = float(budget)
+        equity, last_equity = sleeve.nav(budget, eq0, equity), sleeve.nav(budget, eq0, last_equity)
+        curve_all = [sleeve.nav(budget, eq0, e) for e in curve_all]
     start, end = window(rules)
     info = day_info(today, start, end)
     curve = [e for d, e in zip(dates, curve_all) if start <= d <= end] or []
@@ -165,14 +174,26 @@ def collect(tc, rules: dict, today: dt.date | None = None) -> dict:
         market_open = bool(tc.get_clock().is_open)
     except Exception:
         market_open = None
+    pos_value = sum(p["value"] for p in positions)
     out = {
         "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "market_open": market_open, "today": today.isoformat(),
-        "account": {"equity": equity, "last_equity": last_equity, "cash": float(acct.cash), "buying_power": float(acct.buying_power),
-                    "long_mv": float(acct.long_market_value), "short_mv": abs(float(acct.short_market_value))},
+        "account": ({"equity": equity, "last_equity": last_equity, "cash": equity - pos_value, "buying_power": max(0.0, equity - pos_value),
+                     "long_mv": float(acct.long_market_value), "short_mv": abs(float(acct.short_market_value)),
+                     "budget": budget, "raw_equity": raw_equity}
+                    if budget else
+                    {"equity": equity, "last_equity": last_equity, "cash": float(acct.cash), "buying_power": float(acct.buying_power),
+                     "long_mv": float(acct.long_market_value), "short_mv": abs(float(acct.short_market_value))}),
         "positions": sorted(positions, key=lambda p: -abs(p["value"])),
         "halt": risk.halted_reason(equity, last_equity, peak, limits), "limits": asdict(limits),
         "spy": spy, "window": info, "baseline": read_baseline(), "summary": None,
     }
+    in_win = [r for r in read_log() if start.isoformat() <= r["date"] <= end.isoformat()]
+    if budget:
+        out["series"] = sleeve.series(in_win) if out["baseline"] else []
+        if out["baseline"] and spy:
+            out["summary"] = sleeve.summary(budget, eq0, raw_equity, sleeve.read_ledger(), spy, pos_value,
+                                            curve + ([equity] if not curve or curve[-1] != equity else []))
+        return out
     if out["baseline"]:
         out["series"] = series([r for r in read_log() if start.isoformat() <= r["date"] <= end.isoformat()], out["baseline"])
     if out["baseline"] and spy:
@@ -190,13 +211,22 @@ def snapshot(tc, rules: dict, today: dt.date | None = None) -> dict:
     if state["baseline"] is None and today >= start and today <= end and state["market_open"] and state["spy"]:
         base = {"date": today.isoformat(), "taken_at": state["updated_at"], "equity": state["account"]["equity"],
                 "spy": state["spy"], "note": "Day 0: equity of the paper account and the S&P 500 (SPY) price at the first run after the open."}
+        if state["account"].get("budget"):
+            pv = sum(p["value"] for p in state["positions"])
+            base.update(eq_raw=state["account"]["raw_equity"], budget=state["account"]["budget"], start_positions_value=pv,
+                        note="Day 0 of the budget test: the positions held now count as bought now, and the same dollars go into the S&P.")
+            sleeve.append_flow({"id": "start", "ts": state["updated_at"], "symbol": "(start)", "side": "buy", "usd": pv, "spy_px": state["spy"]})
         BASELINE_PATH.write_text(json.dumps(base, indent=1))
         print(f"contest: Day 0 recorded: equity ${base['equity']:,.2f}, SPY {base['spy']:.2f}")
         state = collect(tc, rules, today)
     if state["baseline"] and start <= today <= end and state["spy"] and is_trading_day(today):
         a = state["account"]
-        upsert_log({"date": today.isoformat(), "equity": f"{a['equity']:.2f}", "long_mv": f"{a['long_mv']:.2f}",
-                    "short_mv": f"{a['short_mv']:.2f}", "spy": f"{state['spy']:.2f}"})
+        row = {"date": today.isoformat(), "equity": f"{a['equity']:.2f}", "long_mv": f"{a['long_mv']:.2f}",
+               "short_mv": f"{a['short_mv']:.2f}", "spy": f"{state['spy']:.2f}"}
+        if state.get("summary") and a.get("budget"):
+            m = state["summary"]
+            row.update(ours_pnl=f"{m['active_pnl']:.2f}", spy_pnl=f"{m['passive_pnl']:.2f}", capital=f"{m['capital']:.2f}")
+        upsert_log(row)
         state = collect(tc, rules, today)
     if state["baseline"] and today > end and not FINAL_PATH.exists():
         FINAL_PATH.write_text(json.dumps({"final": True, "measured_at": state["updated_at"], "window": state["window"],

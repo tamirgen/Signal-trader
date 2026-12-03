@@ -75,14 +75,15 @@ shadow:
 # (signals plus information from the net; long and short; up to 2x leverage; Claude decides) is compared with the
 # same starting money left in the S&P 500. Paper account only, always.
 contest:
-  start_date: "2026-12-01"     # Day 0: the equity snapshot is taken at the first run after the open
-  days: 60                     # calendar days; measured at the last close on or before start_date + days (2027-01-29)
+  start_date: "2026-12-04"     # Day 0 of the $10K budget test (restart 2026-12-03; the $100K contest is archived in state/archive/)
+  days: 60                     # calendar days; measured at the last close on or before start_date + days (2027-02-02)
+  budget_usd: 10000            # the whole test account; the rest of the paper account is ignored (see sleeve.py)
 
 # Risk limits for the active portfolio. Code has hard ceilings (risk.py); this file can only tighten them.
 risk:
-  max_gross_x: 2.0             # longs + shorts, as a multiple of equity (the broker's own margin limit)
+  max_gross_x: 1.0             # budget test: no leverage (longs + shorts at most 1x the $10K)
   max_position_pct: 0.20       # one position, as a fraction of equity
-  max_net_short_pct: 0.50      # total short exposure, as a fraction of equity
+  max_net_short_pct: 0.0       # budget test: long only, no shorts
   halt_daily_loss_pct: 0.05    # down this much in a day: no NEW risk until the next day (reductions always allowed)
   halt_drawdown_pct: 0.15      # down this much from the peak: no NEW risk until the owner says so
   min_price: 5.0               # no penny stocks

@@ -10,9 +10,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import common  # noqa: E402
 import execute_tickets as et  # noqa: E402
+import sleeve  # noqa: E402
+
+sleeve.LEDGER_PATH = Path(tempfile.mkdtemp()) / "ledger.json"      # tests never touch the real ledger
 
 D = dt.date.fromisoformat
-RULES = common.load_rules()
+RULES = {**common.load_rules(), "contest": {"start_date": "2026-12-01", "days": 60}, "risk": {}}   # the old $100K contest settings, independent of the live rules
 GOOD = {"asset_class": "us_equity", "tradable": True, "status": "active", "exchange": "NASDAQ", "name": "Apple Inc.",
         "shortable": True, "easy_to_borrow": True, "fractionable": True}
 
@@ -46,9 +49,16 @@ class Broker:
 
 def run(tickets, broker=None, st=None, paper=True, today="2026-12-01", price=200.0, asset=GOOD, existing=None):
     broker = broker or Broker()
+    import sleeve
+    with __import__("unittest").mock.patch.object(sleeve, "append_flow", lambda *a, **k: None):   # never write the real ledger
+        res = _run(broker, tickets, st, paper, today, price, asset, existing)
+    return broker, res
+
+
+def _run(broker, tickets, st, paper, today, price, asset, existing):
     res = et.run(broker, RULES, tickets, D(today), paper, state=st or state(), price_fn=lambda s: price,
                  asset_fn=lambda s: asset, fetch=lambda tc, coid: (existing or {}).get(coid))
-    return broker, res
+    return res
 
 
 class Validate(unittest.TestCase):

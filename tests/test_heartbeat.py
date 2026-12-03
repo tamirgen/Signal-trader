@@ -38,7 +38,7 @@ class Wording(unittest.TestCase):
         self.assertIn("Market open", title)
         self.assertIn("day 3 of 60", title)
         self.assertIn("+0.50%", body)
-        self.assertIn("invested 70%", body)
+        self.assertIn("70% invested", body)
 
     def test_close_counts_trades(self):
         self.assertIn("Trades today: 2", heartbeat.message(st(), "close", 2)[1])

@@ -209,6 +209,14 @@ def run(tc, rules: dict, tickets: list[dict], today: dt.date, paper: bool, state
                 entry.update(status="rejected", note=f"the broker rejected it: {str(exc)[:160]}")
                 results.append(entry)
                 continue
+        if paper:                                        # the budget test's S&P twin needs every buy and sell (sleeve.py)
+            try:
+                import sleeve
+                spy_px = latest_prices([rules["benchmark"]["symbol"]], rules["data_feed"]).get(rules["benchmark"]["symbol"])
+                sleeve.append_flow({"id": t["id"], "ts": dt.datetime.now(dt.timezone.utc).isoformat(), "symbol": sym,
+                                    "side": order["side"], "usd": round(order["value"], 2), "spy_px": spy_px})
+            except Exception as exc:
+                print(f"ledger: could not record {t['id']} ({type(exc).__name__}); the S&P twin needs it")
         # later tickets in the same run see this one's effect
         sign = 1 if order["side"] == "buy" else -1
         signed[sym] = signed.get(sym, 0.0) + sign * order["value"]
