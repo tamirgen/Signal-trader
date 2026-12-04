@@ -119,6 +119,35 @@ def esc(x) -> str:
     return html.escape("" if x is None else str(x))
 
 
+def episode_detail_html(episode_id) -> str:
+    """What was extracted from one episode (from signals.json): summary, each view, themes. Empty if not found."""
+    try:
+        eps = json.loads((ROOT / "signals.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return ""
+    ep = next((x for x in eps if isinstance(x, dict) and x.get("id") == episode_id), None)
+    if not ep:
+        return ""
+    out = []
+    if ep.get("summary"):
+        out.append(f'<p class="epsum">{esc(ep["summary"])}</p>')
+    views = [m for m in (ep.get("mentions") or []) if isinstance(m, dict)]
+    if views:
+        rows = []
+        for m in views:
+            sent = m.get("sentiment") or ""
+            cls = "pos" if sent == "bullish" else "neg" if sent == "bearish" else "mute"
+            who = m.get("ticker_stated") or m.get("ticker_inferred") or ""
+            quote = f'<q dir="auto">{esc(m["quote"])}</q>' if m.get("quote") else ""
+            rows.append(f'<li><b>{esc(who)}</b> {esc(m.get("asset", ""))} · <span class="{cls}">{esc(sent)}</span> · {esc(m.get("confidence", ""))}'
+                        f'<div class="mute small">{esc(m.get("speaker", ""))}: {esc(m.get("reasoning", ""))}{quote}</div></li>')
+        out.append(f'<div class="mute small">Views extracted ({len(rows)}):</div><ul class="epviews">{"".join(rows)}</ul>')
+    themes = [t.get("theme") for t in (ep.get("themes") or []) if isinstance(t, dict) and t.get("theme")]
+    if themes:
+        out.append(f'<div class="mute small">Themes: {esc("; ".join(themes))}</div>')
+    return f'<div class="epdetail">{"".join(out)}</div>' if out else ""
+
+
 def activity_html(a: dict | None) -> str:
     if not a:
         return '<div class="card empty">No daily activity yet.</div>'
@@ -134,8 +163,10 @@ def activity_html(a: dict | None) -> str:
                      f'<span class="mute">· horizon reached (entered {esc(x["entry_date"])})</span></li>')
     for e in a.get("episodes", []):
         n = f" · {e['mentions']} views" if e.get("mentions") is not None else ""
-        items.append(f'<li><span class="tag ep">EPISODE</span><b>{esc(e["podcast"])}</b> {esc(e["title"])} '
-                     f'<span class="mute">· {esc(e["date"])}{n} · {esc(e["status"])}</span></li>')
+        head = (f'<span class="tag ep">EPISODE</span><b>{esc(e["podcast"])}</b> <span dir="auto">{esc(e["title"])}</span> '
+                f'<span class="mute">· {esc(e["date"])}{n} · {esc(e["status"])}</span>')
+        detail = episode_detail_html(e.get("id"))
+        items.append(f'<li><details class="ep"><summary>{head}</summary>{detail}</details></li>' if detail else f'<li>{head}</li>')
     for err in a.get("errors", []):
         items.append(f'<li><span class="tag err">PROBLEM</span>{esc(err)}</li>')
     if not items:
@@ -354,7 +385,9 @@ h1 {{ font-size:24px; margin:0; letter-spacing:-.01em; }} h2 {{ font-size:13px; 
 .tile b {{ display:block; font-size:24px; font-weight:600; margin-top:4px; font-variant-numeric:tabular-nums; }}
 .card {{ padding:4px 16px; }} .card.empty {{ padding:16px; color:var(--mute); }}
 .feed {{ list-style:none; margin:0; padding:0; }} .feed li {{ padding:12px 0; border-bottom:1px solid var(--line); }}
-.feed li:last-child {{ border-bottom:0; }} .why {{ margin-top:4px; color:var(--mute); }}
+.feed li:last-child {{ border-bottom:0; }}
+details.ep > summary {{ cursor:pointer; }} .epdetail {{ margin-top:8px; }} .epsum {{ margin:0 0 8px; }}
+.epviews {{ list-style:none; margin:4px 0 8px; padding:0; }} .epviews li {{ padding:6px 0; border-bottom:1px dashed var(--line); }} .why {{ margin-top:4px; color:var(--mute); }}
 q {{ display:block; margin-top:4px; font-style:italic; }}
 .tag {{ display:inline-block; font-size:11px; font-weight:600; letter-spacing:.04em; padding:1px 7px; border-radius:6px; margin-right:8px; }}
 .tag.buy {{ background:var(--chip-ok); color:var(--pos); }} .tag.sell {{ background:var(--chip-bad); color:var(--neg); }}
