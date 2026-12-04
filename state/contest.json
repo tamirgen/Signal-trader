@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-04",
+ "taken_at": "2026-12-04T14:36:33.266960+00:00",
+ "equity": 10000.0,
+ "spy": 735.02,
+ "note": "Day 0 of the budget test: the positions held now count as bought now, and the same dollars go into the S&P.",
+ "eq_raw": 101203.57,
+ "budget": 10000.0,
+ "start_positions_value": 3712.659105
+}
