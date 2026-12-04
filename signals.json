@@ -3119,5 +3119,353 @@
     "speakers": "Eric Fine"
    }
   ]
+ },
+ {
+  "id": "table-four-2026-12-04-b046",
+  "podcast": "Table Four",
+  "source": "Podcasts",
+  "date": "2026-12-04",
+  "title": "פרק 84: האם המלחמה חיזקה את המשטר באיראן? איך משפחת גלייזר העמיסה חוב על יונייטד, נפרדים מוורן באפט",
+  "url": "https://podcasters.spotify.com/pod/show/table49/episodes/84-e3th3jj",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796395138129,
+  "summary": "Gili Biman and Yehonatan Adiri cover Eli Lilly's roughly 7x market-cap lead over Novo Nordisk, copper near $15,000/ton, and China's Order 63 curbs on exports of humanoid-robot parts. They also discuss China's control of the marine-engine maker WinGD, whether war strengthens Iran's regime, and Gulf money being eroded after the Hormuz episode. A long segment on the Glazers' leveraged buyout of Manchester United argues that sports teams are poor listed stocks. Adiri warns that an NSA alert about AI breaking encryption could hit Bitcoin hard, and the episode closes with a tribute to Warren Buffett that favors S&P 500 index funds, long-term holding and 'never bet against America'.",
+  "themes": [
+   {
+    "theme": "US vs Europe innovation scaling (GLP-1 drugs)",
+    "market_impact": "The market values Eli Lilly about 7x Novo Nordisk, citing Lilly's broader pipeline (oncology) and longer patent protection."
+   },
+   {
+    "theme": "Copper supply squeeze",
+    "market_impact": "Copper is near record ~$15,000/ton and smelters are selling at negative margins; the speaker sees a peak and expects a correction."
+   },
+   {
+    "theme": "China's export controls on critical minerals and robot parts",
+    "market_impact": "Order 63 restricts motors, actuators and other robot parts, a supply-chain risk for Western humanoid robotics; China also controls the marine-engine maker WinGD."
+   },
+   {
+    "theme": "AI breaking encryption",
+    "market_impact": "An NSA warning that advanced AI models make RSA and post-quantum crypto vulnerable is seen as a major risk to Bitcoin, banks and cybersecurity spending."
+   },
+   {
+    "theme": "Leveraged buyouts of sports clubs",
+    "market_impact": "Manchester United carries heavy debt and interest after the Glazer LBO; the hosts say sports teams are unsuited to public markets."
+   },
+   {
+    "theme": "Buffett legacy: passive indexing and long-term holding",
+    "market_impact": "They advocate S&P 500 index funds for most investors and 'never bet against America', while noting high concentration in the indices."
+   },
+   {
+    "theme": "Iran/Gulf geopolitics",
+    "market_impact": "They describe the Hormuz closure as tactically clever but a strategic error, with erosion of Gulf money and fracturing of the GCC."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027-01-01",
+    "event": "US government deadline for all agencies to move to post-quantum cryptography (PQC)",
+    "related_assets": "Cybersecurity, Bitcoin"
+   },
+   {
+    "date": "~Feb 2027 (in about two months)",
+    "event": "China's Order 63 export restrictions on humanoid-robot parts (motors, actuators) take effect",
+    "related_assets": "Humanoid robotics (Tesla Optimus, Figure)"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "NSA warning, said to be backed by Cloudflare and other cyber firms, that unreleased AI models make encryption infrastructure vulnerable",
+    "related_assets": "Bitcoin, banks, cybersecurity"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Death of Warren Buffett",
+    "related_assets": "Berkshire Hathaway"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Eli Lilly",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long (patent protection to mid-2030s)",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "LLY",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Lilly has a larger pipeline beyond diabetes, mainly oncology, and patent protection until the mid-2030s. It also benefits from the US machine of insurers and high margins, justifying its ~$1.3T valuation.",
+    "quote": "השוק מתמחר את אילי לילי פי 7",
+    "timestamp": ""
+   },
+   {
+    "asset": "Novo Nordisk",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long (patents expiring end of decade)",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "NVO",
+    "ticker_inferred": "",
+    "catalyst_date": "end of decade patent expiries",
+    "reasoning": "Despite the same GLP-1 breakthrough, Novo is worth less than it was a few years ago. Most of its patents expire at the end of the decade and it lacks Lilly's pipeline breadth.",
+    "quote": "לעומת נובו שרוב הפטנטים שלה פוגעים בסוף העשור",
+    "timestamp": ""
+   },
+   {
+    "asset": "Copper",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "COPX, CPER, FCX",
+    "catalyst_date": "",
+    "reasoning": "Copper is near a record ~$15,000/ton on scarce mines, tariff pressure and negative smelter margins. He says it is at a peak and expects a correction because the market can absorb such shocks.",
+    "quote": "כנראה שהמחיר לא יישאר כזה גבוה לאורך זמן",
+    "timestamp": ""
+   },
+   {
+    "asset": "Copper exploration startup using ex-IDF tunnel expertise",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He fully buys the thesis that Israeli underground-warfare experience, sensors and AI can find new copper and mineral deposits. Success and the business model remain uncertain.",
+    "quote": "ושמע התזה אני קונה אותה במאה אחוז",
+    "timestamp": ""
+   },
+   {
+    "asset": "Western humanoid robotics supply chain",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "short-medium",
+    "claim_type": "opinion",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "TSLA",
+    "catalyst_date": "China Order 63 effective in ~two months",
+    "reasoning": "China's Order 63 restricts exports of motors, actuators and magnets for humanoid robots. That creates a competitive chokepoint for US efforts like Optimus and Figure.",
+    "quote": "אבל בסוף מישהו צריך לייצר אקטואר",
+    "timestamp": ""
+   },
+   {
+    "asset": "Gulf states / GCC economies",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He sees the Hormuz closure as a tactical win but a strategic mistake, eroding Gulf money and breaking up the GCC.",
+    "quote": "אנחנו רואים את השחיקה של הכסף המפרצי",
+    "timestamp": ""
+   },
+   {
+    "asset": "Israeli defense tech and robotics",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "ESLT",
+    "catalyst_date": "",
+    "reasoning": "Wartime needs and battlefield learning are driving Israeli leadership in robotics and defense systems, such as the newly released Arrow 4.",
+    "quote": "ישראל מייצרת הובלה גם ברובוטיקה",
+    "timestamp": ""
+   },
+   {
+    "asset": "Manchester United",
+    "sentiment": "bearish",
+    "speaker": "Gili Biman",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "MANU",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The Glazers' leveraged buyout loaded the club with debt: £40M a year in interest and ~£730M still owed. Dual-class shares leave the public with ~1% of the votes, and the club's on-field results have collapsed since 2010.",
+    "quote": "רק שתבינו יונייטד משלמת כל שנה 40 1000000 סטרלינג רק ריבית",
+    "timestamp": ""
+   },
+   {
+    "asset": "Publicly listed sports teams",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "MANU",
+    "catalyst_date": "",
+    "reasoning": "Competitive sport lacks predictable unit economics, and more money does not reliably buy better results. Teams are therefore unsuited to stock markets, and he prefers fan-owned models.",
+    "quote": "ולכן זה לא מתאים לדעתי לבורסה",
+    "timestamp": ""
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "short (days to weeks)",
+    "claim_type": "prediction",
+    "kind": "crypto",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "NSA warning on AI breaking encryption",
+    "reasoning": "If the NSA is right that AI can break cryptography, Bitcoin takes a major hit. From about $60K he sees nothing preventing a drop to $50K by Friday and $40K the following week.",
+    "quote": "אני לא רואה איך הביטקוין לא חוטף מכה מאוד מאוד משמעותית",
+    "timestamp": ""
+   },
+   {
+    "asset": "Bitcoin treasury company (named 'Micron', apparently meaning MicroStrategy/Strategy)",
+    "sentiment": "bearish",
+    "speaker": "Gili Biman",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "MSTR",
+    "catalyst_date": "",
+    "reasoning": "Its price tracks Bitcoin because it holds a lot of it. If Bitcoin fell, he says it would drop out of the S&P 500.",
+    "quote": "חברת מייקרון מתומחרת פחות או יותר לפי הצלחת הביטקוין",
+    "timestamp": ""
+   },
+   {
+    "asset": "S&P 500 index funds",
+    "sentiment": "bullish",
+    "speaker": "Gili Biman",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "index",
+    "ticker_stated": "VOO",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "",
+    "reasoning": "Buffett's 10-year bet showed the Vanguard S&P 500 fund (+126%) beating hedge funds (best +88%). A passive ETF rebalances daily for investors who lack the patience and temperament to pick stocks.",
+    "quote": "תשימו את הכסף בתעודת סל כי היא עושה את התיקונים יום יום עבורכם",
+    "timestamp": ""
+   },
+   {
+    "asset": "Index concentration",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "",
+    "reasoning": "Capital concentration in the indices is very high because everyone has adopted indexing; Gili agrees it is a problem.",
+    "quote": "אנחנו בריכוז הון מאוד מאוד גבוה במדדים",
+    "timestamp": ""
+   },
+   {
+    "asset": "US equities / America long-term",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "",
+    "reasoning": "He endorses Buffett's 'never bet against America': despite crises like 1970s stagflation, America wins in the end, and he believes that still holds today.",
+    "quote": "בסוף כשיגיע השפל אמריקה תמיד תנצח ואני נוטה להסכים עם זה גם היום",
+    "timestamp": ""
+   },
+   {
+    "asset": "Coca-Cola",
+    "sentiment": "bullish",
+    "speaker": "Gili Biman",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "KO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Echoing Buffett's decades-long holdings, he contrasts durable quality companies like Coca-Cola with speculative chasing of Bitcoin and NFTs.",
+    "quote": "חבר'ה, קוקה קולה.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-04T05:00:00+00:00",
+  "retrieved_at": "2026-12-04T14:38:58+00:00",
+  "transcript_sha256": "ff2468e94b76bedaf74f337e6590408b662ca34e0865a08f9581ba9d985f714b",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "An NSA warning that advanced AI models can break RSA and even post-quantum encryption lands weeks before the US government's January 1, 2027 deadline for agencies to move to post-quantum cryptography.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "NSA alert plus federal PQC migration deadline -> agencies, banks and enterprises urgently upgrade encryption and security stacks -> higher spending on security platforms and vendors",
+    "invalidation": "The NSA warning is walked back or discredited, PQC deadlines slip, or security vendors report no acceleration in budgets or deal flow over the next quarter.",
+    "picks": [
+     "CIBR",
+     "PANW"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "critical_minerals_copper",
+    "event": "China's Order 63 restricts exports of motors, actuators and magnets for humanoid robots, taking effect around February 2027.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "China chokes off robot-part and magnet exports -> Western robotics makers scramble for non-Chinese magnet and rare-earth supply -> domestic rare-earth producers gain pricing power and policy support",
+    "invalidation": "China delays or waters down Order 63, or Western robotics firms secure alternative supply without new demand for US/allied rare-earth producers.",
+    "picks": [
+     "REMX",
+     "MP"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "critical_minerals_copper",
+    "event": "Copper is near a record ~$15,000/ton with smelters selling at negative margins, and the speaker sees a peak followed by a correction.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Record prices and negative smelter margins -> demand destruction and supply response -> copper price correction -> copper miners' earnings expectations fall",
+    "invalidation": "Copper keeps breaking higher on new mine disruptions or tariff-driven stockpiling over the next few months.",
+    "picks": [],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "defense_aerospace",
+    "event": "Ongoing Iran/Gulf conflict after the Hormuz closure, with the GCC fracturing and wartime demand driving new missile-defense systems like Arrow 4.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Persistent Middle East instability and GCC fragmentation -> regional states and allies boost missile-defense and military procurement -> orders for US defense primes",
+    "invalidation": "A durable Iran-Gulf settlement reduces tension and defense procurement plans are cut.",
+    "picks": [
+     "ITA",
+     "RTX"
+    ],
+    "speakers": "Yehonatan Adiri"
+   }
+  ]
  }
 ]
