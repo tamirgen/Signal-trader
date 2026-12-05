@@ -32,3 +32,17 @@ class EpisodeDetail(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Consensus(unittest.TestCase):
+    def test_two_sources_agree_and_actions_are_shown(self):
+        eps = [{"date": "2026-12-04", "podcast": "A", "mentions": [{"ticker_stated": "NVDA", "sentiment": "bullish", "stance": "bought"}]},
+               {"date": "2026-12-03", "podcast": "B", "mentions": [{"ticker_stated": "NVDA", "sentiment": "bearish", "stance": "mention_only"},
+                                                                   {"ticker_stated": "MU", "sentiment": "bullish"}]},
+               {"date": "2026-10-01", "podcast": "C", "mentions": [{"ticker_stated": "MU", "sentiment": "bullish"}]}]   # too old
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "signals.json").write_text(json.dumps(eps))
+            with mock.patch.object(monitor, "ROOT", Path(d)):
+                h = monitor.consensus_html(today="2026-12-05")
+        self.assertIn("NVDA", h); self.assertIn("A: bought", h)
+        self.assertNotIn("<b>MU</b>", h)                      # only one recent source for MU

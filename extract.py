@@ -17,6 +17,14 @@ class Mention(BaseModel):
         description="How strongly and specifically the speaker commits to the view.")
     horizon: str = Field(description="Time frame as said or implied: 'short', 'medium', 'long', or the speaker's words.")
     claim_type: Literal["opinion", "prediction", "reported_fact"]
+    stance: Literal["bought", "sold", "recommends_buy", "recommends_sell", "hold", "considering_buying",
+                    "looks_attractive", "looks_overvalued", "mention_only"] = Field(description=(
+        "What the speaker actually does or says about it. bought/sold = the speaker says they (or their fund) really bought or "
+        "sold shares. recommends_buy/recommends_sell = an explicit call to buy/sell. hold = explicitly keep. considering_buying = "
+        "thinking about buying, not yet. looks_attractive/looks_overvalued = a valuation view without a call. mention_only = "
+        "liking, disliking or discussing it without any call or action. 'I like Microsoft' is mention_only or looks_attractive, "
+        "never recommends_buy."))
+    target_price: str = Field(description="A price target or fair-value estimate in the speaker's words (e.g. '$250'); else empty.")
     kind: str = Field(description="stock, sector, commodity, macro, asset class, index, private company, other")
     ticker_stated: str = Field(description=(
         "Exchange ticker (e.g. NVDA, BRK.B, SPY) ONLY when the speaker explicitly names one specific "
@@ -56,6 +64,8 @@ These signals drive automated paper trades, so precision matters more than cover
 - confidence: high = explicit conviction or a stated position/pick; medium = clear directional view;
   low = passing mention or heavily hedged.
 - Attribute views to the person who holds them. Use names from the transcript; use "unclear" when unsure.
+- stance matters: an actual purchase or sale by the speaker is a much stronger signal than a liked stock. Choose the weakest
+  stance the speaker's words support.
 - Do not invent numbers or quotes. Quotes must be verbatim from the transcript.
 - One mention per distinct view; merge repetitions of the same view."""
 

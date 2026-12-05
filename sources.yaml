@@ -46,6 +46,42 @@ sources:
     language: he
     min_transcript_chars: 5000   # daily videos are short (about 10-15 minutes); the 15,000 default would skip most of them
 
+  # ---- added 2026-12-05 after reviewing ChatGPT's channel list (see DECISIONS.md). All come from podcast feeds, because YouTube
+  # blocks caption requests from GitHub's servers. Feed dates were checked: these publish real dates (unlike some others, see below).
+  - name: Joseph Carlson Show
+    type: podcast
+    source: Podcasts
+    search: "The Joseph Carlson Show"
+    match: []
+    feed_url: "https://anchor.fm/s/66ba825c/podcast/rss"      # he says what he actually bought ("I just bought $20,000 of ...")
+
+  - name: Chip Stock Investor
+    type: podcast
+    source: Podcasts
+    search: "Chip Stock Investor Podcast"
+    match: []
+    feed_url: "https://anchor.fm/s/e2cacf78/podcast/rss"      # semiconductor stocks, close to what we hold
+    min_transcript_chars: 5000                                 # episodes are 10-17 minutes
+
+  - name: Patrick Boyle
+    type: podcast
+    source: Podcasts
+    search: "Patrick Boyle On Finance"
+    match: []
+    feed_url: "https://anchor.fm/s/fc0914e0/podcast/rss"      # weekly, macro and market structure; few stock calls
+
+  - name: The Compound and Friends
+    type: podcast
+    source: Podcasts
+    search: "The Compound and Friends"
+    match: []
+    feed_url: "https://feeds.megaphone.fm/TCP4771071679"      # twice a week, market sentiment and macro
+
+  # Not added (checked 2026-12-05): Daniel Pronk and Parkev Tatevosian (their feeds re-date hundreds of old 2022-2025 episodes to the
+  # same day, which would feed stale opinions in as new), Financial Education (no new video since Oct 22), Schwab Network (dozens of
+  # 2-10 minute clips a day, partly Spanish), Sven Carlin (feed stale since Nov 21), Everything Money and Asymmetric Investing (no
+  # matching podcast feed; YouTube captions need YOUTUBE_PROXY_URL).
+
   - name: "Masters in Business"
     type: podcast
     source: Masters in Business

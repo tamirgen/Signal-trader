@@ -139,13 +139,50 @@ def episode_detail_html(episode_id) -> str:
             cls = "pos" if sent == "bullish" else "neg" if sent == "bearish" else "mute"
             who = m.get("ticker_stated") or m.get("ticker_inferred") or ""
             quote = f'<q dir="auto">{esc(m["quote"])}</q>' if m.get("quote") else ""
-            rows.append(f'<li><b>{esc(who)}</b> {esc(m.get("asset", ""))} · <span class="{cls}">{esc(sent)}</span> · {esc(m.get("confidence", ""))}'
+            stance = f' · {esc(str(m["stance"]).replace("_", " "))}' if m.get("stance") else ""
+            target = f' · target {esc(m["target_price"])}' if m.get("target_price") else ""
+            rows.append(f'<li><b>{esc(who)}</b> {esc(m.get("asset", ""))} · <span class="{cls}">{esc(sent)}</span> · {esc(m.get("confidence", ""))}{stance}{target}'
                         f'<div class="mute small">{esc(m.get("speaker", ""))}: {esc(m.get("reasoning", ""))}{quote}</div></li>')
         out.append(f'<div class="mute small">Views extracted ({len(rows)}):</div><ul class="epviews">{"".join(rows)}</ul>')
     themes = [t.get("theme") for t in (ep.get("themes") or []) if isinstance(t, dict) and t.get("theme")]
     if themes:
         out.append(f'<div class="mute small">Themes: {esc("; ".join(themes))}</div>')
     return f'<div class="epdetail">{"".join(out)}</div>' if out else ""
+
+
+def consensus_html(days: int = 14, today: str | None = None) -> str:
+    """Who agrees on what: per ticker, the sources (not mentions) that are bullish or bearish in the last `days` days, newest view per
+    source, plus real purchases or sales the speakers reported. Reads signals.json. Display only."""
+    try:
+        eps = json.loads((ROOT / "signals.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return ""
+    now = dt.date.fromisoformat(today) if today else dt.datetime.now(dt.timezone.utc).date()
+    cutoff = (now - dt.timedelta(days=days)).isoformat()
+    per: dict[str, dict[str, dict]] = {}
+    for ep in sorted((e for e in eps if isinstance(e, dict) and str(e.get("date", "")) >= cutoff), key=lambda e: e["date"]):
+        for m in ep.get("mentions") or []:
+            t = (m.get("ticker_stated") or "").strip().upper()
+            if not t or m.get("sentiment") not in ("bullish", "bearish"):
+                continue
+            per.setdefault(t, {})[ep.get("podcast", "?")] = {"s": m["sentiment"], "stance": m.get("stance"), "date": ep["date"],
+                                                              "speaker": m.get("speaker", ""), "target": m.get("target_price") or ""}
+    rows = []
+    for t, srcs in per.items():
+        bull = sorted(k for k, v in srcs.items() if v["s"] == "bullish")
+        bear = sorted(k for k, v in srcs.items() if v["s"] == "bearish")
+        acts = [f'{k}: {v["stance"]}' for k, v in sorted(srcs.items()) if v["stance"] in ("bought", "sold")]
+        if len(srcs) >= 2 or acts:
+            rows.append((len(srcs), t, bull, bear, acts))
+    if not rows:
+        return '<div class="card empty">No ticker is mentioned by two or more sources yet.</div>'
+    rows.sort(key=lambda r: (-r[0], r[1]))
+    body = "".join(f'<tr><td><b>{esc(t)}</b></td><td class="pos">{esc(", ".join(b)) or "–"}</td><td class="neg">{esc(", ".join(r)) or "–"}</td>'
+                   f'<td>{esc("; ".join(a)) or "–"}</td></tr>' for _, t, b, r, a in rows[:25])
+    return (f'<div class="wrap"><table><thead><tr><th>Ticker</th><th>Bullish sources</th><th>Bearish sources</th><th>Said they bought / sold</th></tr></thead>'
+            f'<tbody>{body}</tbody></table></div>'
+            f'<div class="mute small" style="margin-top:6px">Last {days} days, newest view per source. Several shows often react to the same news, '
+            f'so agreement here is a prompt to look closer, not proof.</div>')
 
 
 def activity_html(a: dict | None) -> str:
@@ -414,6 +451,7 @@ footer {{ font-size:12px; color:var(--mute); margin-top:32px; }}
 <h2>Finished positions · the 60-day result vs the S&amp;P 500</h2>{finished_html(rows)}
 <div class="tiles">{tiles}</div>
 <h2>Today {('· ' + today) if today else ''}</h2>{activity_html(activity)}
+<h2>Who agrees · tickers mentioned by 2+ sources</h2>{consensus_html()}
 <h2>Positions</h2>{table(rows, pos_cols)}
 <h2>Theme ideas · {esc(mode)} mode</h2>{theme_ideas_html(con, mode) if con is not None else ''}
 {('<h2>Shadow account · every theme idea, hypothetical $' + str(int(shadow_notional)) + ' each</h2>' + shadow_html(shadow_data, shadow_on)) if shadow_on else ''}
