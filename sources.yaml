@@ -34,6 +34,18 @@ sources:
     feed_url: ""
     language: he        # a Hebrew show: transcribed as Hebrew (as English it came out as 435 characters of nonsense)
 
+  # Micha Stocks (YouTube @micha.stocks, Hebrew, a market video almost every day, 10-28 minutes). YouTube blocks captions from
+  # GitHub's servers, so it comes from its podcast feed, which carries the same daily videos as audio (the live "opening" streams
+  # are not in the feed). Added 2026-12-05 by the owner.
+  - name: Micha Stocks
+    type: podcast
+    source: Podcasts
+    search: "Micha Stocks"
+    match: []
+    feed_url: "https://app.kajabi.com/podcasts/2147619382/feed"
+    language: he
+    min_transcript_chars: 5000   # daily videos are short (about 10-15 minutes); the 15,000 default would skip most of them
+
   - name: "Masters in Business"
     type: podcast
     source: Masters in Business

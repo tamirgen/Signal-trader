@@ -305,6 +305,8 @@ def run(dry: bool) -> dict:
         log["errors"].append("ANTHROPIC_API_KEY is not set: new episodes were found but not processed.")
         dry = True
 
+    cur_min = {"chars": st.get("min_transcript_chars", 0)}      # a source may set its own (short daily shows)
+
     def process(podcast, source, item, get_text, s_state):
         date = item["published"].astimezone(TZ_ET).date().isoformat()
         ep = {"podcast": podcast, "title": item["title"], "date": date, "link": item.get("link")}
@@ -317,7 +319,7 @@ def run(dry: bool) -> dict:
                     s_state.setdefault("seen", []).append(item["guid"])
                 return ep
             ep["transcript_chars"] = len(text)
-            if len(text) < st.get("min_transcript_chars", 0):
+            if len(text) < cur_min["chars"]:
                 ep["status"] = f"skipped: too short ({len(text):,} chars), likely a clip"
                 s_state.setdefault("seen", []).append(item["guid"])
                 return ep
@@ -345,6 +347,7 @@ def run(dry: bool) -> dict:
         return ep
 
     for src in cfg["sources"]:
+        cur_min["chars"] = src.get("min_transcript_chars", st.get("min_transcript_chars", 0))
         s_state = state.setdefault(src["name"], {})
         entry = {"name": src["name"], "type": src["type"]}
         try:
@@ -396,6 +399,7 @@ def run(dry: bool) -> dict:
         s_state["seen"] = s_state.get("seen", [])[-300:]
         log["sources"].append(entry)
 
+    cur_min["chars"] = st.get("min_transcript_chars", 0)
     # inbox: manually uploaded transcripts (earnings calls, filings, anything else)
     for path in sorted(p for p in INBOX.glob("*") if p.is_file() and p.suffix.lower() in (".txt", ".pdf")):
         meta, _ = read_inbox_file(path)

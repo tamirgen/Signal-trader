@@ -152,3 +152,31 @@ class DeepgramLanguage(unittest.TestCase):
             fetch.deepgram_transcribe("https://x/a.mp3", "he")
         self.assertNotIn("language=", seen[0])
         self.assertIn("language=he", seen[1])
+
+
+class PerSourceMinimum(unittest.TestCase):
+    def run_with(self, per_source: str):
+        long_vtt = VTT + "\n".join(f"\n{i}\n00:01:{i:02d}.000 --> 00:01:{i:02d}.500\nline {i} " + "x" * 400 for i in range(10, 59))
+        pages = {"https://x/feed.xml": RSS, "https://x/ep2.vtt": long_vtt.encode()}
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "sources.yaml").write_text(
+                "settings: {lookback_days: 4, max_episodes_per_source: 2, min_transcript_chars: 1000, max_transcript_chars: 600000}\n"
+                "sources:\n  - {name: Daily Show, type: podcast, source: Podcasts, feed_url: 'https://x/feed.xml'%s}\n" % per_source)
+            (d / "signals.json").write_text("[]")
+            fake = mock.Mock(return_value={"summary": "s", "themes": [], "catalysts": [], "mentions": []})
+            with mock.patch.multiple(fetch, ROOT=d, SIGNALS=d / "signals.json", STATE=d / "state" / "sources.json",
+                                     INBOX=d / "inbox", REPORTS=d / "reports", LOG=d / "reports" / "fetch_log.json",
+                                     http_get=lambda url, timeout=60: pages[url]), \
+                 mock.patch("extract.extract", fake), mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test"}), \
+                 mock.patch("fetch.dt") as fdt:
+                fdt.datetime.now.return_value = dt.datetime(2026, 11, 26, 7, 0)
+                fdt.timedelta, fdt.date = dt.timedelta, dt.date
+                fetch.run(dry=False)
+            return fake.call_count
+
+    def test_a_source_can_raise_its_own_minimum(self):
+        self.assertEqual(self.run_with(", min_transcript_chars: 10000000"), 0)       # too short for this source: skipped
+
+    def test_default_minimum_applies_otherwise(self):
+        self.assertEqual(self.run_with(""), 1)
