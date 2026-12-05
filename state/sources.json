@@ -3,7 +3,8 @@
   "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
   "feed_title": "All-In with Chamath, Jason, Sacks & Friedberg",
   "seen": [
-   "0211081a-5243-4c18-ac57-e7ece5cac75d"
+   "0211081a-5243-4c18-ac57-e7ece5cac75d",
+   "72ae24ca-c363-47c7-bd64-0c6e7239605a"
   ]
  },
  "Table Four": {
@@ -21,10 +22,17 @@
   "seen": [
    "87ef3503-cef0-4353-9c32-b50d016c23ab",
    "c57ecb85-d808-4a7d-b660-b50f01293764",
-   "41dcf332-a202-46f9-b2af-b515011f3034"
+   "41dcf332-a202-46f9-b2af-b515011f3034",
+   "0dd3496f-16b2-424a-a301-b51601381066"
   ]
  },
  "FOMC press conference": {
   "seen": []
+ },
+ "Micha Stocks": {
+  "seen": [
+   "0e87d7e8-15d7-401d-aca8-e8b48d8c6eb8",
+   "e3049d13-a864-4b9e-ad2a-dca820d471b9"
+  ]
  }
 }

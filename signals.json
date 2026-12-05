@@ -3467,5 +3467,910 @@
     "speakers": "Yehonatan Adiri"
    }
   ]
+ },
+ {
+  "id": "all-in-2026-12-04-ae29",
+  "podcast": "All-In",
+  "source": "YouTube finance shows",
+  "date": "2026-12-04",
+  "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+  "url": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1796470815640,
+  "summary": "The hosts mark Warren Buffett's death at 96 and discuss his durability-focused, tech-averse style. Most of the episode covers Jensen Huang's reinstatement as Nvidia CEO after White House pressure, his congressional hearings, and the collapse of the strong version of the 'Chinese spy' narrative. Chamath argues the equity rally masks rising credit spreads, a 'Lehman style weekend' that was averted, and lasting single-source-risk hedging against Nvidia. Sacks says de facto US policy is now no chips of any kind to China, and Friedberg links AI math breakthroughs to encryption risk, with Chamath saying Bitcoin's price implies a hack is a matter of 'when, not if.'",
+  "themes": [
+   {
+    "theme": "Nvidia key-man and governance risk after Jensen Huang's ouster and reinstatement",
+    "market_impact": "Nvidia equity recovered about $1T in a day on his return. Chamath argues credit markets still price elevated risk, and that suppliers and customers will diversify away from single-source Nvidia dependence."
+   },
+   {
+    "theme": "Political and regulatory pressure on the AI sector",
+    "market_impact": "Friedberg sees congressional moves, led by Elizabeth Warren, as an opening gambit to seize control of chips, models and data centers. That is an overhang on AI equities."
+   },
+   {
+    "theme": "End of chip sales to China",
+    "market_impact": "Bipartisan support for selling deprecated chips is dead, the cloud/remote-access loophole is closed, and China is refusing H20/H200 imports. Nvidia's China revenue looks effectively zero, while Huawei Ascend scales."
+   },
+   {
+    "theme": "AI-driven math breakthroughs threaten encryption",
+    "market_impact": "The NSA/CISA warning and Anthropic's papers on post-quantum lattices raise risk to cryptocurrencies and legacy software, and point to a shift toward cybersecurity-centric, continuously regenerated software."
+   },
+   {
+    "theme": "Domestic data center buildout blocked by NIMBY politics",
+    "market_impact": "Sacks says 40 of 41 data center projects were killed. That is a headwind for compute deployment and AI infrastructure demand."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Next year (2027)",
+    "event": "Elizabeth Warren expected to chair the Senate Banking Committee, pushing Congress to rein in Nvidia and tech",
+    "related_assets": "NVDA, AI sector"
+   },
+   {
+    "date": "Ongoing",
+    "event": "Investigation into MegaSpeed chip smuggling and further Jensen Huang testimony",
+    "related_assets": "NVDA"
+   },
+   {
+    "date": "2026-11-30",
+    "event": "Anthropic papers on quantum algorithms targeting post-quantum lattice standards (ML-KEM, ML-DSA); NSA warning to move to post-quantum",
+    "related_assets": "Bitcoin, crypto, cybersecurity"
+   },
+   {
+    "date": "Ongoing",
+    "event": "Roughly 600,000 H200 chips held at a Hong Kong dock as China withholds import approval",
+    "related_assets": "NVDA"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bullish",
+    "speaker": "David Sacks",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Jensen created a chip giving the US a multi-year AI lead. Nvidia is a strategic linchpin, and his return stabilizes the company, as shown by the trillion-dollar one-day rally.",
+    "quote": "when he came back, just NVIDIA's share price went up by a trillion dollars in one day",
+    "timestamp": ""
+   },
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bearish",
+    "speaker": "Chamath Palihapitiya",
+    "confidence": "medium",
+    "horizon": "months",
+    "claim_type": "prediction",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Suppliers and customers made contingency plans during Jensen's absence and will now hedge single-source risk with heterogeneous silicon. Government hostility is also a 'sword of Damocles' over the sector.",
+    "quote": "the world of three weeks ago when Jensen was the king of the king of the kings will not come back, even with him at the helm of the company",
+    "timestamp": ""
+   },
+   {
+    "asset": "Credit markets / corporate credit spreads",
+    "sentiment": "bearish",
+    "speaker": "Chamath Palihapitiya",
+    "confidence": "high",
+    "horizon": "short to medium",
+    "claim_type": "opinion",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "HYG, LQD",
+    "catalyst_date": "",
+    "reasoning": "He sees credit markets as the 'smart money.' Spreads widened after Jensen's resignation and did not recover on his return, which he reads as a risk-off signal regardless of equity performance.",
+    "quote": "the smart market, the credit market is saying this is a risk off market, irrespective of what the equity market does",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI sector (chips, models, data centers)",
+    "sentiment": "bearish",
+    "speaker": "David Friedberg",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "NVDA, SMH",
+    "catalyst_date": "Elizabeth Warren chairing Senate Banking next year",
+    "reasoning": "Politicians see AI as a threat to state power and are using the AI-race framing to seize control of the technology stack. He calls the hearings only the opening gambit.",
+    "quote": "I think that this is the tip of the iceberg of what's probably a big effort to follow.",
+    "timestamp": ""
+   },
+   {
+    "asset": "NVIDIA China chip sales",
+    "sentiment": "bearish",
+    "speaker": "David Sacks",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Bipartisan agreement on selling deprecated chips is dead, remote access is now banned, and China is refusing H20/H200 imports to prop up Huawei. Nvidia has said it will stop trying.",
+    "quote": "I think the de facto policy we've arrived at is no leading edge chips and no deprecated chips.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Huawei Ascend AI chips",
+    "sentiment": "bullish",
+    "speaker": "David Sacks",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "China is blocking Nvidia imports to favor Huawei, which is ramping Ascend GPU production into the millions, though the chips are not as good.",
+    "quote": "The base case is 1,500,000 this year. So they're in the millions now in terms of production of these chips.",
+    "timestamp": ""
+   },
+   {
+    "asset": "US data center buildout",
+    "sentiment": "bearish",
+    "speaker": "David Sacks",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "NIMBY politics and demonization of data centers in the midterms have stalled projects. He argues they should be built.",
+    "quote": "We just killed 40 out of 41 data center projects.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Chamath Palihapitiya",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "",
+    "reasoning": "He believes cryptography is effectively broken or soon will be, and that crypto is a speculative game being undone. Bitcoin's price action signals that a hack is expected.",
+    "quote": "Bitcoin's price behavior tells you that the smart money is now more on the posture of when, not if.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Jason Calacanis",
+    "confidence": "low",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "",
+    "reasoning": "AI-driven cryptographic breakthroughs raise the odds that Bitcoin gets hacked, which he had previously considered unlikely.",
+    "quote": "I thought it was a small possibility, I'm sorry. I think it's a moderate possibility.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Cybersecurity",
+    "sentiment": "bullish",
+    "speaker": "David Friedberg",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CIBR, HACK",
+    "catalyst_date": "",
+    "reasoning": "AI agents will continuously find exploits, so software must be dynamically regenerated with security at its core.",
+    "quote": "I really do think that all software becomes cybersecurity.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Traditional packaged software",
+    "sentiment": "bearish",
+    "speaker": "David Friedberg",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "IGV",
+    "catalyst_date": "",
+    "reasoning": "AI will dynamically generate and continuously remake software, ending the model of buying, installing and running static software.",
+    "quote": "I think that the idea of software being a thing you buy and install and run and use is is over.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Human-to-human services and live experiences",
+    "sentiment": "bullish",
+    "speaker": "David Friedberg",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "In an AI-abundant world, people will pay a premium for human-made services, live experiences and time together.",
+    "quote": "I think live experiences are gonna be very valuable",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-05T00:24:00+00:00",
+  "retrieved_at": "2026-12-05T11:40:15+00:00",
+  "transcript_sha256": "867261dbabe3552cbe7a691a8d7a392f49c449714b53769f0d04c43d525072d4",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "AI-driven math breakthroughs, including Anthropic papers targeting post-quantum lattice standards, plus NSA/CISA warnings, raise the threat to current encryption and legacy software.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "AI cracks or weakens cryptographic assumptions -> enterprises and governments rush post-quantum migration and continuous security hardening -> higher security budgets for platform vendors",
+    "invalidation": "The research is debunked or shown to be impractical, NSA urgency fades, or security spending growth slows in coming quarters.",
+    "picks": [
+     "CIBR",
+     "CRWD"
+    ],
+    "speakers": "David Friedberg, Chamath Palihapitiya, Jason Calacanis"
+   },
+   {
+    "theme": "defensive_staples_healthcare",
+    "event": "Corporate credit spreads widened after Jensen Huang's ouster and did not recover on his return, signaling risk-off under a surface equity rally after a near 'Lehman-style weekend.'",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Credit markets price elevated systemic and AI-sector risk -> equity rotation away from high-beta tech -> defensive, stable-earnings sectors outperform",
+    "invalidation": "Credit spreads tighten back to pre-episode levels and tech-led equity leadership resumes.",
+    "picks": [
+     "XLP",
+     "WMT"
+    ],
+    "speakers": "Chamath Palihapitiya"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "De facto US policy is now no chips of any kind to China, the remote-access loophole is closed, China refuses H20/H200 imports, and Congress led by Elizabeth Warren moves to rein in Nvidia and the AI stack.",
+    "effect": "headwind",
+    "strength": "high",
+    "horizon": "long",
+    "causal_chain": "China revenue goes to zero and Huawei Ascend scales -> addressable market shrinks -> regulatory overhang compresses AI chip valuations",
+    "invalidation": "China approves the held H200 imports, or Congress drops its push to control chips and data centers.",
+    "picks": [],
+    "speakers": "David Sacks, David Friedberg, Chamath Palihapitiya"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "NIMBY politics have killed 40 of 41 US data center projects as data centers become a midterm political target.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Projects blocked locally -> fewer data center builds -> slower demand for power gear, cooling and grid hookups",
+    "invalidation": "Data center permitting and project announcements accelerate, or federal preemption overrides local opposition.",
+    "picks": [],
+    "speakers": "David Sacks"
+   }
+  ]
+ },
+ {
+  "id": "micha-stocks-2026-12-01-1326",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-01",
+  "title": "ג'נסן וואנג שוב בכותרות, האם ארה\"ב תקנה אנבידיה ומה קורה עם איי אמ די?",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/ep-e3tcgr4",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796470853102,
+  "summary": "Micha notes the first trading day of December closed higher, with the Nasdaq up nearly 10% from its low and the S&P 500 back above its 200-day moving average. He warns that six straight green days, firmer fuel prices and a 10-year yield back above 5% set up a pullback or support test, though not a crash. He predicts the Fed will hike 25bp at next week's meeting. On stocks: he covers rumors that the Trump administration may buy Nvidia shares, Marvell falling after earnings with doubts over its acquisition deal, AMD jumping 8% on its CFO's 80% 2027 growth outlook, and Rocket Companies (RKT) joining the S&P 500 with a cup-and-handle breakout setup.",
+  "themes": [
+   {
+    "theme": "Overextended short-term rally amid rising yields and fuel prices",
+    "market_impact": "Risk of a short-term correction or gap fill in the S&P 500 and Nasdaq after six green days"
+   },
+   {
+    "theme": "Expected Fed rate hike",
+    "market_impact": "Hawkish pressure on equities and bonds into next week's FOMC meeting"
+   },
+   {
+    "theme": "Nvidia headlines: Jensen Huang testimony, China sales, possible US government stake",
+    "market_impact": "Volatile Nvidia trading; a government stake could act as a price floor"
+   },
+   {
+    "theme": "AI chip competition",
+    "market_impact": "AMD gaining momentum on Nvidia weakness and strong customer demand"
+   },
+   {
+    "theme": "S&P 500 index rebalancing",
+    "market_impact": "RKT added in place of Bio-Techne (TECH), a likely tailwind for RKT"
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Next week (December 2026)",
+    "event": "FOMC meeting — speaker expects a 25bp hike",
+    "related_assets": "S&P 500, Nasdaq, 10-year Treasury"
+   },
+   {
+    "date": "December 6",
+    "event": "Jobs report",
+    "related_assets": "Fed policy, equities"
+   },
+   {
+    "date": "December 4",
+    "event": "Rocket Companies (RKT) replaces Bio-Techne (TECH) in the S&P 500",
+    "related_assets": "RKT, TECH"
+   },
+   {
+    "date": "After this week's hearings",
+    "event": "Rumored Trump administration purchase of Nvidia shares",
+    "related_assets": "NVDA"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "S&P 500 / Nasdaq (broad US equities)",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY, QQQ",
+    "catalyst_date": "",
+    "reasoning": "After six straight green days, weakness usually follows. Strengthening fuel and the 10-year back above 5% create conditions for a support test or gap fill, though he does not expect a retest of the lows.",
+    "quote": "יש תנאים לאיזשהו סוג של נקרא לזה בדיקות תמיכה",
+    "timestamp": "2:47"
+   },
+   {
+    "asset": "Fed funds rate",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "high",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Next week's FOMC meeting",
+    "reasoning": "He believes the Fed cannot avoid hiking given rising fuel prices and yields, and could not explain holding.",
+    "quote": "הפד יעלה 25 נקודות בסיס לדעתי הוא פשוט לא יכול שלא להעלות",
+    "timestamp": "9:18"
+   },
+   {
+    "asset": "10-year Treasury",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "IEF, TLT",
+    "catalyst_date": "",
+    "reasoning": "Notes the 10-year yield is back above 5% and rising, which he sees as a headwind for equities.",
+    "quote": "האגח 10 שחוזר מעל 5%",
+    "timestamp": "3:24"
+   },
+   {
+    "asset": "NVIDIA",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "Rumored US government stake after this week's hearings",
+    "reasoning": "The stock rose on rumors that the Trump administration may buy shares, which could act as a price floor, and he calls it cheap. He also notes constant negative headlines and an Enron chart comparison, which he dismisses as campfire stories.",
+    "quote": "האם באמת טראמפ ישמש כמחיר בסיס לאנווידיה",
+    "timestamp": "4:14"
+   },
+   {
+    "asset": "Marvell Technology",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "MRVL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The stock fell after earnings. Its acquisition deal was announced at a bad time and may be scrapped because the math no longer works. Projected combined revenue growth (17.3B in 2027, up 70%) is impressive but uncertain.",
+    "quote": "זאת עסקה שהוכרזה בתאריך קטסטרופלי",
+    "timestamp": "6:53"
+   },
+   {
+    "asset": "AMD",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "kind": "stock",
+    "ticker_stated": "AMD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "AMD jumped 8% after its CFO projected 80% revenue growth in 2027, saying customers want more, not less. It is gaining momentum from Nvidia's weakness and its own products.",
+    "quote": "הערכות אומרות שAMD מקבלת עכשיו תנופה מאוד חזקה",
+    "timestamp": "8:32"
+   },
+   {
+    "asset": "Rocket Companies",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "RKT",
+    "ticker_inferred": "",
+    "catalyst_date": "December 4 S&P 500 inclusion",
+    "reasoning": "RKT already showed a pre-prepared cup-and-handle setup with a breakout at 15.3 and potential to 20.25. He expects the S&P 500 inclusion news to push it higher.",
+    "quote": "נראה שהנה קיבלנו את החדשה שכנראה תדחוף את הדברים למעלה",
+    "timestamp": "9:47"
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "",
+    "reasoning": "Although bitcoin finally returned above 60K, he says it is showing notable weakness relative to the broader rally.",
+    "quote": "מפגין חולשה לא טריוויאלית למול המצב",
+    "timestamp": "2:30"
+   }
+  ],
+  "published_at": "2026-12-02T03:30:00+00:00",
+  "retrieved_at": "2026-12-05T11:40:53+00:00",
+  "transcript_sha256": "ef5f9be4a588f13708be8be11da8eca18b6c7b2c70035c33fcaddb740d5c10f6",
+  "theme_ideas": [
+   {
+    "theme": "banks_rates_up",
+    "event": "The 10-year Treasury yield is back above 5% and the speaker expects the Fed to hike 25bp at next week's FOMC meeting.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "short",
+    "causal_chain": "Fed hike and 10-year above 5% -> higher-for-longer rate environment -> wider net interest margins for banks",
+    "invalidation": "The Fed holds or signals cuts, or the 10-year falls back well below 5%. A sharp curve flattening or credit stress that hits bank stocks would also invalidate it.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "The expected Fed rate hike and a 10-year yield above 5% push mortgage rates and long-bond yields higher.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "short",
+    "causal_chain": "Fed hike plus rising 10-year yield -> higher mortgage rates and falling long-bond prices -> pressure on homebuilders, REITs and TLT",
+    "invalidation": "The Fed holds or turns dovish, a weak jobs report on December 6 pulls yields sharply lower, or mortgage rates fall.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "AMD's CFO projected 80% revenue growth in 2027, saying AI customers want more compute, not less, which points to continued strong AI chip demand.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Strong forward AI accelerator demand from customers -> higher chip orders and data center spending into 2027 -> earnings upside for AI chipmakers",
+    "invalidation": "Hyperscalers cut AI capex guidance, AMD or Nvidia lower their outlooks, or rising yields trigger a sustained de-rating of semiconductors.",
+    "picks": [
+     "SMH",
+     "AMD"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "oil_gas_producers",
+    "event": "Fuel prices are firming and are cited as one reason the Fed may be forced to hike.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Firmer fuel and oil prices -> higher realized prices for producers -> better cash flows for energy stocks",
+    "invalidation": "Oil and fuel prices roll over, or demand weakens because tighter monetary policy slows growth.",
+    "picks": [
+     "XLE",
+     "XOM"
+    ],
+    "speakers": "Micha"
+   }
+  ]
+ },
+ {
+  "id": "micha-stocks-2026-12-02-99f5",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-02",
+  "title": "🚨 באפט הלך לעולמו, אנבידיה בוושינגטון ועוד עדכוני שוק",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/ep-e3tek4o",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796470889706,
+  "summary": "Micha reports Warren Buffett's death at 96 and recaps a mixed session: the Dow and Russell rose, the S&P was flat, and the Nasdaq and tech fell on weak chips while Nvidia held GTC in Washington. He expects a 25bp Fed hike next week. He sees Google as attractive for 2027 as long as it holds above 270, says it is being punished for AI capex and trades on a low P/E, and calls Dell's setup promising but extended. On the QQQ he would welcome a gap-fill toward 650/647 before a rebound, and says SOXX broke its descending-highs line, with 145 to 160 in play.",
+  "themes": [
+   {
+    "theme": "AI capex punishing megacap free cash flow",
+    "market_impact": "Magnificent 7 lagging YTD; Google down ~8% YTD despite intact business; potential upside surprise if AI investments pay off"
+   },
+   {
+    "theme": "Semiconductor weakness vs. SOXX breakout",
+    "market_impact": "Chips red on the day, but SOXX broke its descending-highs line; holding above 145 targets 160"
+   },
+   {
+    "theme": "Fed rate decision and labor data",
+    "market_impact": "Expected 25bp hike next week and a Friday November jobs report; AI-attributed layoffs (~208k since May 2023) viewed skeptically"
+   },
+   {
+    "theme": "Nasdaq pullback to support",
+    "market_impact": "QQQ held support near 661 with an open gap toward 650; a retest near 647 is seen as healthy before resuming higher"
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-03",
+    "event": "Jensen Huang open, live-broadcast Capitol Hill hearing",
+    "related_assets": "NVDA"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "November jobs report",
+    "related_assets": "Broad market, rates"
+   },
+   {
+    "date": "Next week (week of 2026-12-07)",
+    "event": "FOMC meeting, expected 25bp rate move",
+    "related_assets": "Rates, broad market"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Alphabet (Google)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "into 2027",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "GOOGL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Google is down only because AI investment is compressing free cash flow, not because the business weakened, and its P/E is low relative to history. He likes it as long as it holds above 270, and Berkshire holds a large position.",
+    "quote": "אני חושב שכל עוד שגוגל שומרת מעל 270 היא בהחלט מניה מאוד מעניינת לקראת 2027 כמובן",
+    "timestamp": "5:59"
+   },
+   {
+    "asset": "Dell",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "DELL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The breakout setup is starting to look good, but the stock has risen 5 straight days on declining volume and needs to cool off. There is a gap between 317 and 324.",
+    "quote": "אני חושב שהסט אפ מתחיל להיראות טוב, אבל צריך לחכות פה",
+    "timestamp": "2:48"
+   },
+   {
+    "asset": "Nasdaq 100 (QQQ)",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "kind": "index",
+    "ticker_stated": "QQQ",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "QQQ held support near 661 with a buyer candle, but an open gap could take it to 650. He would welcome a test of support near 647 followed by a rally and a break of the descending-highs line.",
+    "quote": "יש לנו עדיין גאפ שיכול להוריד אותנו ל650 ולהגיד לכם את האמת אני דרך אגב די אשמח שנגיע לשם",
+    "timestamp": "8:20"
+   },
+   {
+    "asset": "Semiconductor ETF (SOXX)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "kind": "asset class",
+    "ticker_stated": "SOXX",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "SOXX broke its descending-highs line. Holding above 145 would put it on the way to 160.",
+    "quote": "האם ממשיכים כלפי מעלה מעל 145 וזה אומר שאנחנו בדרך ל160 או לא",
+    "timestamp": "9:26"
+   },
+   {
+    "asset": "Fed funds rate",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "next week",
+    "claim_type": "prediction",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "FOMC meeting next week",
+    "reasoning": "He expects the Fed to move rates by 25bp at next week's meeting with no big surprise.",
+    "quote": "כנראה יחליטו להעלות ריבית ב25 נקודות בסיס. לא יהיה פה הפתעה גדולה מדי",
+    "timestamp": "2:01"
+   },
+   {
+    "asset": "Marvell",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "MRVL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Marvell was one of the few chips to close green, with an interesting turnaround from the prior day's declines.",
+    "quote": "מרבל עם טרנראונד מאוד מעניין מהירידות של אתמול",
+    "timestamp": "2:48"
+   },
+   {
+    "asset": "NVIDIA",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-03 Capitol Hill open hearing",
+    "reasoning": "Nvidia fell 3% during GTC Washington, where Jensen pitched space data centers to drive future demand. Micha praises his vision but calls the upcoming open hearing more show than substance.",
+    "quote": "אם יש מישהו שיודע לתת חזון קדימה, זה ג'נסן וואנג",
+    "timestamp": "3:49"
+   },
+   {
+    "asset": "Macy's",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "kind": "stock",
+    "ticker_stated": "M",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Macy's crashed 15% on lowered guidance, leaving an ugly candle that erases gains made near all-time highs.",
+    "quote": "שזה הנר המגעיל שהיא סיימה איתו היום",
+    "timestamp": "5:21"
+   },
+   {
+    "asset": "Oil",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "USO",
+    "catalyst_date": "",
+    "reasoning": "Oil is strengthening, which he dislikes as a market headwind.",
+    "quote": "הדלק מתחזק ואת זה אני פחות אוהב",
+    "timestamp": "1:22"
+   },
+   {
+    "asset": "AI-driven layoffs / labor market",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-04 jobs report",
+    "reasoning": "About 208k layoffs since May 2023 have been classified as AI-driven. He thinks labeling layoffs as AI is the easy explanation and not necessarily the real cause.",
+    "quote": "אני חושב שלסיווג פיטורים כAI זה הדבר הכי פשוט לעשות",
+    "timestamp": "7:26"
+   }
+  ],
+  "published_at": "2026-12-03T03:30:00+00:00",
+  "retrieved_at": "2026-12-05T11:41:29+00:00",
+  "transcript_sha256": "991763fbaf4dbce3145b6b3d8397d61ecd80c3bde8ce796d242d5c481bd5159f",
+  "theme_ideas": [
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Megacaps keep spending heavily on AI capex, enough to compress their free cash flow, and Nvidia is pitching new demand such as space data centers at GTC Washington.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Hyperscalers sustain large AI capex despite investor pushback -> spending flows to GPU, networking and memory suppliers -> chip revenues and the SOXX breakout are supported",
+    "invalidation": "Hyperscalers announce capex cuts or pauses, or SOXX falls back below 145 and its broken descending-highs line.",
+    "picks": [
+     "SMH",
+     "NVDA"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "banks_rates_up",
+    "event": "Micha expects the Fed to move rates by 25bp at next week's FOMC meeting, described as a hike.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Fed raises rates -> higher short rates lift bank net interest income -> financials outperform rate-sensitive sectors",
+    "invalidation": "The Fed cuts or holds, or a weak November jobs report pushes the market to price in easing.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "An expected 25bp Fed hike next week signals tighter policy rather than easing.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Fed hikes -> mortgage and long rates stay elevated -> homebuilders and long bonds are pressured",
+    "invalidation": "The Fed cuts or signals cuts, and mortgage rates fall.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "oil_gas_producers",
+    "event": "Oil prices are strengthening, which Micha flags as a headwind for the broader market.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Rising crude prices -> higher realized prices and margins for producers -> energy stocks outperform",
+    "invalidation": "Oil reverses lower on supply increases or weaker demand.",
+    "picks": [
+     "XLE",
+     "XOM"
+    ],
+    "speakers": "Micha"
+   }
+  ]
+ },
+ {
+  "id": "masters-in-business-2026-12-04-8ff6",
+  "podcast": "Masters in Business",
+  "source": "Masters in Business",
+  "date": "2026-12-04",
+  "title": "Meme Stocks & Commission Free Earnings: Masters in Business with Vlad Tenev",
+  "url": "https://omny.fm/shows/masters-in-business/meme-stocks-commission-free-earnings-masters-in-business-with-vlad-tenev",
+  "transcript_source": "feed transcript",
+  "savedAt": 1796470907447,
+  "summary": "Barry Ritholtz interviews Robinhood co-founder and CEO Vlad Tenev about the company's origins, its unscripted live earnings calls, and its expansion from commission-free trading into banking, payments, advisory and trust accounts. Tenev says the Robinhood Gold Card has crossed one million cardholders and that 24/7 stock trading, built by routing across multiple ATSs and exchanges, is launching imminently. He also promotes Trump Accounts for children, highlighting long-term compounding in equities and the program's philanthropic potential. Ritholtz says he moved from Robinhood skeptic to impressed observer.",
+  "themes": [
+   {
+    "theme": "Retail brokerage expanding into full-service banking, payments and advisory",
+    "market_impact": "Supports Robinhood's diversification beyond trading revenue (Gold Card, checking/savings APY, P2P payments, TradePMR RIA platform, trust accounts)."
+   },
+   {
+    "theme": "24/7 equity trading",
+    "market_impact": "Extends retail trading activity into weekends; potential volume and engagement driver for Robinhood and ATS/market-maker partners."
+   },
+   {
+    "theme": "Trump Accounts and long-horizon equity compounding",
+    "market_impact": "New source of long-term retail equity inflows via parental, employer and philanthropic contributions; Robinhood is an initial trustee."
+   },
+   {
+    "theme": "Agentic AI in finance and operations",
+    "market_impact": "Robinhood pursuing agentic trading tools and internal AI-driven productivity."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "imminent (as of episode)",
+    "event": "Robinhood launch of 24/7 stock trading, including weekends",
+    "related_assets": "HOOD"
+   },
+   {
+    "date": "ongoing",
+    "event": "Trump Accounts employer portal rollout and philanthropic contributions",
+    "related_assets": "HOOD, US equities"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Robinhood",
+    "sentiment": "bullish",
+    "speaker": "Vlad Tenev",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "HOOD",
+    "ticker_inferred": "",
+    "catalyst_date": "imminent 24/7 trading launch",
+    "reasoning": "CEO highlights fast product velocity: the Gold Card has passed one million cardholders, banking is growing rapidly, P2P payments has launched and 24/7 trading is coming. He wants Robinhood to be the only financial platform customers need.",
+    "quote": "this card crossed a million cardholders, one of the fastest in the industry to get that level of traction",
+    "timestamp": ""
+   },
+   {
+    "asset": "Robinhood",
+    "sentiment": "bullish",
+    "speaker": "Barry Ritholtz",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "kind": "stock",
+    "ticker_stated": "HOOD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Ritholtz says he went from skeptic to impressed by the company's broad approach and earnings-call transparency. He does not take an explicit investment position.",
+    "quote": "a few years ago, I was a Robin Hood skeptic. I was, oh, this is gamifying and this is kiddie stuff.",
+    "timestamp": ""
+   },
+   {
+    "asset": "US equities (long-term ownership)",
+    "sentiment": "bullish",
+    "speaker": "Vlad Tenev",
+    "confidence": "medium",
+    "horizon": "long (decades)",
+    "claim_type": "opinion",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY, VTI",
+    "catalyst_date": "",
+    "reasoning": "He argues that equity ownership drove wealth gains after 2008 and that small contributions compound into large sums over decades.",
+    "quote": "even with a small contribution to these accounts using historical compounding rates, it turns into millions of dollars.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Gold",
+    "sentiment": "neutral",
+    "speaker": "Vlad Tenev",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "GLD",
+    "catalyst_date": "",
+    "reasoning": "A passing remark that solid gold cards are expensive because gold prices are high. No forward view is expressed.",
+    "quote": "That one's expensive. Gold's getting pricey.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-04T22:00:00+00:00",
+  "retrieved_at": "2026-12-05T11:41:47+00:00",
+  "transcript_sha256": "9920296d9e58518fec98df7fb75af8c2f24fa98e1271b036805da3b31846bc3a",
+  "theme_ideas": [
+   {
+    "theme": "broad_us_equities",
+    "event": "Trump Accounts for children are rolling out with employer portals and philanthropic contributions, creating a new channel of long-horizon retail money into US equities.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Government-seeded and employer/philanthropic contributions fund Trump Accounts -> money is invested in diversified US equity index funds -> steady structural retail inflows support broad US equity demand",
+    "invalidation": "Slow uptake, low contribution totals, or program delays or rule changes that keep inflows immaterial relative to overall market flows.",
+    "picks": [
+     "QQQ",
+     "IWM"
+    ],
+    "speakers": "Vlad Tenev"
+   }
+  ]
  }
 ]
