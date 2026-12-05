@@ -23,7 +23,7 @@ def feed_probe(url):
         print("feed title:", (re.search(r"<title>(?:<!\[CDATA\[)?([^<\]]*)", xml) or [None, None])[1])
         items = re.findall(r"<item>(.*?)</item>", xml, re.S)
         print("items:", len(items))
-        for it in items[:10]:
+        for it in items[:25]:
             t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", it, re.S)
             d = re.search(r"<pubDate>(.*?)<", it)
             e = re.search(r'<enclosure[^>]*url="([^"]+)"', it)
