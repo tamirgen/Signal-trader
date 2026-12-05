@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05 15:28 ET",
+ "generated": "2026-12-05 16:16 ET",
  "sources": [
   {
    "name": "All-In",
@@ -40,7 +40,7 @@
    "feed": "https://anchor.fm/s/e2cacf78/podcast/rss",
    "status": "ok",
    "latest": "2026-12-04",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Patrick Boyle",
@@ -74,176 +74,12 @@
    "new": 0
   }
  ],
- "episodes": [
-  {
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "date": "2026-12-04",
-   "link": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Is-the-Memory-Shortage-a-Wake-Up-Call-for-Chip-Investors-e3tibnu",
-   "transcript_source": "Deepgram speech-to-text",
-   "transcript_chars": 13335,
-   "status": "extracted",
-   "id": "chip-stock-investor-2026-12-04-8f7f",
-   "mentions": 5
-  }
- ],
- "new_signals": [
-  {
-   "episode_id": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "asset": "Axon",
-   "ticker": "AXON",
-   "ticker_stated": "AXON",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Speaker 0",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Still compounding revenue, and sell-offs on flat sequential growth and negative FCF have pushed P/S below 9x, about as cheap as in years. Already a small position in their end-market basket.",
-   "quote": "we think this could be a decent opportunity to nibble a bit right here",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "asset": "An ongoing memory chip shortage is keeping memory prices high and rising, and device makers are shifting their component budgets toward memory.",
-   "ticker": "SMH",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "Memory supply shortage -> rising DRAM/NAND contract prices -> higher revenue and margins for memory makers like Micron  Wrong if: Memory contract prices roll over, or consumer demand destruction leads to inventory builds and memory price cuts in early 2027.",
-   "quote": "",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "asset": "An ongoing memory chip shortage is keeping memory prices high and rising, and device makers are shifting their component budgets toward memory.",
-   "ticker": "MU",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "Memory supply shortage -> rising DRAM/NAND contract prices -> higher revenue and margins for memory makers like Micron  Wrong if: Memory contract prices roll over, or consumer demand destruction leads to inventory builds and memory price cuts in early 2027.",
-   "quote": "",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "asset": "Ambarella",
-   "ticker": "AMBA",
-   "ticker_stated": "AMBA",
-   "sentiment": "bearish",
-   "confidence": "high",
-   "speaker": "Speaker 0",
-   "horizon": "next year",
-   "hold_days": 60,
-   "reasoning": "Narrowly focused component supplier suffering commoditization, with revenue barely up in a decade and FCF collapsing to zero. The memory shortage is hitting its consumer customers, so a revenue slowdown is expected next year.",
-   "quote": "At the very least, a revenue slowdown is coming for next year, and profitability may suffer as a result.",
-   "status": "skipped",
-   "skip_reason": "sentiment bearish"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "asset": "Consumer semiconductor end markets (PC, smartphone, consumer IoT)",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bearish",
-   "confidence": "medium",
-   "speaker": "Speaker 0",
-   "horizon": "through Q1 2027",
-   "hold_days": 60,
-   "reasoning": "Memory costs are squeezing consumer product makers, and consumers have little incentive to upgrade, extending the down cycle.",
-   "quote": "Previously, we had said the bottom could be in by the end of twenty twenty six. We're gonna have to delay this into q one twenty twenty seven",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "asset": "Memory prices",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Speaker 0",
-   "horizon": "near term",
-   "hold_days": 60,
-   "reasoning": "Speaker describes an ongoing memory shortage with elevated and increasing memory prices disrupting end markets.",
-   "quote": "we have seen some elevated disruption, volatility, and end market supply from the memory shortage, elevated memory prices",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "title": "Is the Memory Shortage a Wake-Up Call for Chip Investors?",
-   "asset": "Samsara",
-   "ticker": "IOT",
-   "ticker_stated": "IOT",
-   "sentiment": "mixed",
-   "confidence": "medium",
-   "speaker": "Speaker 0",
-   "horizon": "10 years",
-   "hold_days": 60,
-   "reasoning": "30% ARR growth, positive FCF, over $1B in liquidity, and no debt. However, share dilution and a reverse DCF requiring ~24\u201325% 10-year growth make it a high bar, and memory disruption is possible.",
-   "quote": "So we'll come back to this and see if there is a better valuation that can be had before entering this.",
-   "status": "skipped",
-   "skip_reason": "sentiment mixed"
-  }
- ],
+ "episodes": [],
+ "new_signals": [],
  "buys": [],
  "tickets": [],
  "shadow": [],
- "theme_ideas": [
-  {
-   "theme": "semiconductors_ai_compute",
-   "event": "An ongoing memory chip shortage is keeping memory prices high and rising, and device makers are shifting their component budgets toward memory.",
-   "effect": "tailwind",
-   "strength": "medium",
-   "horizon": "medium",
-   "causal_chain": "Memory supply shortage -> rising DRAM/NAND contract prices -> higher revenue and margins for memory makers like Micron",
-   "invalidation": "Memory contract prices roll over, or consumer demand destruction leads to inventory builds and memory price cuts in early 2027.",
-   "picks": [
-    "SMH",
-    "MU"
-   ],
-   "speakers": "Speaker 0 (Chip Stock Investor hosts)",
-   "episode": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "date": "2026-12-04"
-  },
-  {
-   "theme": "semiconductors_ai_compute",
-   "event": "High memory costs are squeezing PC, smartphone and consumer IoT makers, and the hosts push the consumer chip down-cycle bottom out to Q1 2027.",
-   "effect": "headwind",
-   "strength": "medium",
-   "horizon": "short",
-   "causal_chain": "Memory costs eat device bill-of-materials budgets -> less spending on other chips (vision processors, etc.) -> weaker revenue for consumer-exposed chip suppliers",
-   "invalidation": "PC and smartphone unit data or chip supplier guidance show a recovery starting in late 2026.",
-   "picks": [],
-   "speakers": "Speaker 0 (Chip Stock Investor hosts)",
-   "episode": "chip-stock-investor-2026-12-04-8f7f",
-   "podcast": "Chip Stock Investor",
-   "date": "2026-12-04"
-  }
- ],
+ "theme_ideas": [],
  "skipped_orders": [],
  "exits": [],
  "errors": [],
