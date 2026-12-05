@@ -73,6 +73,8 @@ def validate(t: dict) -> str | None:
         return f"source must be one of {sorted(SOURCES)}"
     if len(str(t.get("reason", "")).strip()) < 10:
         return "a written reason (at least 10 characters) is required"
+    if t.get("action") in ("buy", "short") and len(str(t.get("sanity", "")).strip()) < 20:
+        return "a price-sanity line is required when opening a position: rough valuation vs history or peers, and the worst-case drop"
     try:
         dt.date.fromisoformat(str(t.get("date")))
     except ValueError:
@@ -146,7 +148,7 @@ def run(tc, rules: dict, tickets: list[dict], today: dt.date, paper: bool, state
     asset_fn = asset_fn or (lambda sym: _asset_dict(tc.get_asset(sym)))
     results, pending = [], []
     for t in tickets:
-        res = {k: t.get(k) for k in ("id", "action", "symbol", "usd", "shares", "source", "reason", "date", "file")}
+        res = {k: t.get(k) for k in ("id", "action", "symbol", "usd", "shares", "source", "reason", "sanity", "date", "file")}
         problem = validate(t)
         if problem:
             results.append({**res, "status": "invalid", "note": problem})

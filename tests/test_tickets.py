@@ -22,7 +22,7 @@ GOOD = {"asset_class": "us_equity", "tradable": True, "status": "active", "excha
 
 def ticket(**kw):
     t = {"id": "20261201-0935-01", "action": "buy", "symbol": "AAPL", "usd": 10_000, "source": "signal",
-         "reason": "Strong demand signal in two sources", "date": "2026-12-01", "file": "x.yaml"}
+         "reason": "Strong demand signal in two sources", "sanity": "About 25x earnings, near its 5-year average; a 15% drop is plausible.", "date": "2026-12-01", "file": "x.yaml"}
     t.update(kw)
     return t
 
@@ -68,6 +68,8 @@ class Validate(unittest.TestCase):
         self.assertIsNone(et.validate(ticket(action="sell", usd=None, shares="all")))
 
     def test_bad_tickets_are_described(self):
+        self.assertIn("sanity", et.validate(ticket(sanity="")))
+        self.assertIsNone(et.validate(ticket(action="sell", sanity="")))             # closing needs no valuation line
         for kw, word in [({"reason": "short"}, "reason"), ({"id": "a b"}, "id"), ({"action": "borrow"}, "action"),
                          ({"symbol": "aapl"}, "ticker"), ({"source": "gut"}, "source"), ({"date": "tomorrow"}, "date"),
                          ({"usd": 5, "shares": 5}, "exactly one"), ({"usd": None, "shares": None}, "exactly one"),

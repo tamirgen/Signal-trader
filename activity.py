@@ -99,6 +99,7 @@ def to_markdown(a: dict) -> str:
             size = f"${float(t['usd']):,.0f}" if t.get("usd") else f"{t.get('shares')} shares"
             L += [f"### {str(t.get('action', '')).upper()} {t.get('symbol')} {size} — {t['status']}",
                   f"- **Why:** {t.get('reason')}  (source: {t.get('source')})",
+                  *([f"- **Price sanity:** {t['sanity']}"] if t.get("sanity") else []),
                   f"- **Result:** {t.get('note') or t['status']}", ""]
 
     L += ["", "## Trades placed", ""]

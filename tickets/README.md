@@ -14,6 +14,7 @@ tickets:
     usd: 15000                  # or  shares: 10  (sell and cover also accept  shares: all)
     source: signal              # signal | theme | news | discretionary
     reason: "Plain-words reason: what we expect and what would prove it wrong."
+    sanity: "Price sanity (required for buy/short): rough valuation vs its own history or peers, and the worst-case drop, in one or two sentences."
 ```
 
 Current test (2026-12-03): a $10K budget, long only (`buy` and `sell` only; shorts are refused), no leverage, at most $2,000 per position, no same-day round trips. The rules below are the code ceilings; rules.yaml tightens them.
