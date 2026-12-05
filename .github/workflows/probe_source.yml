@@ -9,6 +9,10 @@ on:
       term:
         description: "Podcast search term"
         required: true
+      feed:
+        description: "Optional podcast feed URL to inspect"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -23,7 +27,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python probe_source.py "$HANDLE" "$TERM"
+      - run: python probe_source.py "$HANDLE" "$TERM" $FEED
         env:
           HANDLE: ${{ inputs.handle }}
           TERM: ${{ inputs.term }}
+          FEED: ${{ inputs.feed }}

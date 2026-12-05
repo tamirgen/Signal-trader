@@ -16,7 +16,26 @@ def get(url):
         return r.read()
 
 
+def feed_probe(url):
+    print("== podcast feed", url)
+    try:
+        xml = get(url).decode("utf-8", "ignore")
+        print("feed title:", (re.search(r"<title>(?:<!\[CDATA\[)?([^<\]]*)", xml) or [None, None])[1])
+        items = re.findall(r"<item>(.*?)</item>", xml, re.S)
+        print("items:", len(items))
+        for it in items[:10]:
+            t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", it, re.S)
+            d = re.search(r"<pubDate>(.*?)<", it)
+            e = re.search(r'<enclosure[^>]*url="([^"]+)"', it)
+            du = re.search(r"<itunes:duration>(.*?)<", it)
+            print("  ", (d.group(1) if d else "")[:16], "|", (du.group(1) if du else ""), "|", (t.group(1).strip()[:70] if t else ""), "|", (e.group(1)[:60] if e else "no audio"))
+    except Exception as e:
+        print("feed failed:", type(e).__name__, str(e)[:150])
+
+
 def main(handle, term):
+    if len(sys.argv) > 3:
+        feed_probe(sys.argv[3])
     print("== YouTube channel page", handle)
     cid = None
     try:
