@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06 15:30 ET",
+ "generated": "2026-12-06 16:14 ET",
  "sources": [
   {
    "name": "All-In",
@@ -47,8 +47,8 @@
    "type": "podcast",
    "feed": "https://anchor.fm/s/fc0914e0/podcast/rss",
    "status": "ok",
-   "latest": "2026-12-06",
-   "new": 1
+   "latest": "2026-11-29",
+   "new": 0
   },
   {
    "name": "The Compound and Friends",
@@ -82,123 +82,8 @@
    "new": 0
   }
  ],
- "episodes": [
-  {
-   "podcast": "Patrick Boyle",
-   "title": "Economists Said Warren Buffett Was Just Lucky",
-   "date": "2026-12-06",
-   "link": "https://podcasters.spotify.com/pod/show/patrickboyle/episodes/Economists-Said-Warren-Buffett-Was-Just-Lucky-e3tk6cq",
-   "transcript_source": "feed transcript",
-   "transcript_chars": 46683,
-   "status": "extracted",
-   "id": "patrick-boyle-2026-12-06-c9e2",
-   "mentions": 6
-  }
- ],
- "new_signals": [
-  {
-   "episode_id": "patrick-boyle-2026-12-06-c9e2",
-   "podcast": "Patrick Boyle",
-   "title": "Economists Said Warren Buffett Was Just Lucky",
-   "asset": "Berkshire Hathaway",
-   "ticker": "BRK.B",
-   "ticker_stated": "BRK.B",
-   "sentiment": "mixed",
-   "confidence": "medium",
-   "speaker": "Patrick Boyle",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Citing Robert Armstrong in the FT, Boyle notes Berkshire beat the S&P 500 by only 0.27 points a year over 20 years and trailed it by 0.89% a year over the last 10, as it grew too big. He calls it a good but unremarkable index-fund alternative with unusual governance.",
-   "quote": "His description of Berkshire today is a no-fee, tax-efficient, low-volatility alternative to an index fund, which is a great thing to be, but it isn't what made Warren Buffett famous.",
-   "status": "skipped",
-   "skip_reason": "sentiment mixed"
-  },
-  {
-   "episode_id": "patrick-boyle-2026-12-06-c9e2",
-   "podcast": "Patrick Boyle",
-   "title": "Economists Said Warren Buffett Was Just Lucky",
-   "asset": "Quality factor stocks",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Patrick Boyle",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Investors pay a bit more for profitable, growing, safe companies but not enough more, so quality has tended to beat junk over time. Boyle says the evidence suggests this still works.",
-   "quote": "Buy quality and don't overpay for it. That's the quality factor. and the evidence suggests it still works.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "patrick-boyle-2026-12-06-c9e2",
-   "podcast": "Patrick Boyle",
-   "title": "Economists Said Warren Buffett Was Just Lucky",
-   "asset": "Low-beta stocks",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "low",
-   "speaker": "Patrick Boyle",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Investors who can't or won't borrow buy volatile stocks for excitement and push their prices up, leaving low-beta stocks somewhat underpriced.",
-   "quote": "The boring stocks get left a little bit too cheap.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "patrick-boyle-2026-12-06-c9e2",
-   "podcast": "Patrick Boyle",
-   "title": "Economists Said Warren Buffett Was Just Lucky",
-   "asset": "Low-cost S&P 500 index fund",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "high",
-   "speaker": "Warren Buffett",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Active investors as a group earn the market return before costs and then pay higher fees, so a low-cost index fund should beat them. Buffett won his 10-year bet against hedge funds and told his trustee to put 90% of his wife's trust in such a fund.",
-   "quote": "Buffett said so and told everybody else to buy the index.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "patrick-boyle-2026-12-06-c9e2",
-   "podcast": "Patrick Boyle",
-   "title": "Economists Said Warren Buffett Was Just Lucky",
-   "asset": "Hedge funds / high-fee active management",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bearish",
-   "confidence": "high",
-   "speaker": "Warren Buffett",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "High fees erode returns. In Buffett's bet, the index fund returned about 8.5% a year from 2008 to 2017 while the fund of funds averaged less than 3%.",
-   "quote": "performance comes, performance goes, fees never falter.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "patrick-boyle-2026-12-06-c9e2",
-   "podcast": "Patrick Boyle",
-   "title": "Economists Said Warren Buffett Was Just Lucky",
-   "asset": "US airline stocks",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bearish",
-   "confidence": "low",
-   "speaker": "Warren Buffett",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Buffett repeatedly called airline investing a mistake. Berkshire bought big stakes in the four largest US airlines in 2016 and sold them all at a loss in April 2020.",
-   "quote": "my name is Warren and I'm an aeroholic.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  }
- ],
+ "episodes": [],
+ "new_signals": [],
  "buys": [],
  "tickets": [],
  "shadow": [],
