@@ -9771,5 +9771,145 @@
     "speakers": "Gili"
    }
   ]
+ },
+ {
+  "id": "patrick-boyle-2026-12-06-c9e2",
+  "podcast": "Patrick Boyle",
+  "source": "Podcasts",
+  "date": "2026-12-06",
+  "title": "Economists Said Warren Buffett Was Just Lucky",
+  "url": "https://podcasters.spotify.com/pod/show/patrickboyle/episodes/Economists-Said-Warren-Buffett-Was-Just-Lucky-e3tk6cq",
+  "transcript_source": "feed transcript",
+  "savedAt": 1796589014172,
+  "summary": "Patrick Boyle reviews Warren Buffett's career after his death at 96 and examines whether economists who called his record luck were right. Citing AQR's 'Buffett's Alpha' research, he says much of Buffett's outperformance came from low-beta and quality factors, about 1.6x leverage funded by cheap insurance float, and deferred taxes, plus a structure nobody could force to sell and a reputation companies paid for. He notes that Berkshire has roughly matched or trailed the S&P 500 over the last 10-20 years and now looks like a low-fee, tax-efficient, low-volatility alternative to an index fund. He concludes that ordinary investors can copy buying quality without overpaying, not selling, making few decisions, avoiding callable leverage, and, for most people, simply buying a low-cost index fund.",
+  "themes": [
+   {
+    "theme": "Death of Warren Buffett and Berkshire's post-Buffett era",
+    "market_impact": "Berkshire has recently roughly tracked or lagged the S&P 500, governance is unusual and Howard Buffett is chairman; Boyle frames it as an index-fund-like holding rather than an alpha generator."
+   },
+   {
+    "theme": "Factor investing: quality and low beta",
+    "market_impact": "Boyle says the quality factor still works and low-beta 'boring' stocks tend to be left too cheap, which supports quality and low-volatility tilts."
+   },
+   {
+    "theme": "Passive versus active management",
+    "market_impact": "Buffett's hedge fund bet and Sharpe's arithmetic of active management favor low-cost index funds over high-fee active managers and hedge funds."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12 (week of episode)",
+    "event": "Death of Warren Buffett at age 96; Berkshire under new leadership with Howard Buffett as chairman",
+    "related_assets": "Berkshire Hathaway (BRK.B)"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Berkshire Hathaway",
+    "sentiment": "mixed",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "BRK.B",
+    "ticker_inferred": "",
+    "catalyst_date": "Buffett's death, December 2026",
+    "reasoning": "Citing Robert Armstrong in the FT, Boyle notes Berkshire beat the S&P 500 by only 0.27 points a year over 20 years and trailed it by 0.89% a year over the last 10, as it grew too big. He calls it a good but unremarkable index-fund alternative with unusual governance.",
+    "quote": "His description of Berkshire today is a no-fee, tax-efficient, low-volatility alternative to an index fund, which is a great thing to be, but it isn't what made Warren Buffett famous.",
+    "timestamp": "00:29:08"
+   },
+   {
+    "asset": "Quality factor stocks",
+    "sentiment": "bullish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "QUAL",
+    "catalyst_date": "",
+    "reasoning": "Investors pay a bit more for profitable, growing, safe companies but not enough more, so quality has tended to beat junk over time. Boyle says the evidence suggests this still works.",
+    "quote": "Buy quality and don't overpay for it. That's the quality factor. and the evidence suggests it still works.",
+    "timestamp": "00:25:36"
+   },
+   {
+    "asset": "Low-beta stocks",
+    "sentiment": "bullish",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "USMV,SPLV",
+    "catalyst_date": "",
+    "reasoning": "Investors who can't or won't borrow buy volatile stocks for excitement and push their prices up, leaving low-beta stocks somewhat underpriced.",
+    "quote": "The boring stocks get left a little bit too cheap.",
+    "timestamp": "00:09:28"
+   },
+   {
+    "asset": "Low-cost S&P 500 index fund",
+    "sentiment": "bullish",
+    "speaker": "Warren Buffett",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "recommends_buy",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "VOO,SPY,IVV",
+    "catalyst_date": "",
+    "reasoning": "Active investors as a group earn the market return before costs and then pay higher fees, so a low-cost index fund should beat them. Buffett won his 10-year bet against hedge funds and told his trustee to put 90% of his wife's trust in such a fund.",
+    "quote": "Buffett said so and told everybody else to buy the index.",
+    "timestamp": "00:33:00"
+   },
+   {
+    "asset": "Hedge funds / high-fee active management",
+    "sentiment": "bearish",
+    "speaker": "Warren Buffett",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "High fees erode returns. In Buffett's bet, the index fund returned about 8.5% a year from 2008 to 2017 while the fund of funds averaged less than 3%.",
+    "quote": "performance comes, performance goes, fees never falter.",
+    "timestamp": "00:31:13"
+   },
+   {
+    "asset": "US airline stocks",
+    "sentiment": "bearish",
+    "speaker": "Warren Buffett",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "DAL,UAL,AAL,LUV",
+    "catalyst_date": "",
+    "reasoning": "Buffett repeatedly called airline investing a mistake. Berkshire bought big stakes in the four largest US airlines in 2016 and sold them all at a loss in April 2020.",
+    "quote": "my name is Warren and I'm an aeroholic.",
+    "timestamp": "00:28:43"
+   }
+  ],
+  "published_at": "2026-12-06T13:02:00+00:00",
+  "retrieved_at": "2026-12-06T20:30:14+00:00",
+  "transcript_sha256": "fde46b5d4400dd411579747adff052bd04b6273f795c1c147810a0210e02986e",
+  "theme_ideas": []
  }
 ]
