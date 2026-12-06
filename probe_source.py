@@ -21,6 +21,8 @@ def feed_probe(url):
     try:
         xml = get(url).decode("utf-8", "ignore")
         print("feed title:", (re.search(r"<title>(?:<!\[CDATA\[)?([^<\]]*)", xml) or [None, None])[1])
+        print("links in feed header:", sorted(set(re.findall(r"https?://[^\s<>\"']+", xml.split("<item>")[0])))[:12])
+        print("youtube links anywhere:", sorted(set(re.findall(r"https?://(?:www\.)?youtube\.com/[^\s<>\"')]+", xml)))[:8])
         items = re.findall(r"<item>(.*?)</item>", xml, re.S)
         print("items:", len(items))
         for it in items[:25]:
@@ -39,7 +41,7 @@ def main(handle, term):
     print("== YouTube channel page", handle)
     cid = None
     try:
-        page = get(f"https://www.youtube.com/{handle}").decode("utf-8", "ignore")
+        page = get("https://www.youtube.com/" + urllib.parse.quote(handle, safe="@")).decode("utf-8", "ignore")
         m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', page) or re.search(r'youtube\.com/channel/(UC[\w-]{22})', page)
         cid = m.group(1) if m else None
         t = re.search(r"<title>([^<]*)", page)
