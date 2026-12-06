@@ -39,9 +39,9 @@ def main():
         f = os.path.join(tmp, f"{i:03d}.mp3")
         open(f, "wb").write(r.content); names.append(f)
         print(f"chunk {i + 1}/{len(parts)} ok", flush=True)
-    lst = os.path.join(tmp, "list.txt")
-    open(lst, "w").write("".join(f"file '{n}'\n" for n in names))
-    subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", dst], check=True)
+    with open(dst, "wb") as out:  # mp3 frames can be joined end to end
+        for n in names:
+            out.write(open(n, "rb").read())
 
 
 if __name__ == "__main__":
