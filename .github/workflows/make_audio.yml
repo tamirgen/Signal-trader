@@ -17,6 +17,8 @@ permissions:
 
 jobs:
   audio:
+    permissions:
+      contents: write   # to save the mp3 in podcast/
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -25,7 +27,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python make_audio.py "$SCRIPT" audio.mp3 aura-2-thalia-en "$MAXC"
+      - run: python make_audio.py "$SCRIPT" podcast/audio.mp3 aura-2-thalia-en "$MAXC"
         env:
           DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
           SCRIPT: ${{ inputs.script }}
@@ -33,4 +35,10 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: audio
-          path: audio.mp3
+          path: podcast/audio.mp3
+      - name: Save the mp3
+        run: |
+          git config user.name "signal-trader-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add podcast/audio.mp3
+          git commit -m "Podcast audio" && git pull --rebase origin main && git push origin HEAD:main
