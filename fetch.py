@@ -386,7 +386,7 @@ def run(dry: bool) -> dict:
                 entry["latest"] = entry["latest"].astimezone(TZ_ET).date().isoformat()
             done = 0
             for it in new:  # the per-source cap counts only episodes sent to Claude, not skipped clips
-                if done >= st["max_episodes_per_source"]:
+                if done >= src.get("max_episodes_per_source", st["max_episodes_per_source"]):
                     break
                 ep = process(src["name"], src["source"], it, getter(it), s_state)
                 done += ep["status"] in ("extracted", "found (dry run, not extracted)") or ep["status"].startswith("error")

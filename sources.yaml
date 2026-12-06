@@ -77,6 +77,16 @@ sources:
     match: []
     feed_url: "https://feeds.megaphone.fm/TCP4771071679"      # twice a week, market sentiment and macro
 
+  - name: HaShor HaZoem (The Angry Bull)
+    type: podcast
+    source: Podcasts
+    search: "השור הזועם"
+    match: []
+    feed_url: "https://anchor.fm/s/1192f5e94/podcast/rss"      # weekly, 65-83 minutes, Hebrew (Gili Biman and Roy Zilberstein)
+    language: he
+    lookback_days: 45                                           # TEMPORARY backfill of all 6 episodes (2026-10-28 on); remove after the first run
+    max_episodes_per_source: 6                                  # TEMPORARY, same reason
+
   # Not added (checked 2026-12-05): Daniel Pronk and Parkev Tatevosian (their feeds re-date hundreds of old 2022-2025 episodes to the
   # same day, which would feed stale opinions in as new), Financial Education (no new video since Oct 22), Schwab Network (dozens of
   # 2-10 minute clips a day, partly Spanish), Sven Carlin (feed stale since Nov 21), Everything Money and Asymmetric Investing (no
