@@ -1,0 +1,36 @@
+name: make-audio
+# Turns a text script into an mp3 (Deepgram text-to-speech). Reads one secret; writes nothing to the repo.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script file path"
+        required: true
+        default: "podcast/angry-bull-philosophy.txt"
+      max_chunks:
+        description: "0 = all; 1 = quick test"
+        required: false
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python make_audio.py "$SCRIPT" audio.mp3 aura-2-thalia-en "$MAXC"
+        env:
+          DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
+          SCRIPT: ${{ inputs.script }}
+          MAXC: ${{ inputs.max_chunks }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: audio
+          path: audio.mp3
