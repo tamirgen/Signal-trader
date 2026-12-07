@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-07T14:36:18.218047+00:00",
+ "updated_at": "2026-12-07T14:37:48.710470+00:00",
  "market_open": true,
  "today": "2026-12-07",
  "account": {
-  "equity": 9888.14,
+  "equity": 9878.219999999987,
   "last_equity": 9962.996236341234,
-  "cash": 6287.341355,
-  "buying_power": 6287.341355,
-  "long_mv": 3600.8,
+  "cash": 6287.341943999987,
+  "buying_power": 6287.341943999987,
+  "long_mv": 3590.88,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 101091.71
+  "raw_equity": 101081.79
  },
  "positions": [
   {
@@ -18,70 +18,70 @@
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 261.3,
-   "value": 614.117641,
-   "pnl": 114.127641,
-   "day_pct": -0.02248
+   "last": 260.68,
+   "value": 612.660493,
+   "pnl": 112.670493,
+   "day_pct": -0.0248
   },
   {
    "symbol": "CIBR",
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 111.195,
-   "value": 579.551632,
-   "pnl": 79.561632,
-   "day_pct": -0.00247
+   "last": 111.055,
+   "value": 578.821948,
+   "pnl": 78.831948,
+   "day_pct": -0.00372
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 586.86,
-   "value": 505.219016,
-   "pnl": 5.229016,
-   "day_pct": 0.00844
+   "last": 586.2,
+   "value": 504.650832,
+   "pnl": 4.660832,
+   "day_pct": 0.0073
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 645.15,
-   "value": 504.533657,
-   "pnl": 4.543657,
-   "day_pct": -0.01415
+   "last": 643.52,
+   "value": 503.25893,
+   "pnl": 3.26893,
+   "day_pct": -0.01664
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 351.1574,
-   "value": 492.599273,
-   "pnl": -7.390727,
-   "day_pct": 0.01529
+   "last": 350.69,
+   "value": 491.94361,
+   "pnl": -8.04639,
+   "day_pct": 0.01394
   },
   {
    "symbol": "SMH",
    "side": "long",
    "qty": 1.122160876,
    "avg_entry": 445.56,
-   "last": 418.58,
-   "value": 469.714099,
-   "pnl": -30.275901,
-   "day_pct": -0.05039
+   "last": 416.47,
+   "value": 467.34634,
+   "pnl": -32.64366,
+   "day_pct": -0.05517
   },
   {
    "symbol": "NVDA",
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 127.45,
-   "value": 435.063327,
-   "pnl": -64.926673,
-   "day_pct": -0.08184
+   "last": 126.61,
+   "value": 432.195903,
+   "pnl": -67.794097,
+   "day_pct": -0.08789
   }
  ],
  "halt": null,
@@ -94,7 +94,7 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 724.42,
+ "spy": 722.92,
  "window": {
   "state": "running",
   "day": 3,
@@ -115,24 +115,24 @@
  },
  "summary": {
   "budget": 10000.0,
-  "nav": 9888.14,
-  "equity": 9888.14,
-  "cash": 6287.341355,
-  "put_to_work": 3600.798645,
+  "nav": 9878.219999999987,
+  "equity": 9878.219999999987,
+  "cash": 6287.341943999987,
+  "put_to_work": 3590.878056,
   "capital": 3712.659105,
   "baseline_equity": 10000.0,
-  "active_pnl": -111.86000000000058,
-  "active_ret": -0.030129348490238125,
-  "passive_value": 3659.117451013714,
-  "passive_pnl": -53.54165398628629,
-  "passive_ret": -0.014421376289080624,
-  "diff": -58.31834601371429,
-  "diff_ret": -0.0157079722011575,
+  "active_pnl": -121.78000000001339,
+  "active_ret": -0.03280128785215075,
+  "passive_value": 3651.5408018647113,
+  "passive_pnl": -61.1183031352889,
+  "passive_ret": -0.016462137084705192,
+  "diff": -60.66169686472449,
+  "diff_ret": -0.01633915076744556,
   "avg_net_exposure": null,
   "matched_ret": null,
   "matched_pnl": null,
   "skill_ret": null,
-  "max_drawdown": -0.00751380106393662,
+  "max_drawdown": -0.008509485094852276,
   "daily_vol": null
  },
  "series": [
@@ -145,10 +145,10 @@
   },
   {
    "date": "2026-12-07",
-   "ours": -112.07,
-   "spy": -53.54,
-   "ours_pct": -0.030185904445868997,
-   "spy_pct": -0.014420927313570324
+   "ours": -121.79,
+   "spy": -61.12,
+   "ours_pct": -0.03280397343144807,
+   "spy_pct": -0.016462590164464292
   }
  ]
 }

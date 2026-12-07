@@ -9911,5 +9911,54 @@
   "retrieved_at": "2026-12-06T20:30:14+00:00",
   "transcript_sha256": "fde46b5d4400dd411579747adff052bd04b6273f795c1c147810a0210e02986e",
   "theme_ideas": []
+ },
+ {
+  "id": "micha-stocks-2026-12-06-52e2",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-06",
+  "title": "💰 איך מגדילים חשבון מסחר קטן - 9 דרכים ואחת מהן תפתיע אתכם",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/--9-e3tj2v2",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796654237047,
+  "summary": "An educational episode from Micha Stocks on growing a small trading account (under $30K) through nine methods: protecting capital given the math of losses, position sizing and risk per trade, depositing more money from work income, taking fewer and more focused trades, avoiding shortcuts such as 0DTE options, broker leverage and funded accounts, cutting losses quickly while letting winners run, keeping an AI-assisted trading journal, compounding returns of about 20% a year, and continuous learning. The host says the fastest route is to keep depositing money from outside income rather than chasing trading returns. There are no explicit buy or sell calls. The only market data point is a passing remark, used as an example, that Bitcoin is currently around $50K.",
+  "themes": [
+   {
+    "theme": "Capital preservation and the math of drawdowns",
+    "market_impact": "Educational only: it argues for small risk per trade and tight stops for retail traders, with no direct asset impact."
+   },
+   {
+    "theme": "Avoiding leverage, 0DTE options and prop/funded accounts for small accounts",
+    "market_impact": "Educational only: it discourages speculative retail activity in short-dated options and leverage."
+   },
+   {
+    "theme": "Concentration over diversification in small trading accounts",
+    "market_impact": "Educational only: it argues for holding 2-3 focused positions rather than many popular tech names."
+   }
+  ],
+  "catalysts": [],
+  "mentions": [
+   {
+    "asset": "Bitcoin",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Used as an illustration that sometimes doing nothing beats a bad trade: someone who bought at $56K is now down roughly 10-12% with Bitcoin around $50K.",
+    "quote": "וכרגע הביטקוין ב 50 1000 מופסד 10, 11, 12 אחוז",
+    "timestamp": "~10:30"
+   }
+  ],
+  "published_at": "2026-12-07T03:30:00+00:00",
+  "retrieved_at": "2026-12-07T14:37:17+00:00",
+  "transcript_sha256": "4b2e20d20b2904faca5a6f464fc436f5d5b428f8503e04266ef7dbc0c72baf50",
+  "theme_ideas": []
  }
 ]
