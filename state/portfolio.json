@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-04T21:28:09.761544+00:00",
- "market_open": false,
- "today": "2026-12-04",
+ "updated_at": "2026-12-07T14:36:18.218047+00:00",
+ "market_open": true,
+ "today": "2026-12-07",
  "account": {
-  "equity": 9961.12999999999,
-  "last_equity": 10050.119778118984,
-  "cash": 6287.33975799999,
-  "buying_power": 6287.33975799999,
-  "long_mv": 3673.79,
+  "equity": 9888.14,
+  "last_equity": 9962.996236341234,
+  "cash": 6287.341355,
+  "buying_power": 6287.341355,
+  "long_mv": 3600.8,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 101164.7
+  "raw_equity": 101091.71
  },
  "positions": [
   {
@@ -18,70 +18,70 @@
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 267.1,
-   "value": 627.749032,
-   "pnl": 127.759032,
-   "day_pct": -0.01664
+   "last": 261.3,
+   "value": 614.117641,
+   "pnl": 114.127641,
+   "day_pct": -0.02248
   },
   {
    "symbol": "CIBR",
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 111.86,
-   "value": 583.017632,
-   "pnl": 83.027632,
-   "day_pct": 0.01011
-  },
-  {
-   "symbol": "QQQ",
-   "side": "long",
-   "qty": 0.782040854,
-   "avg_entry": 639.34,
-   "last": 654.16,
-   "value": 511.579845,
-   "pnl": 11.589845,
-   "day_pct": -0.02678
+   "last": 111.195,
+   "value": 579.551632,
+   "pnl": 79.561632,
+   "day_pct": -0.00247
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 581.8584,
-   "value": 500.913213,
-   "pnl": 0.923213,
-   "day_pct": 0.01288
+   "last": 586.86,
+   "value": 505.219016,
+   "pnl": 5.229016,
+   "day_pct": 0.00844
   },
   {
-   "symbol": "SMH",
+   "symbol": "QQQ",
    "side": "long",
-   "qty": 1.122160876,
-   "avg_entry": 445.56,
-   "last": 440.31,
-   "value": 494.098655,
-   "pnl": -5.891345,
-   "day_pct": -0.06151
+   "qty": 0.782040854,
+   "avg_entry": 639.34,
+   "last": 645.15,
+   "value": 504.533657,
+   "pnl": 4.543657,
+   "day_pct": -0.01415
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 345.6,
-   "value": 484.80342,
-   "pnl": -15.18658,
-   "day_pct": -0.0036
+   "last": 351.1574,
+   "value": 492.599273,
+   "pnl": -7.390727,
+   "day_pct": 0.01529
+  },
+  {
+   "symbol": "SMH",
+   "side": "long",
+   "qty": 1.122160876,
+   "avg_entry": 445.56,
+   "last": 418.58,
+   "value": 469.714099,
+   "pnl": -30.275901,
+   "day_pct": -0.05039
   },
   {
    "symbol": "NVDA",
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 138.1616,
-   "value": 471.628445,
-   "pnl": -28.361555,
-   "day_pct": -0.08241
+   "last": 127.45,
+   "value": 435.063327,
+   "pnl": -64.926673,
+   "day_pct": -0.08184
   }
  ],
  "halt": null,
@@ -94,12 +94,12 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 728.16,
+ "spy": 724.42,
  "window": {
   "state": "running",
-  "day": 0,
+  "day": 3,
   "days_total": 60,
-  "days_left": 60,
+  "days_left": 57,
   "start": "2026-12-04",
   "end": "2027-02-02"
  },
@@ -115,24 +115,24 @@
  },
  "summary": {
   "budget": 10000.0,
-  "nav": 9961.12999999999,
-  "equity": 9961.12999999999,
-  "cash": 6287.33975799999,
-  "put_to_work": 3673.790242,
+  "nav": 9888.14,
+  "equity": 9888.14,
+  "cash": 6287.341355,
+  "put_to_work": 3600.798645,
   "capital": 3712.659105,
   "baseline_equity": 10000.0,
-  "active_pnl": -38.870000000009895,
-  "active_ret": -0.010469584979580261,
-  "passive_value": 3678.008562891894,
-  "passive_pnl": -34.65054210810604,
-  "passive_ret": -0.009333079371989914,
-  "diff": -4.219457891903858,
-  "diff_ret": -0.0011365056075903473,
+  "active_pnl": -111.86000000000058,
+  "active_ret": -0.030129348490238125,
+  "passive_value": 3659.117451013714,
+  "passive_pnl": -53.54165398628629,
+  "passive_ret": -0.014421376289080624,
+  "diff": -58.31834601371429,
+  "diff_ret": -0.0157079722011575,
   "avg_net_exposure": null,
   "matched_ret": null,
   "matched_pnl": null,
   "skill_ret": null,
-  "max_drawdown": 0.0,
+  "max_drawdown": -0.00751380106393662,
   "daily_vol": null
  },
  "series": [
@@ -142,6 +142,13 @@
    "spy": -34.65,
    "ours_pct": -0.010472275942316292,
    "spy_pct": -0.009332931105999472
+  },
+  {
+   "date": "2026-12-07",
+   "ours": -112.07,
+   "spy": -53.54,
+   "ours_pct": -0.030185904445868997,
+   "spy_pct": -0.014420927313570324
   }
  ]
 }
