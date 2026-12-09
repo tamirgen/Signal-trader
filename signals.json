@@ -10675,5 +10675,488 @@
     "speakers": "Gili"
    }
   ]
+ },
+ {
+  "id": "micha-stocks-2026-12-08-2976",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-08",
+  "title": "ג'נסן, למה? 🚨 ג'ים קרמר נשבר בשידור — האיתות לתחתית באנבידיה?",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/ep-e3trfnn",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796827030858,
+  "summary": "Micha recaps a modestly positive US session (Nasdaq +0.86%, S&P +0.45%, Russell -0.35%) ahead of a Fed decision where he cites a 95% chance of a 25bp hike, with CPI due shortly after. He notes cybersecurity stocks rising on encryption-cracking fears and Tesla bouncing off a multi-touch trendline. He also covers SMCI's denial of links to Chinese firm Megaspeed and after-hours earnings moves in Lululemon, Synopsys and 'AV'. The main segment compares Jim Cramer's on-air capitulation over Jensen Huang to his 2022 Meta capitulation near $100, after which Meta rallied to roughly $770-790. Micha suggests NVIDIA may have bottomed as long as it holds above $124.5.",
+  "themes": [
+   {
+    "theme": "Contrarian 'Cramer capitulation' bottom signal for NVIDIA",
+    "market_impact": "Possible sentiment bottom for NVDA if the $124.5 support holds, by analogy to Meta in 2022."
+   },
+   {
+    "theme": "Fed rate hike and hawkish/dovish tone, followed by CPI",
+    "market_impact": "A 25bp hike is seen as near-certain (95%); market direction hinges on forward guidance and CPI."
+   },
+   {
+    "theme": "Cybersecurity strength on encryption-cracking fears tied to AI (Anthropic/Claude)",
+    "market_impact": "Supportive for cybersecurity stocks."
+   },
+   {
+    "theme": "AI chip export/China diversion concerns",
+    "market_impact": "Pressure on SMCI amid allegations involving Megaspeed."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-08/09 (within hours of recording)",
+    "event": "FOMC rate decision, expected 25bp hike, plus updates on the Fed's committees",
+    "related_assets": "US equities, rates"
+   },
+   {
+    "date": "Following day after Fed decision",
+    "event": "CPI release",
+    "related_assets": "US equities, rates"
+   },
+   {
+    "date": "2026-12-08",
+    "event": "Earnings after close: Lululemon, Synopsys, AV",
+    "related_assets": "LULU, SNPS"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Jim Cramer's on-air capitulation over Jensen Huang resembles his 2022 capitulation on Meta, which marked a bottom. Micha says that as long as NVDA holds above 124.5 this may have been the bottom, while stressing it is hard to know.",
+    "quote": "כל עוד NVIDia שומרת מעל 124 וחצי יכול מאוד להיות שההופעה ההרואית של ג'ים קרמר ההופעה הדרמטית שלא משאירה מקום לספק יכול מאוד להיות שזה היה תחתית",
+    "timestamp": "8:42"
+   },
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bearish",
+    "speaker": "Jim Cramer",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "As described by Micha, Cramer found it very hard to defend Jensen Huang's congressional testimony and effectively capitulated on air.",
+    "quote": "היה לו מאוד קשה להגן עליו והוא עובר",
+    "timestamp": "6:03"
+   },
+   {
+    "asset": "Meta Platforms",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "META",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Historical example: Cramer capitulated on Meta near $100 in 2022, after which the stock rose to about $770-790.",
+    "quote": "המניה עלתה מ100 ל770 או 790",
+    "timestamp": "4:09"
+   },
+   {
+    "asset": "Tesla",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "TSLA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Tesla keeps falling but stopped exactly on a trendline that has been touched repeatedly since July 29, which Micha sees as technically significant.",
+    "quote": "טסלה ירדה במהלך המסחר ב0.93, אבל איפה היא נעצרה? היא נעצרה על הקו",
+    "timestamp": "1:21"
+   },
+   {
+    "asset": "Cybersecurity stocks",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CIBR, HACK",
+    "catalyst_date": "",
+    "reasoning": "The sector keeps rising on fears of encryption cracking, with Anthropic saying it will block companies using Claude to break encryption.",
+    "quote": "סייבר סיקיוריטי ממשיך לעלות על רקע החששות מפיצוח הצפנות",
+    "timestamp": "1:05"
+   },
+   {
+    "asset": "Super Micro Computer",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SMCI",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "There are concerns that a co-founder diverted chips to Chinese firm Megaspeed; the company denies any ties since February 2025.",
+    "quote": "יש חשש שאחד המייסדים של החברה העביר את השבבים למגה ספיד",
+    "timestamp": "2:35"
+   },
+   {
+    "asset": "Lululemon",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "LULU",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-08 earnings",
+    "reasoning": "Down 5% after hours on weaker guidance.",
+    "quote": "לולולמון בתחזית פחות טובה יורד ב5%",
+    "timestamp": "3:52"
+   },
+   {
+    "asset": "Synopsys",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SNPS",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-08 earnings",
+    "reasoning": "Up 6.6% after hours following earnings.",
+    "quote": "סינופסיס עולה ב 6.6",
+    "timestamp": "3:52"
+   },
+   {
+    "asset": "AV (unclear company)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "AVAV",
+    "catalyst_date": "2026-12-08 earnings",
+    "reasoning": "Up 14.5% after a strong report.",
+    "quote": "אב אב עולה ב14 וחצי אחוז אחרי דוח חזק מבחינתה",
+    "timestamp": "3:52"
+   },
+   {
+    "asset": "Fed funds rate",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "FOMC decision within hours; CPI following day",
+    "reasoning": "He expects a 25bp hike and says the key question is how hawkish or dovish the Fed chair will be.",
+    "quote": "הפד הולך לעלות ריבית ב25 נקודות בסיס השאלה הגדולה זה כמה ניצי או יוני יהיה נגיד הפד",
+    "timestamp": "9:15"
+   }
+  ],
+  "published_at": "2026-12-09T03:30:01+00:00",
+  "retrieved_at": "2026-12-09T14:37:10+00:00",
+  "transcript_sha256": "3287a54d80df50942e844ae62d5d2c628561e078044b04c9aeb25844e3a187c8",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "Cybersecurity stocks are rising on fears that AI models such as Claude could be used to crack encryption, with Anthropic saying it will block companies that use Claude for this.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "AI-enabled encryption-cracking fears -> enterprises and governments speed up security and post-quantum/crypto upgrades -> higher spending and stronger sentiment for cybersecurity vendors",
+    "invalidation": "The encryption-cracking concern fades or is shown to be overhyped, and CIBR/HACK give back recent gains or underperform the Nasdaq over the next months.",
+    "picks": [
+     "CIBR",
+     "CRWD"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Allegations that AI chips were diverted to Chinese firm Megaspeed via an SMCI co-founder, together with criticism of Jensen Huang's congressional testimony, are raising AI chip export-control scrutiny.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Chip diversion allegations -> tighter export enforcement and congressional pressure -> risk to China-related AI chip sales and sentiment for AI hardware names",
+    "invalidation": "No new export restrictions or enforcement follow, and NVDA holds above the $124.5 support while SMH recovers.",
+    "picks": [],
+    "speakers": "Micha; Jim Cramer (as described)"
+   }
+  ]
+ },
+ {
+  "id": "joseph-carlson-show-2026-12-08-8fe8",
+  "podcast": "Joseph Carlson Show",
+  "source": "Podcasts",
+  "date": "2026-12-08",
+  "title": "Four Stocks To Consider Buying For 2027",
+  "url": "https://podcasters.spotify.com/pod/show/joseph-carlson21/episodes/Four-Stocks-To-Consider-Buying-For-2027-e3tr7sd",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1796827077408,
+  "summary": "Joseph Carlson presents four stocks he owns and considers best positioned for 2027: Amazon (his top pick again, a 12% position, with a stated $350 fair value driven by AI/robotics margin expansion plus AWS), Meta (a 12% position he started buying in 2026; cheap at ~19.4x forward P/E with ~26-27% revenue growth and accelerating Muse adoption), Brinker International/Chili's (a new holding; 15x forward P/E and a turnaround attacking overpriced fast food), and TSMC (a recent buy; the foundry for all AI chip designers). He views Salesforce and Intuit as weakened by AI disruption. His 'fail of the week' slams Carl Icahn and Icahn Enterprises (IEP) for share-funded dividends and debt, predicting Icahn could lose all his wealth.",
+  "themes": [
+   {
+    "theme": "AI-driven robotics and automation expanding margins at labor-intensive companies",
+    "market_impact": "Bullish for Amazon via last-mile delivery automation and operating leverage."
+   },
+   {
+    "theme": "AI-insulated consumer platforms vs. AI-disrupted software",
+    "market_impact": "Bullish for Meta; bearish for SaaS names like Salesforce and Intuit facing disintermediation from AI agents and plugins."
+   },
+   {
+    "theme": "Casual dining value proposition vs. overpriced fast food",
+    "market_impact": "Bullish for Chili's (EAT) on traffic gains and potential multiple expansion; negative read-through for fast food chains."
+   },
+   {
+    "theme": "Foundry wins regardless of which chip designer wins",
+    "market_impact": "Bullish for TSMC as hyperscaler custom chips and NVIDIA/AMD all need its wafers."
+   },
+   {
+    "theme": "Value-destructive capital allocation at Icahn Enterprises",
+    "market_impact": "Bearish for IEP due to declining revenue, dilution-funded dividends, and heavy debt."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027",
+    "event": "Scaling of Amazon robotic last-mile delivery (van-deployed delivery robots under test)",
+    "related_assets": "AMZN"
+   },
+   {
+    "date": "Ongoing (record daily downloads Nov 22)",
+    "event": "Accelerating Muse AI adoption and integration into Meta hardware (glasses, CarPlay)",
+    "related_assets": "META"
+   },
+   {
+    "date": "2027",
+    "event": "Potential re-rating of Chili's multiple toward Cheesecake Factory's ~20x forward P/E",
+    "related_assets": "EAT"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Amazon",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "2027 and multi-year",
+    "claim_type": "opinion",
+    "stance": "recommends_buy",
+    "target_price": "$350",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He sees Amazon as the true robotics play, with AI-driven automation of delivery and warehouses expanding margins, plus AWS leadership, while trading at only ~25x earnings with 20-25% potential EPS growth. It is a 12% position, which he deliberately overweights.",
+    "quote": "I believe Amazon should easily trade at $350 given the fact that it has a robotics play that's massive.",
+    "timestamp": "02:30"
+   },
+   {
+    "asset": "Meta Platforms",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "META",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He says Meta is cheap at a 19.4x forward P/E despite ~26-27% revenue growth, is insulated from AI disruption, and has a story strengthened by Muse's accelerating adoption. He built a 12% position starting in early 2026.",
+    "quote": "Now looking at Meta today, the stock is exceptionally cheap.",
+    "timestamp": "18:34"
+   },
+   {
+    "asset": "Brinker International (Chili's)",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "2027 and beyond",
+    "claim_type": "opinion",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "EAT",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Trades at a 15x forward P/E with a ~7% free cash flow yield, and its value meals are taking share from overpriced fast food. Re-rating to Cheesecake Factory's ~20x would imply a 30-40% gain; he notes restaurant risk.",
+    "quote": "if it closes that gap and moves up to a 20 from a 15, then you have a 30 to 40% gain in the stock right away.",
+    "timestamp": "30:18"
+   },
+   {
+    "asset": "TSMC",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "next ten years / 2027",
+    "claim_type": "opinion",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "TSM",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Growing about 40% a year with an improved valuation, TSMC will manufacture chips for every designer (NVIDIA, AMD, hyperscalers) regardless of who wins share. It is his most recent buy.",
+    "quote": "So I see it as a no brainer with the valuation at an attractive level.",
+    "timestamp": "36:48"
+   },
+   {
+    "asset": "Salesforce",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRM",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He says Salesforce faces more AI disruption and disintermediation, e.g. from Claude plugins, and is comparatively weaker than five years ago.",
+    "quote": "It's difficult to argue that Salesforce and Intuit are stronger companies today than they were five years ago.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Intuit",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "INTU",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He believes AI tools like Claude plugins threaten Intuit's livelihood, making it comparatively weaker.",
+    "quote": "There's Claude that's coming out with new plugins every other day that threatens the livelihood of an Intuit or Salesforce.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Icahn Enterprises",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "IEP",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He cites declining revenue from low-quality businesses, dividends funded by massive share issuance, and debt exceeding cash with no cash flow. He predicts Icahn could lose all his wealth soon.",
+    "quote": "It is the worst investment you could possibly make.",
+    "timestamp": "38:00"
+   },
+   {
+    "asset": "Fast food chains",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "MCD, WEN",
+    "catalyst_date": "",
+    "reasoning": "He says fast food chains like McDonald's and Wendy's have overpriced their food, letting casual dining like Chili's take share.",
+    "quote": "the management of Chili's understands that McDonald's has overpriced their food, that Wendy's, that all of these places have overpriced their food.",
+    "timestamp": ""
+   },
+   {
+    "asset": "NVIDIA and AMD",
+    "sentiment": "mixed",
+    "speaker": "Joseph Carlson",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "NVDA, AMD",
+    "catalyst_date": "",
+    "reasoning": "He expects hyperscaler custom chips to take market share from NVIDIA and AMD over time, though both will be fine.",
+    "quote": "I believe that the hyperscalers like Google and Amazon will take market share from NVIDIA and AMD over time. NVIDIA and AMD will be fine as well",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-08T21:30:05+00:00",
+  "retrieved_at": "2026-12-09T14:37:57+00:00",
+  "transcript_sha256": "95f178cefcc1d5a5353305d8851937d2b4e07320019976ced2a26599320a286d",
+  "theme_ideas": [
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "AI chip demand keeps broadening, with hyperscaler custom chips joining NVIDIA and AMD GPUs, and all of them need TSMC's leading-edge foundry capacity; TSMC is cited as growing about 40% a year.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Hyperscalers and GPU vendors keep raising AI compute spending -> more chip designs are made at TSMC whichever designer wins share -> foundry revenue and margins rise, and the wider semi supply chain benefits",
+    "invalidation": "Hyperscalers cut AI capex guidance for 2027, TSMC monthly revenue growth slows sharply, or a Taiwan geopolitical shock disrupts supply.",
+    "picks": [
+     "SMH",
+     "TSM"
+    ],
+    "speakers": "Joseph Carlson"
+   },
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "AI agents and plugins (e.g. Claude plugins) are seen cutting traditional SaaS vendors such as Salesforce and Intuit out of the customer relationship.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "AI agents and plugins do the work that SaaS products used to do -> pricing power and seat growth weaken for incumbent software vendors -> valuations of the software basket (IGV) compress relative to AI platform owners",
+    "invalidation": "SaaS incumbents show accelerating revenue and net retention driven by their own AI products in 2027.",
+    "picks": [],
+    "speakers": "Joseph Carlson"
+   }
+  ]
  }
 ]
