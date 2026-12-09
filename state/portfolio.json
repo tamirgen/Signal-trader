@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-09T20:08:06.695484+00:00",
- "market_open": true,
+ "updated_at": "2026-12-09T21:13:01.149155+00:00",
+ "market_open": false,
  "today": "2026-12-09",
  "account": {
-  "equity": 9870.089999999997,
+  "equity": 9878.5,
   "last_equity": 9898.138732939711,
-  "cash": 6287.401748999997,
-  "buying_power": 6287.401748999997,
-  "long_mv": 3582.75,
+  "cash": 6287.3376260000005,
+  "buying_power": 6287.3376260000005,
+  "long_mv": 3591.16,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 101073.66
+  "raw_equity": 101082.07
  },
  "positions": [
   {
@@ -18,70 +18,70 @@
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 248.8191,
-   "value": 584.784534,
-   "pnl": 84.794534,
-   "day_pct": -0.0327
+   "last": 247.6,
+   "value": 581.919357,
+   "pnl": 81.929357,
+   "day_pct": -0.03744
   },
   {
    "symbol": "CIBR",
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 109.99,
-   "value": 573.271136,
-   "pnl": 73.281136,
-   "day_pct": -0.02266
+   "last": 109.59,
+   "value": 571.186324,
+   "pnl": 71.196324,
+   "day_pct": -0.02621
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 650.74,
-   "value": 508.905265,
-   "pnl": 8.915265,
-   "day_pct": 0.00155
+   "last": 653.4784,
+   "value": 511.046806,
+   "pnl": 11.056806,
+   "day_pct": 0.00577
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 350.2,
-   "value": 491.256244,
-   "pnl": -8.733756,
-   "day_pct": -0.01087
+   "last": 351.84,
+   "value": 493.556816,
+   "pnl": -6.433184,
+   "day_pct": -0.00624
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 570.62,
-   "value": 491.238242,
-   "pnl": -8.751758,
-   "day_pct": -0.01169
+   "last": 570.9,
+   "value": 491.47929,
+   "pnl": -8.51071,
+   "day_pct": -0.01121
   },
   {
    "symbol": "SMH",
    "side": "long",
    "qty": 1.122160876,
    "avg_entry": 445.56,
-   "last": 430.34,
-   "value": 482.910711,
-   "pnl": -17.079289,
-   "day_pct": 0.01757
+   "last": 436.0,
+   "value": 489.262142,
+   "pnl": -10.727858,
+   "day_pct": 0.03095
   },
   {
    "symbol": "NVDA",
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 131.92,
-   "value": 450.322119,
-   "pnl": -49.667881,
-   "day_pct": 0.01586
+   "last": 132.62,
+   "value": 452.711639,
+   "pnl": -47.278361,
+   "day_pct": 0.02125
   }
  ],
  "halt": null,
@@ -94,7 +94,7 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 721.955,
+ "spy": 724.61,
  "window": {
   "state": "running",
   "day": 5,
@@ -115,19 +115,19 @@
  },
  "summary": {
   "budget": 10000.0,
-  "nav": 9870.089999999997,
-  "equity": 9870.089999999997,
-  "cash": 6287.401748999997,
-  "put_to_work": 3582.688251,
+  "nav": 9878.5,
+  "equity": 9878.5,
+  "cash": 6287.3376260000005,
+  "put_to_work": 3591.162374,
   "capital": 3712.659105,
   "baseline_equity": 10000.0,
-  "active_pnl": -129.9100000000035,
-  "active_ret": -0.03499109299451922,
-  "passive_value": 3646.6664909121864,
-  "passive_pnl": -65.99261408781376,
-  "passive_ret": -0.017775026529890294,
-  "diff": -63.91738591218973,
-  "diff_ret": -0.017216066464628924,
+  "active_pnl": -121.5,
+  "active_ret": -0.03272587020886745,
+  "passive_value": 3660.0771599059212,
+  "passive_pnl": -52.58194509407895,
+  "passive_ret": -0.014162879921634751,
+  "diff": -68.91805490592105,
+  "diff_ret": -0.018562990287232697,
   "avg_net_exposure": null,
   "matched_ret": null,
   "matched_pnl": null,
@@ -159,10 +159,10 @@
   },
   {
    "date": "2026-12-09",
-   "ours": -129.91,
-   "spy": -65.99,
-   "ours_pct": -0.03499108455931866,
-   "spy_pct": -0.017774318143864508
+   "ours": -121.53,
+   "spy": -52.58,
+   "ours_pct": -0.032733942779570445,
+   "spy_pct": -0.014162352598945232
   }
  ]
 }

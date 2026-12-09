@@ -11158,5 +11158,437 @@
     "speakers": "Joseph Carlson"
    }
   ]
+ },
+ {
+  "id": "chip-stock-investor-2026-12-09-0326",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2026-12-09",
+  "title": "Should NVIDIA Investors Worry About OpenAI Right Now?",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Should-NVIDIA-Investors-Worry-About-OpenAI-Right-Now-e3tqnm3",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1796850716095,
+  "summary": "The hosts examine whether recent AI-trade worries should change the NVIDIA thesis, covering a House Foreign Affairs Committee transcript on NVIDIA's China sales, China's rejection of the H200, internal control weaknesses, and the delayed Q3 10-Q due December 9. They cite an unconfirmed WSJ report that OpenAI's annualized revenue stalled at about $50B against roughly $750B in compute commitments. They then map OpenAI exposure across Microsoft, Oracle, CoreWeave, Amazon, Cerebras, NVIDIA, AMD and Broadcom. They argue the real story is debt markets pushing hyperscalers and neoclouds to rely less on debt, which they see as healthy; they keep holding NVIDIA ('panic early or not at all') and flag Oracle's December 14 report as the next hard read on OpenAI.",
+  "themes": [
+   {
+    "theme": "Debt markets forcing AI infrastructure deleveraging",
+    "market_impact": "Pressure on highly levered AI infrastructure names (Oracle, CoreWeave) and a shift toward alternative funding such as customer prepayments; hosts view this as healthy if compute demand softens."
+   },
+   {
+    "theme": "OpenAI revenue plateau and counterparty concentration risk",
+    "market_impact": "Backlogs at Microsoft, Oracle, CoreWeave, Amazon, Cerebras and chip designers (NVIDIA, AMD, Broadcom) are heavily tied to OpenAI, raising risk if its revenue stalls."
+   },
+   {
+    "theme": "NVIDIA governance and China export scrutiny",
+    "market_impact": "Ongoing government scrutiny, internal control weaknesses and the cancelled H200 China sales weigh on NVIDIA sentiment; the 10-Q filing is a possible short-term clarifier."
+   },
+   {
+    "theme": "AI build-out remains real",
+    "market_impact": "Hosts see the selloff as healthy turbulence rather than an end to AI infrastructure demand."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-09",
+    "event": "NVIDIA files delayed Q3 FY2027 10-Q",
+    "related_assets": "NVDA"
+   },
+   {
+    "date": "2026-12-14",
+    "event": "Oracle Q2 FY2027 earnings report, an upstream read on OpenAI demand",
+    "related_assets": "ORCL, OpenAI, MSFT, CRWV, NVDA"
+   },
+   {
+    "date": "ongoing",
+    "event": "OpenAI private funding round seeking $20B at a $1.25T valuation",
+    "related_assets": "OpenAI, MSFT, AMZN, NVDA"
+   },
+   {
+    "date": "2027",
+    "event": "OpenAI's delayed IPO",
+    "related_assets": "OpenAI"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "mixed",
+    "speaker": "Speaker 0",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "hold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-09 10-Q filing",
+    "reasoning": "They are holding despite government scrutiny of China sales, governance failures, internal control weaknesses and the risk from guaranteeing up to $105B of OpenAI data center leases. They expect the 10-Q filing to be a short-term positive.",
+    "quote": "Panic early or not at all. So we're holding the course here on NVIDIA, waiting to see what happens and some further clarification on the path forward from their management team.",
+    "timestamp": ""
+   },
+   {
+    "asset": "NVIDIA H200 China sales",
+    "sentiment": "bearish",
+    "speaker": "Speaker 0",
+    "confidence": "high",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "China rejected the H200 and NVIDIA removed it from guidance, so the chip is effectively cancelled.",
+    "quote": "this is essentially the proof that China said we don't want this chip",
+    "timestamp": ""
+   },
+   {
+    "asset": "Super Micro Computer",
+    "sentiment": "bearish",
+    "speaker": "Speaker 0",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SMCI",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "A former NVIDIA executive's relationship with a Super Micro sales leader is under internal investigation, and the hosts have flagged issues with the company for years.",
+    "quote": "Super Micro strikes again. No surprise there. We've been calling out issues with that company for years now",
+    "timestamp": ""
+   },
+   {
+    "asset": "OpenAI",
+    "sentiment": "bearish",
+    "speaker": "Speaker 0",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-14 Oracle earnings",
+    "reasoning": "Reported revenue has plateaued at $50B against about $750B in compute commitments, the latest model release got a mixed reception, and its funding round and IPO look difficult after the Anthropic IPO absorbed liquidity.",
+    "quote": "Obviously, that is going to be difficult, especially after the Anthropic IPO last month sopped up so much liquidity both in private markets and public markets.",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI infrastructure build-out",
+    "sentiment": "bullish",
+    "speaker": "Speaker 0",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Despite the turmoil, they believe the infrastructure build-out is real and ongoing, and that the selloff is healthy turbulence.",
+    "quote": "we view it as a healthy thing as the data continues to point to AI absolutely being the real deal",
+    "timestamp": ""
+   },
+   {
+    "asset": "Hyperscaler and neocloud debt financing",
+    "sentiment": "bullish",
+    "speaker": "Speaker 0",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "They argue the bond market is signaling over-reliance on debt, and that shifting away from debt is healthy protection if compute demand hits a soft patch.",
+    "quote": "if we do hit a soft patch in computing demand, well, slowing down in the use of debt is a really good thing should that happen",
+    "timestamp": ""
+   },
+   {
+    "asset": "Oracle",
+    "sentiment": "mixed",
+    "speaker": "Speaker 0",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ORCL",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-14 earnings",
+    "reasoning": "About 50% of its $664B backlog is OpenAI and debt rose to $125B from $91B. However, it says it is fully funded through FY2030, with operating cash flow funding future build-out.",
+    "quote": "Oracle really has this really crazy $664,000,000,000 backlog that they just reported.",
+    "timestamp": ""
+   },
+   {
+    "asset": "CoreWeave",
+    "sentiment": "bearish",
+    "speaker": "Speaker 0",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRWV",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Debt jumped to about $47B from $13.8B a year ago, the bond market reacted negatively, and about 17% of its backlog is tied to OpenAI.",
+    "quote": "Courtweave, another one that has not been in the news for great reasons, specifically because of the bond market's reaction to its debt.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Microsoft",
+    "sentiment": "neutral",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MSFT",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "About 45% of its $281B cloud backlog is estimated to be OpenAI, but its net debt change looks manageable.",
+    "quote": "Microsoft's net debt change seems to be manageable, 7,700,000,000.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Amazon",
+    "sentiment": "neutral",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "AWS has a $38B OpenAI deal that could expand by $100B, a $578B backlog, and a $50B investment in OpenAI preferred stock, creating meaningful exposure.",
+    "quote": "Amazon did invest 50,000,000,000 into OpenAI preferred stock",
+    "timestamp": ""
+   },
+   {
+    "asset": "AMD",
+    "sentiment": "neutral",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "AMD is exposed to OpenAI through a deal for up to 6 gigawatts of MI450 systems plus a warrant for up to 160M shares.",
+    "quote": "up to six gigawatts of m I four fifty GPU accelerator systems",
+    "timestamp": ""
+   },
+   {
+    "asset": "Broadcom",
+    "sentiment": "neutral",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Broadcom is exposed to OpenAI through 10 gigawatts of custom accelerators, with initial rollouts running through early 2027.",
+    "quote": "10 gigawatts of custom accelerators, the jalapeno chips from Broadcom",
+    "timestamp": ""
+   },
+   {
+    "asset": "Cerebras",
+    "sentiment": "neutral",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "CBRS",
+    "catalyst_date": "",
+    "reasoning": "Roughly 30% of revenue comes from OpenAI; the $26B backlog is good, but a large chunk is likely OpenAI.",
+    "quote": "Cerebras did report in q three that they have a $26,000,000,000 backlog, so that is good, but a big chunk of that is likely OpenAI",
+    "timestamp": ""
+   },
+   {
+    "asset": "Google",
+    "sentiment": "bullish",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "GOOGL",
+    "catalyst_date": "",
+    "reasoning": "Google's growing AI lab and open models may take share from OpenAI, and it is competing in AI advertising.",
+    "quote": "going the way of Google and its growing AI lab and open model AI systems",
+    "timestamp": ""
+   },
+   {
+    "asset": "Nebius",
+    "sentiment": "bullish",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "NBIS",
+    "catalyst_date": "",
+    "reasoning": "Its use of customer prepayments to fund infrastructure is cited as an example of the healthy shift away from debt.",
+    "quote": "kind of like when we discussed Nebius and the prepayments that they were getting from customers to help fund that infrastructure",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-09T07:43:14+00:00",
+  "retrieved_at": "2026-12-09T21:11:56+00:00",
+  "transcript_sha256": "7b776a8533829eff2c908dc5c52b299b9a3f61d54edc7da5b6eb2b0404cadcc8",
+  "theme_ideas": [
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Hosts argue the AI infrastructure build-out remains real and ongoing, and see the current selloff over OpenAI and debt worries as healthy turbulence rather than the end of compute demand.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Continued hyperscaler and neocloud data center build-out -> sustained GPU, custom accelerator and memory orders -> chip designers and foundries recover from the sentiment-driven selloff",
+    "invalidation": "Hyperscalers or neoclouds cut capex guidance, Oracle's Dec 14 report shows OpenAI-linked backlog shrinking, or OpenAI fails to raise its $20B round and scales back compute commitments.",
+    "picks": [
+     "SMH",
+     "NVDA"
+    ],
+    "speakers": "Speaker 0"
+   },
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "An unconfirmed WSJ report says OpenAI's annualized revenue has stalled near $50B against about $750B in compute commitments, which concentrates counterparty risk in cloud backlogs.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "OpenAI revenue plateau -> doubts about its ability to pay for committed compute -> backlog quality questioned at Oracle (~50% OpenAI) and Microsoft (~45%) -> multiple compression for cloud platforms",
+    "invalidation": "Oracle's Dec 14 earnings confirm OpenAI demand and funding, or OpenAI closes its $1.25T-valuation round smoothly and its revenue reaccelerates.",
+    "picks": [],
+    "speakers": "Speaker 0"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "Bond markets are pushing back on highly levered AI infrastructure players such as CoreWeave and Oracle, forcing a shift away from debt toward prepayments and operating cash flow.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Tighter debt financing for neoclouds and hyperscalers -> slower or more cautious data center construction -> softer near-term orders for power, cooling and colocation",
+    "invalidation": "Credit spreads for AI infrastructure issuers tighten again, or alternative funding such as customer prepayments fully replaces debt with no slowdown in build schedules.",
+    "picks": [],
+    "speakers": "Speaker 0"
+   }
+  ]
+ },
+ {
+  "id": "masters-in-business-2026-12-09-7f1f",
+  "podcast": "Masters in Business",
+  "source": "Masters in Business",
+  "date": "2026-12-09",
+  "title": "At The Money: How Can Artists Also Be Investors?",
+  "url": "https://omny.fm/shows/masters-in-business/at-the-money-how-can-artists-also-be-investors",
+  "transcript_source": "feed transcript",
+  "savedAt": 1796850728544,
+  "summary": "Barry Ritholtz interviews AJ Ayers, co-founder of Brooklyn Fi and author of 'Creative Money,' about personal finance for artists, freelancers and entrepreneurs. The discussion centers on behavioral finance: handling windfalls (spend 1% on something intentional, protect mental health), rejecting rigid budgets, and pricing services correctly. Ayers favors steering clients from rental properties toward the stock market. For concentrated stock positions, she recommends a structured, price-agnostic selling plan, such as selling about 5% a quarter over five years. She also urges business owners to plan exits and succession early.",
+  "themes": [
+   {
+    "theme": "Diversifying concentrated stock positions via structured, price-agnostic selling plans",
+    "market_impact": "Steady, rules-based selling of founder and employee equity; no specific asset signal"
+   },
+   {
+    "theme": "Preference for public equities over rental real estate for individual investors",
+    "market_impact": "Mildly supportive of broad stock market allocation versus direct property investing"
+   },
+   {
+    "theme": "Business succession and exit planning",
+    "market_impact": "Owner-dependent small businesses risk being sold at deep discounts without planning; no tradable signal"
+   }
+  ],
+  "catalysts": [],
+  "mentions": [
+   {
+    "asset": "Stock market (broad equities)",
+    "sentiment": "bullish",
+    "speaker": "AJ Ayers",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "As an advisor, she tries to get clients to put money in the stock market rather than buying rental properties, implying a preference for public equities for long-term investing.",
+    "quote": "How do I get this person to stop buying rental properties and put money in the stock market?",
+    "timestamp": ""
+   },
+   {
+    "asset": "Rental properties (direct real estate investing)",
+    "sentiment": "bearish",
+    "speaker": "AJ Ayers",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "She views buying rental properties as an inferior choice to stock market investing for her clients.",
+    "quote": "How do I get this person to stop buying rental properties and put money in the stock market?",
+    "timestamp": ""
+   },
+   {
+    "asset": "Concentrated single-company stock positions",
+    "sentiment": "bearish",
+    "speaker": "AJ Ayers",
+    "confidence": "medium",
+    "horizon": "5 years",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "She advises gradually diversifying concentrated holdings with a structured, price-agnostic plan to reduce risk while capturing price diversity.",
+    "quote": "if we sell maybe just 5% a quarter for the next five years, we're going to be slowly diversifying",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-09T19:38:28+00:00",
+  "retrieved_at": "2026-12-09T21:12:08+00:00",
+  "transcript_sha256": "9387683f8cbbbace2be53f4fe30b21a2b05d4f0faf0c96357e4645996e24220b",
+  "theme_ideas": []
  }
 ]
