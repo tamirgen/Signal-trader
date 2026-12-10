@@ -11590,5 +11590,288 @@
   "retrieved_at": "2026-12-09T21:12:08+00:00",
   "transcript_sha256": "9387683f8cbbbace2be53f4fe30b21a2b05d4f0faf0c96357e4645996e24220b",
   "theme_ideas": []
+ },
+ {
+  "id": "micha-stocks-2026-12-09-9de4",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-09",
+  "title": "הפד העלה ריבית — ומסמן עוד עד 75 נקודות בסיס 🚨 ומה קורה עם אנבידיה וברודקום?",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/75-e3ttmak",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796913463336,
+  "summary": "Micha reports that the Fed under Kevin Warsh raised rates by 25 bps with a hawkish tone. The dot plot implies another 50-75 bps of hikes in 2027, and Trump publicly attacked the Fed. Despite this, the Nasdaq and Russell closed higher; materials and industrials led while health care and consumer staples lagged. He also covers Nvidia's 10-Q (governance fixes, export probes and possible fines), Adobe falling on weak guidance, Broadcom rising after a beat, Rivian partnering with Uber on robotaxis, and Bitcoin rising after Google's quantum team said breaking it is not yet practical, all ahead of an imminent CPI print.",
+  "themes": [
+   {
+    "theme": "Hawkish Fed rate hikes with more expected in 2027",
+    "market_impact": "Initially rattled equities and weakened bonds while the dollar briefly firmed. Indices recovered to close flat or up."
+   },
+   {
+    "theme": "Political pressure from Trump on the Fed",
+    "market_impact": "Adds policy uncertainty; Trump is demanding dramatic cuts while the Fed is hiking."
+   },
+   {
+    "theme": "Nvidia governance and regulatory overhang",
+    "market_impact": "The 10-Q calmed investors: no restatements, possible export-related fines, and new board oversight. The stock rose after hours."
+   },
+   {
+    "theme": "Upcoming CPI release",
+    "market_impact": "Could either shock or calm the market given the Fed's hawkish stance."
+   },
+   {
+    "theme": "Autonomous vehicles / robotaxi",
+    "market_impact": "Rivian enters the robotaxi market via an Uber partnership."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-10",
+    "event": "US CPI release (within hours of recording)",
+    "related_assets": "US equity indices, rates, dollar"
+   },
+   {
+    "date": "2027",
+    "event": "Fed dot plot projects 2-3 additional rate hikes (50-75 bps)",
+    "related_assets": "US rates, bonds, equities"
+   },
+   {
+    "date": "unspecified",
+    "event": "Nvidia export investigations (DOJ, SEC, Commerce, states) and possible fines",
+    "related_assets": "NVDA"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Fed policy / US interest rates",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "through 2027",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2027 dot plot hikes",
+    "reasoning": "The Fed hiked 25 bps with a hawkish tone and the dot plot signals another 50-75 bps of hikes. He says investors should be more worried about this than about Nvidia.",
+    "quote": "אבל אתם צריכים להיות קצת יותר מוטרדים מכך שהפד אילת הריבית ב25 נקודות בסיס",
+    "timestamp": "0:48"
+   },
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The 10-Q required no financial restatements and added governance fixes. He expects the export probes to end in a monetary settlement and says Nvidia is fine.",
+    "quote": "אני מעריך שבסוף כל הסיפורים נווידיה יסגר בכסף וזהו",
+    "timestamp": "8:38"
+   },
+   {
+    "asset": "Adobe",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ADBE",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Adobe beat on revenue and profit, but guided 2027 revenue to at most $28.1B versus $29B expected. The stock fell 5% after hours.",
+    "quote": "אז היא בסדר, אדובי קצת פחות",
+    "timestamp": "7:43"
+   },
+   {
+    "asset": "Broadcom",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Broadcom beat on revenue, profit and guidance; only next quarter's free cash flow forecast was slightly below expectations.",
+    "quote": "היא נראית בסדר, היא הכתה בהכנסות, היא הכתה ברווחיות, היא הכתה בתחזיות",
+    "timestamp": "7:43"
+   },
+   {
+    "asset": "Rivian",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "1-2 years",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "RIVN",
+    "ticker_inferred": "UBER",
+    "catalyst_date": "",
+    "reasoning": "Rivian is partnering with Uber to launch a dedicated robotaxi. He finds it interesting to watch how the autonomous market develops but draws no direction.",
+    "quote": "זה יהיה מאוד מעניין בשנה, שנתיים הקרובות איך כל השוק הזה יתפתח",
+    "timestamp": "7:00"
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Bitcoin rose 5.6% after Google's quantum team said breaking it is theoretically possible but not practical yet. He says it is hard to know whether the gain will last.",
+    "quote": "האם זה יימשך ככה לעוד כמה ימים או לעוד כמה שבועות או חודשים? קשה מאוד לדעת",
+    "timestamp": "6:24"
+   },
+   {
+    "asset": "US equity indices (year-end rally)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY,QQQ",
+    "catalyst_date": "CPI release",
+    "reasoning": "Buyers stepped in after hours despite the hawkish Fed. He tentatively hopes for a year-end rally, while noting CPI could shock or calm the market.",
+    "quote": "יותר חשוב שבמהלך המסחר המדדים יעלו ואולי אולי נקבל רעל לסוף שנה",
+    "timestamp": "11:30"
+   },
+   {
+    "asset": "Oil",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He reports oil weakening to around 81-82.",
+    "quote": "החלשות של הדלק",
+    "timestamp": "5:47"
+   },
+   {
+    "asset": "Gold",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He reports gold strengthening to 3832.",
+    "quote": "וגם התחזקות של הזהב 3832",
+    "timestamp": "5:47"
+   },
+   {
+    "asset": "US dollar",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The dollar strengthened while the Fed spoke and weakened later.",
+    "quote": "שמתחזק זה הדולר, הדולר מתחזק ל1045",
+    "timestamp": "5:47"
+   },
+   {
+    "asset": "US Treasury bonds",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Bonds weakened somewhat after the hawkish Fed announcement.",
+    "quote": "ודווקא האגחים בעקבות הודעת הפד קצת נחלשים",
+    "timestamp": "5:47"
+   }
+  ],
+  "published_at": "2026-12-10T03:30:00+00:00",
+  "retrieved_at": "2026-12-10T14:37:43+00:00",
+  "transcript_sha256": "d0b6270510bca9366530f4511e1735af2107859a1f2e86b2ff0a254e17f1e5ee",
+  "theme_ideas": [
+   {
+    "theme": "banks_rates_up",
+    "event": "The Fed under Warsh hiked rates by 25 bps with a hawkish tone, and the dot plot signals another 50-75 bps of hikes in 2027.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Fed hikes and signals more -> higher-for-longer short rates lift asset yields -> bank net interest margins and earnings expectations improve",
+    "invalidation": "A soft CPI print or Fed backtracking on the 2027 hikes, a sharply flattening or inverted curve that squeezes margins, or credit stress showing up in bank results.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "The Fed is hiking and projects 2-3 more hikes in 2027, and bonds weakened after the announcement.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Hawkish hikes -> higher Treasury and mortgage rates -> weaker housing affordability and lower long-bond prices",
+    "invalidation": "A soft CPI or a political or Fed pivot toward cuts that pulls mortgage rates lower.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "gold_safe_haven",
+    "event": "Trump publicly attacked the Fed and demanded dramatic cuts while it hikes, adding policy uncertainty, and gold strengthened to about 3832.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Political pressure on Fed independence -> policy uncertainty and currency/credibility worries -> safe-haven demand for gold",
+    "invalidation": "Gold falls as rising real rates from continued hikes dominate, or the political conflict with the Fed fades.",
+    "picks": [
+     "GLD",
+     "NEM"
+    ],
+    "speakers": "Micha"
+   }
+  ]
  }
 ]
