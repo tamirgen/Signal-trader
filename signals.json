@@ -11873,5 +11873,199 @@
     "speakers": "Micha"
    }
   ]
+ },
+ {
+  "id": "chip-stock-investor-2026-12-10-2772",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2026-12-10",
+  "title": "The Market Doesn't Believe Marvell's $35 EPS Target",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/The-Market-Doesnt-Believe-Marvells-35-EPS-Target-e3tuqmb",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1796937105146,
+  "summary": "Chip Stock Investor reviews Marvell's Q3 FY2027 results: revenue of $3.16B (+52% YoY) and data center revenue +75%. Guidance for FY2028 revenue was raised to $22B, from $18B two quarters ago, and already bakes in an expected calendar-2028 hyperscaler capex slowdown. The hosts cover Marvell's 'scale-in' and co-packaged optics roadmap, its pivot from UALink to Ethernet, a new tier-one XPU customer, and the pending Lumentum merger with its $115B 2031 revenue target. A reverse DCF at about $150/share implies roughly $11 of pro forma EPS by FY2031 versus management's $35 target, which leads Nick to suggest Marvell may be an underrated AI value stock.",
+  "themes": [
+   {
+    "theme": "AI data center capex cycle peaking, with a 2028 slowdown",
+    "market_impact": "Capex intensity is expected to fall from about 40-50% toward 15-20% growth in CY2028. That is a headwind for semis broadly, but suppliers that emerge as 'best suppliers' (like Marvell) may keep growing, and hyperscaler free cash flow should improve."
+   },
+   {
+    "theme": "Custom silicon (XPU) and optical networking growth",
+    "market_impact": "Marvell's custom business is doubling, scale-up optics are ramping from roughly zero to over $1B by end of CY2027, and a new tier-one XPU customer launches in 2H next year."
+   },
+   {
+    "theme": "Ethernet winning over UALink for scale-up networking",
+    "market_impact": "Marvell is pivoting quickly to Ethernet, so the shift is not seen as disruptive; this favors open Ethernet ecosystem players such as Arista."
+   },
+   {
+    "theme": "Marvell–Lumentum merger and vertical supply-chain control",
+    "market_impact": "The market is heavily discounting the combined $35 EPS target, which creates potential upside if the targets are partly delivered. Regulatory risk from the US or China remains."
+   },
+   {
+    "theme": "Semiconductor deleveraging selloff",
+    "market_impact": "Semiconductor stocks were 'clobbered' as investors deleveraged ahead of the expected capex peak, potentially creating value opportunities."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "January 2027 (Marvell Q4 FY2027)",
+    "event": "Marvell and Lumentum Q4 results, the starting point for the pro forma EPS run-rate",
+    "related_assets": "MRVL, LITE"
+   },
+   {
+    "date": "2H 2027",
+    "event": "Launch of Marvell's new tier-one XPU customer",
+    "related_assets": "MRVL"
+   },
+   {
+    "date": "End of calendar 2027",
+    "event": "Expected closing of the Marvell–Lumentum merger",
+    "related_assets": "MRVL, LITE"
+   },
+   {
+    "date": "2H 2027 into calendar 2028",
+    "event": "Hyperscaler capex flatlining or slowing to 15-20% growth",
+    "related_assets": "MRVL, AMZN, MSFT, GOOGL, META, semiconductors"
+   },
+   {
+    "date": "End of calendar 2027",
+    "event": "Marvell scale-up optics revenue expected to exceed $1B",
+    "related_assets": "MRVL, ANET"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Marvell Technology",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "long (through FY2031)",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MRVL",
+    "ticker_inferred": "",
+    "catalyst_date": "Lumentum deal close end of CY2027; FY2028 $22B guidance",
+    "reasoning": "At about $150 the reverse DCF implies only about $11 of pro forma EPS by FY2031 versus management's $35 target, even as guidance keeps rising and the 2028 slowdown is already in the guide. Nick says the market is heavily discounting the target, and that this is healthy.",
+    "quote": "Maybe it's time to go back and look at Marvell as perhaps the underrated value stock, especially after shares got clommered",
+    "timestamp": ""
+   },
+   {
+    "asset": "Lumentum",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "LITE",
+    "ticker_inferred": "",
+    "catalyst_date": "Merger close end of CY2027",
+    "reasoning": "Lumentum shareholders receive 4.5 Marvell shares per LITE share, so the two stocks are now tied together and carry the same thesis.",
+    "quote": "Basically, if you have Lumentum, you have Marvell.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Hyperscalers / big tech",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "2H 2027 into 2028",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "AMZN, MSFT, GOOGL, META",
+    "catalyst_date": "2H 2027 capex flatline",
+    "reasoning": "As capex flatlines while revenue keeps rising, hyperscaler free cash flow should grow, which the market rewards. Nick says investors who wrote them off as AI losers should reconsider.",
+    "quote": "All else being equal, the hyperscalers will be big beneficiaries from this.",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI data center capex",
+    "sentiment": "bearish",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "2H 2027 into calendar 2028",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Calendar 2028",
+    "reasoning": "Capex is cyclical, and big players will consolidate spending onto the best platforms. The capex-to-revenue ratio is peaking this year at 0.4-0.5, and Nick calls a flatline the best case.",
+    "quote": "the CapEx will flatline starting the second half of next year and into calendar year 2028.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Arista Networks",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ANET",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Arista is a beneficiary of the ramp in scale-up optics and the industry shift from UALink to Ethernet.",
+    "quote": "And one of the big beneficiaries of that, also a Marvell customer, Arista Networks.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Broadcom",
+    "sentiment": "neutral",
+    "speaker": "Nick",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Broadcom already has the full portfolio, including VMware and infrastructure software, which Marvell still lacks even after the Lumentum deal.",
+    "quote": "Broadcom's already finished collecting them.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-10T15:00:01+00:00",
+  "retrieved_at": "2026-12-10T21:11:45+00:00",
+  "transcript_sha256": "c06a8c1f2d6c41810351cd995260d8122744e13558ebd1cec0692fb0e7b895ff",
+  "theme_ideas": [
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "Hyperscaler AI capex growth is expected to flatten from roughly 40-50% toward 15-20% in calendar 2028 while their revenue keeps rising, which should lift free cash flow.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Capex intensity peaks and growth slows -> revenue keeps growing faster than spending -> hyperscaler free cash flow expands and the market rewards it",
+    "invalidation": "Hyperscalers raise 2027-2028 capex guidance again, or AI revenue growth stalls so free cash flow does not improve.",
+    "picks": [
+     "QQQ",
+     "GOOGL"
+    ],
+    "speakers": "Nick"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "The AI data center capex cycle is seen peaking, with capex-to-revenue near 0.4-0.5 this year, a flatline as the best case, and spending consolidating onto fewer best suppliers into 2028.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Hyperscaler capex growth slows sharply in CY2028 -> fewer chip and equipment orders outside the top suppliers -> semis de-rate as investors deleverage ahead of the peak",
+    "invalidation": "Hyperscaler capex guidance for 2028 keeps rising, or new AI demand (sovereign, enterprise) offsets the slowdown.",
+    "picks": [],
+    "speakers": "Nick"
+   }
+  ]
  }
 ]
