@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-10T04:05:26.975891+00:00",
- "market_open": false,
- "today": "2026-12-09",
+ "updated_at": "2026-12-10T14:36:09.422723+00:00",
+ "market_open": true,
+ "today": "2026-12-10",
  "account": {
-  "equity": 9859.049999999988,
-  "last_equity": 9898.138732939711,
-  "cash": 6287.338619999988,
-  "buying_power": 6287.338619999988,
-  "long_mv": 3571.71,
+  "equity": 9876.329999999987,
+  "last_equity": 9877.301581040869,
+  "cash": 6287.344806999987,
+  "buying_power": 6287.344806999987,
+  "long_mv": 3588.99,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 101062.62
+  "raw_equity": 101079.9
  },
  "positions": [
   {
@@ -18,70 +18,70 @@
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 244.11,
-   "value": 573.71702,
-   "pnl": 73.72702,
-   "day_pct": -0.00917
+   "last": 249.05,
+   "value": 585.327205,
+   "pnl": 85.337205,
+   "day_pct": 0.01088
   },
   {
    "symbol": "CIBR",
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 110.0546,
-   "value": 573.607833,
-   "pnl": 73.617833,
-   "day_pct": 0.00424
+   "last": 110.34,
+   "value": 575.095347,
+   "pnl": 75.105347,
+   "day_pct": 0.00684
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 647.2,
-   "value": 506.136841,
-   "pnl": 6.146841,
-   "day_pct": -0.00993
-  },
-  {
-   "symbol": "BRK.B",
-   "side": "long",
-   "qty": 0.860885076,
-   "avg_entry": 580.786,
-   "last": 572.01,
-   "value": 492.434872,
-   "pnl": -7.555128,
-   "day_pct": 0.00091
+   "last": 652.7056,
+   "value": 510.442445,
+   "pnl": 10.452445,
+   "day_pct": -0.00151
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 348.49,
-   "value": 488.857477,
-   "pnl": -11.132523,
-   "day_pct": -0.01073
+   "last": 350.615,
+   "value": 491.838401,
+   "pnl": -8.151599,
+   "day_pct": -0.0047
+  },
+  {
+   "symbol": "BRK.B",
+   "side": "long",
+   "qty": 0.860885076,
+   "avg_entry": 580.786,
+   "last": 570.99,
+   "value": 491.55677,
+   "pnl": -8.43323,
+   "day_pct": -0.00087
   },
   {
    "symbol": "SMH",
    "side": "long",
    "qty": 1.122160876,
    "avg_entry": 445.56,
-   "last": 430.83,
-   "value": 483.46057,
-   "pnl": -16.52943,
-   "day_pct": -0.01131
+   "last": 432.05,
+   "value": 484.829606,
+   "pnl": -15.160394,
+   "day_pct": -0.00851
   },
   {
    "symbol": "NVDA",
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 132.85,
-   "value": 453.496767,
-   "pnl": -46.493233,
-   "day_pct": 0.00023
+   "last": 131.795,
+   "value": 449.895419,
+   "pnl": -50.094581,
+   "day_pct": -0.00772
   }
  ],
  "halt": null,
@@ -94,12 +94,12 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 726.38,
+ "spy": 721.94,
  "window": {
   "state": "running",
-  "day": 5,
+  "day": 6,
   "days_total": 60,
-  "days_left": 55,
+  "days_left": 54,
   "start": "2026-12-04",
   "end": "2027-02-02"
  },
@@ -115,19 +115,19 @@
  },
  "summary": {
   "budget": 10000.0,
-  "nav": 9859.049999999988,
-  "equity": 9859.049999999988,
-  "cash": 6287.338619999988,
-  "put_to_work": 3571.71138,
+  "nav": 9876.329999999987,
+  "equity": 9876.329999999987,
+  "cash": 6287.344806999987,
+  "put_to_work": 3588.985193,
   "capital": 3712.659105,
   "baseline_equity": 10000.0,
-  "active_pnl": -140.95000000001164,
-  "active_ret": -0.03796470292954937,
-  "passive_value": 3669.0176059017444,
-  "passive_pnl": -43.641499098255736,
-  "passive_ret": -0.011754782182797721,
-  "diff": -97.3085009017559,
-  "diff_ret": -0.02620992074675165,
+  "active_pnl": -123.6700000000128,
+  "active_ret": -0.033310356944288536,
+  "passive_value": 3646.5907244206965,
+  "passive_pnl": -66.06838057930372,
+  "passive_ret": -0.01779543413784652,
+  "diff": -57.601619420709085,
+  "diff_ret": -0.015514922806442014,
   "avg_net_exposure": null,
   "matched_ret": null,
   "matched_pnl": null,
@@ -163,6 +163,13 @@
    "spy": -43.64,
    "ours_pct": -0.03796469377750723,
    "spy_pct": -0.011754375568999047
+  },
+  {
+   "date": "2026-12-10",
+   "ours": -124.12,
+   "spy": -65.92,
+   "ours_pct": -0.03343155581173606,
+   "spy_pct": -0.017755463737589763
   }
  ]
 }
