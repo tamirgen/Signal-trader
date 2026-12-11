@@ -12067,5 +12067,954 @@
     "speakers": "Nick"
    }
   ]
+ },
+ {
+  "id": "micha-stocks-2026-12-10-fb22",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-10",
+  "title": "2.2 טריליון דולר נמחקו ביום אחד — מחנק האשראי הגיע לוול סטריט 🚨 - הבורסה קורסת 🩸",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/2-2---------------e3tvtem",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1796968355869,
+  "summary": "Micha describes a broad sell-off on Dec 10, 2026, in which about $2.2 trillion was erased. The S&P 500 fell 2.9% and the Nasdaq fell 3.2%, only about 29 S&P stocks were green, and every sector was red. He blames a credit crunch around financing AI data centers: Nscale, which is building a data center for Anthropic, cannot raise enough money and must sell assets, and Elon Musk said that if Meta can't raise money, neoclouds won't either. A CPI print in line with expectations still showed persistent inflation, and FedWatch shows a 73% chance of a 25bp hike in 47 days. He frames key technical levels: NVIDIA at 124.5 (double bottom or a break toward 100/86), S&P 500 at 7,000/6,882, and QQQ at 606, below which a gap runs to 588.",
+  "themes": [
+   {
+    "theme": "AI data center credit crunch",
+    "market_impact": "Lenders are pulling back from AI infrastructure financing, which pressures neoclouds, AI-linked stocks and broader equities."
+   },
+   {
+    "theme": "Fed rate hike expectations",
+    "market_impact": "FedWatch shows a 73% chance of a 25bp hike, and the speaker expects 2-3 hikes. This is negative for growth stocks and worsens credit conditions."
+   },
+   {
+    "theme": "NVIDIA chip smuggling and cyber concerns",
+    "market_impact": "Jensen Huang's closed-door intelligence committee hearing and the cyber breaches weigh on NVDA and semis."
+   },
+   {
+    "theme": "Broad market breadth collapse",
+    "market_impact": "Every sector was red and only about 29 S&P 500 stocks were green. The year-end rally is stalled and key support levels are in focus."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Friday (Dec 11, 2026)",
+    "event": "Next trading session; test of whether buyers step in at S&P 7,000 and the Nasdaq support levels",
+    "related_assets": "S&P 500, QQQ"
+   },
+   {
+    "date": "In about 47 days (next FOMC)",
+    "event": "Fed decision with a 73% FedWatch probability of a 25bp hike",
+    "related_assets": "Growth stocks, Nasdaq, S&P 500"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Jensen Huang testifies at a closed-door intelligence committee hearing on chip smuggling",
+    "related_assets": "NVDA, semiconductors"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "$100, possibly $86 if it breaks 124.5",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "Break or hold of 124.5",
+    "reasoning": "NVIDIA is back at the level of the prior Jensen-related turmoil, under pressure from chip smuggling probes and cyber fears. If 124.5 breaks he sees 100 and maybe 86; otherwise it could form a double bottom.",
+    "quote": "אם היא שוברת מתחת ל124 וחצי, שימו לב אני אומר, אם כי לא הייתי בעתיד, יש מצב שהיא מגיעה לכיוון המאה ואולי אפילו אחרי זה לכיוון ה86",
+    "timestamp": "03:10"
+   },
+   {
+    "asset": "S&P 500",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "6882",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "Friday session",
+    "reasoning": "The index broke below the 61.8% Fibonacci retracement on light volume. If 7,000 fails it heads to 6,882; holding 6,882 would mean a strong market.",
+    "quote": "האם נעצר באזור ה7000 בדיוק ונסתובב או לא? את זה אנחנו נצטרך לראות",
+    "timestamp": "05:45"
+   },
+   {
+    "asset": "Nasdaq 100 (QQQ)",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "621, then 606; gap down to 588",
+    "kind": "index",
+    "ticker_stated": "QQQ",
+    "ticker_inferred": "",
+    "catalyst_date": "Friday session",
+    "reasoning": "QQQ was rejected exactly at the descending-highs trendline and broke the 61.8% level. It could fall to 621, and a break of 606 opens a gap down to 588.",
+    "quote": "אם נשבור פה יכול להתחיל בלאגן כי מתחת לנאסדק יש לנו פה גאפ כל הדרך ל588",
+    "timestamp": "06:28"
+   },
+   {
+    "asset": "AI data center financing / credit markets",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "high",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Nscale cannot raise enough money for Anthropic's data center and must sell assets. Lenders are wary of AI, which creates a credit crunch hitting the market.",
+    "quote": "אין ספק שיש כרגע משהו שנקרא קרדיט קראנץ', לחץ אשראי והלחץ אשראי הזה משפיע על השוק",
+    "timestamp": "01:35"
+   },
+   {
+    "asset": "Neoclouds",
+    "sentiment": "bearish",
+    "speaker": "Elon Musk",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CRWV,NBIS",
+    "catalyst_date": "",
+    "reasoning": "As reported by Micha, Musk argued that if Meta can't raise money, neoclouds won't be able to either.",
+    "quote": "אם מטה לא מצליחה לגייס כסף, אתם מצפים מכל הניוקלאוד שיצליחו?",
+    "timestamp": "01:35"
+   },
+   {
+    "asset": "Fed interest rates",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "FOMC in ~47 days",
+    "reasoning": "CPI shows inflation persists. FedWatch prices a 73% chance of a 25bp hike, and he expects at least two hikes, which is bad for growth stocks and worsens credit.",
+    "quote": "זה מראה שהפד כנראה כן יעלה לפחות פעמיים ריבית אם לא 3",
+    "timestamp": "04:30"
+   },
+   {
+    "asset": "Semiconductor sector",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "SMH,SOXX",
+    "catalyst_date": "",
+    "reasoning": "Semis closed their gap but kept falling, and the market has not found stability.",
+    "quote": "סקטור השבבים כמו שאתם יכולים לראות סגר אמנם את הגאפ, אבל יורד",
+    "timestamp": "07:39"
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Bitcoin signaled the weakness early by being red in the morning and is correcting lower, though it has not hit its prior low.",
+    "quote": "ביטקוין כבר זיהה את זה לפני בבוקר הוא היה אדום, הוא גם מתקן קצת למטה",
+    "timestamp": "07:39"
+   },
+   {
+    "asset": "Tesla",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "TSLA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He reports that Tesla is launching its Cybercab in Miami, with no directional view.",
+    "quote": "תזלה, מברוק משיקה את הסייברקאב במיאמי בפלורידה",
+    "timestamp": "05:10"
+   },
+   {
+    "asset": "US equities year-end rally",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Sellers dominated, and the expected year-end rally is stalled.",
+    "quote": "כל מי ששואל מה קורה עם הראלי סוף שנה הוא לא כל כך מגיע הוא תקוע בפקק",
+    "timestamp": "08:34"
+   }
+  ],
+  "published_at": "2026-12-11T03:30:00+00:00",
+  "retrieved_at": "2026-12-11T05:52:35+00:00",
+  "transcript_sha256": "0f01a01077e0dacec767fff07c24d39e7585dbba6184868d9e60ac493f8976e2",
+  "theme_ideas": [
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "Lenders are pulling back from AI data center financing; Nscale cannot raise enough money for an Anthropic data center and must sell assets, and Musk warns neoclouds can't raise money either.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "AI infra credit dries up -> neocloud and data center projects delayed or downsized -> lower orders and growth expectations for power, cooling and data center REITs",
+    "invalidation": "Neoclouds and hyperscalers complete large debt raises at normal spreads, or Nscale secures full financing without asset sales.",
+    "picks": [],
+    "speakers": "Micha; Elon Musk (as reported)"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "An AI financing credit crunch combined with chip-smuggling probes (Jensen Huang's closed-door hearing) and cyber concerns is pressuring NVIDIA and the semiconductor sector.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "short",
+    "causal_chain": "Financing pullback for AI build-outs -> fewer GPU orders from neoclouds -> semis de-rate; regulatory probe adds export/compliance risk",
+    "invalidation": "NVDA holds 124.5 and forms a double bottom, and AI capex guidance from hyperscalers stays intact.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "CPI shows persistent inflation and FedWatch prices a 73% chance of a 25bp hike at the next FOMC, with the speaker expecting 2-3 hikes.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Sticky inflation -> Fed hike expectations rise -> higher mortgage rates and long yields -> homebuilders and long bonds fall",
+    "invalidation": "Next inflation data softens sharply and FedWatch hike odds drop below 30%.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "defensive_staples_healthcare",
+    "event": "A broad sell-off erased $2.2 trillion as an AI credit crunch and rate-hike fears hit growth stocks, stalling the year-end rally.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Credit stress plus hike fears -> rotation out of growth/AI names -> relative outperformance of stable-earnings staples and healthcare",
+    "invalidation": "Market rebounds quickly from S&P 7,000/6,882 support with tech leading, or staples fall as much as the broad market.",
+    "picks": [
+     "XLP",
+     "WMT"
+    ],
+    "speakers": "Micha"
+   }
+  ]
+ },
+ {
+  "id": "joseph-carlson-show-2026-12-10-5513",
+  "podcast": "Joseph Carlson Show",
+  "source": "Podcasts",
+  "date": "2026-12-10",
+  "title": "What Just Happened?",
+  "url": "https://podcasters.spotify.com/pod/show/joseph-carlson21/episodes/What-Just-Happened-e3tvti7",
+  "transcript_source": "feed transcript",
+  "savedAt": 1796968389310,
+  "summary": "Joseph Carlson describes a broad market sell-off driven by Fed rate hikes and a tightening credit cycle for AI data center buildouts. He points to London neocloud Nscale pausing a data center for Anthropic and Elon Musk's warning about financing. He traces the AI trade from euphoria to rising borrowing spreads for Meta, Oracle and CoreWeave. He argues that tighter credit will hurt neoclouds but benefit cash-rich big tech (Amazon, Microsoft, Meta, Google) in the long run, and predicts AWS growth above 40%. He also calls Adobe a value trap to avoid because AI is disrupting its products.",
+  "themes": [
+   {
+    "theme": "Fed raising rates with more hikes projected",
+    "market_impact": "Broad-based equity sell-off; higher 10-year yields act as gravity on valuations"
+   },
+   {
+    "theme": "Credit tightening for AI data center buildout",
+    "market_impact": "Neoclouds face soaring borrowing costs and project pauses; AI supply chain sentiment hit"
+   },
+   {
+    "theme": "Big tech advantage in tight credit",
+    "market_impact": "Cash-rich hyperscalers' borrowing costs barely move, positioning them to capture AI demand from weaker neoclouds"
+   },
+   {
+    "theme": "AI disruption of legacy software",
+    "market_impact": "Adobe seen as a value trap despite a low P/E and high free cash flow yield"
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027",
+    "event": "Further Fed rate hikes projected for next year",
+    "related_assets": "Equities, 10-year Treasury"
+   },
+   {
+    "date": "2027 quarters",
+    "event": "AWS revenue growth predicted to top 40%",
+    "related_assets": "AMZN"
+   },
+   {
+    "date": "2027",
+    "event": "Adobe expected revenue growth of only 3%",
+    "related_assets": "ADBE"
+   },
+   {
+    "date": "",
+    "event": "Nscale project financing resolution and delayed IPO",
+    "related_assets": "Neoclouds, NVDA, CRWV"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Big tech (Apple, Amazon, Meta, Microsoft, Alphabet)",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "AAPL,AMZN,META,MSFT,GOOGL",
+    "catalyst_date": "",
+    "reasoning": "Tightening credit lets cash-rich, highly rated big tech keep building cheaply while neoclouds struggle, so big tech captures more AI demand.",
+    "quote": "I believe that this sell off everything behind it is actually a positive thing in the long term for your portfolio, especially if you're invested in big tech.",
+    "timestamp": "00:07:19"
+   },
+   {
+    "asset": "Neoclouds",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CRWV,NBIS",
+    "catalyst_date": "",
+    "reasoning": "Neoclouds depend on financing, and their borrowing costs are jumping as lenders become more discerning, with Nscale pausing construction.",
+    "quote": "The Neo clouds are going to have a very difficult time finding financing, but the money will continue to flow to big tech.",
+    "timestamp": "00:16:44"
+   },
+   {
+    "asset": "CoreWeave",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRWV",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "CoreWeave's unsecured bond yields rose 5.57% and it priced a secured loan at 3 points over benchmark, showing its cost of building is surging.",
+    "quote": "Core Weave, which is one of the Neo Clouds and they're unsecured bonds. They went up plus 5.57%.",
+    "timestamp": "00:16:19"
+   },
+   {
+    "asset": "Amazon / AWS",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "2027 quarters",
+    "reasoning": "Amazon's funding is fine and it keeps adding capacity, so AWS should grow very fast.",
+    "quote": "AWS is going to grow fast. It's going to grow really fast. I believe revenue's going to Top 40% in the upcoming quarters in 2027.",
+    "timestamp": "00:18:04"
+   },
+   {
+    "asset": "Adobe",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "recommends_sell",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ADBE",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Every Adobe product is being disrupted by AI and its value proposition was already weak, so the low valuation is a trap. Revenue growth is expected at only 3% in 2027.",
+    "quote": "Adobe for me is and avoid stay out of it. I think it's a trap.",
+    "timestamp": "00:20:59"
+   },
+   {
+    "asset": "Meta",
+    "sentiment": "mixed",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "META",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Meta has huge ad cash flow and top credit, but capex has pushed free cash flow negative and its bond spreads have more than doubled.",
+    "quote": "The premium had more than doubled in less than a year, making it more expensive for Meta to finance these additional data centers.",
+    "timestamp": "00:12:11"
+   },
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "NVIDIA has $118B of maximum guarantee exposure backstopping AI borrowers, and Jensen's scandal may make it more conservative as the AI financier.",
+    "quote": "the entire scandal may have impaired Nvidia's ability to continue to act like the Federal Reserve",
+    "timestamp": "00:13:21"
+   },
+   {
+    "asset": "Oracle",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ORCL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Oracle's bond spread widened by 1.78% versus only 0.15% for top big tech, reflecting weaker credit standing.",
+    "quote": "The change in Oracle's bonds, which is still a very powerful company but not quite at the same level as these other ones, is plus 1.78%.",
+    "timestamp": "00:12:09"
+   },
+   {
+    "asset": "Interest rates / Fed policy",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Projected hikes next year",
+    "reasoning": "Rising rates and the 10-year yield act like gravity on all assets, and further hikes are projected.",
+    "quote": "Anytime interest rates go up, anytime the 10 year yield goes up, all other assets, all their investments look less attractive",
+    "timestamp": "00:02:57"
+   },
+   {
+    "asset": "AI trade / AI infrastructure buildout",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Data center builders are pausing due to financing problems, which hits the whole AI chip and equipment ecosystem.",
+    "quote": "After today, everything really has changed. The entire AI trade is different now and going forward.",
+    "timestamp": "00:05:15"
+   },
+   {
+    "asset": "Nscale",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Nscale paused its Anthropic data center, delayed invoices and its IPO, and dropped the Anyscale acquisition amid a cash crunch.",
+    "quote": "N Scale is struggling with a cash crunch after hitting delays and crucial credit backstops with NVIDIA Corp and is putting off a planned initial public offering.",
+    "timestamp": "00:04:25"
+   },
+   {
+    "asset": "Broadcom",
+    "sentiment": "neutral",
+    "speaker": "Joseph Carlson",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Broadcom was the only green on the heat map after reporting good earnings.",
+    "quote": "There's basically only one splotch of green, and that is Broadcom. They just reported earnings. It was good earnings.",
+    "timestamp": "00:01:20"
+   }
+  ],
+  "published_at": "2026-12-10T22:11:07+00:00",
+  "retrieved_at": "2026-12-11T05:53:09+00:00",
+  "transcript_sha256": "15ef4c70924debdcdd41c4553a91f22eeaa85dcfdd18bfce57a95ea97f94a4b5",
+  "theme_ideas": [
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "Credit is tightening for AI data center buildouts, so debt-dependent neoclouds face soaring borrowing costs while cash-rich hyperscalers' spreads barely move.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Lenders become more selective and neocloud borrowing costs jump (Nscale pause, CoreWeave spreads) -> neoclouds slow or cancel capacity -> hyperscalers that fund capex cheaply take a larger share of AI compute demand (AWS growth >40%).",
+    "invalidation": "Hyperscaler bond spreads widen sharply, or AWS/Azure growth decelerates instead of accelerating, or credit markets reopen cheaply for neoclouds.",
+    "picks": [
+     "QQQ",
+     "AMZN"
+    ],
+    "speakers": "Joseph Carlson"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Neocloud data center projects are pausing on financing problems, and NVIDIA carries large guarantee exposure to AI borrowers.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Financing costs surge for AI builders -> data center projects pause or are delayed -> fewer GPU and equipment orders, and AI supply chain sentiment sours.",
+    "invalidation": "Hyperscaler capex fully absorbs the neocloud slowdown, or chip orders and guidance keep rising through 2027.",
+    "picks": [],
+    "speakers": "Joseph Carlson"
+   },
+   {
+    "theme": "banks_rates_up",
+    "event": "The Fed is raising rates, with further hikes projected for 2027 and the 10-year yield rising.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Fed hikes and higher long yields -> wider net interest margins and more pricing power for lenders as credit gets more discerning -> large, well-capitalized banks gain earnings.",
+    "invalidation": "Credit losses spike from the tightening cycle, or the yield curve flattens or inverts enough to compress margins, or the Fed pivots to cuts.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Joseph Carlson"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "The Fed is hiking rates and projecting more hikes, which pushes the 10-year yield higher.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Rate hikes -> higher 10-year and mortgage rates -> pressure on housing demand and long-bond prices.",
+    "invalidation": "Inflation or growth data turn weak enough that markets price Fed cuts in 2027.",
+    "picks": [],
+    "speakers": "Joseph Carlson"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "AI data center construction by neoclouds is being paused because of financing stress.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Neocloud financing dries up -> projects such as Nscale's Anthropic site are paused -> fewer orders for power, cooling and colocation capacity.",
+    "invalidation": "Hyperscaler-led builds keep power and data center equipment backlogs growing.",
+    "picks": [],
+    "speakers": "Joseph Carlson"
+   }
+  ]
+ },
+ {
+  "id": "the-compound-and-friends-2026-12-10-ce9e",
+  "podcast": "The Compound and Friends",
+  "source": "Podcasts",
+  "date": "2026-12-10",
+  "title": "How Far Can Nvidia Fall? With Ankur Crawford and Adam Parker",
+  "url": "",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1796968440933,
+  "summary": "Recorded live, Michael Batnick, Adam Parker (Trivariate Research) and Ankur Crawford (Alger) discuss 2026 as a transition year from AI revenue beneficiaries to AI productivity beneficiaries. Nvidia fell 47% from its October peak amid the Jensen Huang scandal. Crawford still holds a significant position and sees a $120 floor, while Parker is highly confident semiconductors will beat the S&P 500 over multi-year periods. Both are cautious on the memory complex, with Crawford flagging SanDisk's exposure to Chinese NAND entrant YMTC. Crawford also flags political risk to 2028 AI capex after the blue sweep, and Parker favors derated stocks with sustained upward revisions (e.g., CAT) over staples and pharma that rallied without delivering.",
+  "themes": [
+   {
+    "theme": "AI capex uncertainty and political/regulatory risk after the blue sweep",
+    "market_impact": "Multiple compression across AI infrastructure names as investors price risk that 2028 data center build-outs fall short of supply-chain expectations."
+   },
+   {
+    "theme": "Mag 7 underperformance vs. the S&P 493",
+    "market_impact": "Mag 7 down 2% vs. S&P 493 up 12% in 2026; improving free cash flow could re-rate them and hurt underweight institutions."
+   },
+   {
+    "theme": "Memory boom peaking",
+    "market_impact": "Memory prices up 3-5x and gross margins at 85% look unsustainable as capacity is added into slowing 2028 capex and Chinese entrants take NAND share."
+   },
+   {
+    "theme": "Nvidia scandal and de-risking",
+    "market_impact": "Nvidia down sharply on CEO scandal; valuation now reflects bear case, with fundamental floor seen around $120."
+   },
+   {
+    "theme": "Defensive stocks rallying without fundamentals",
+    "market_impact": "Staples and pharma up without earnings delivery viewed as poor risk/reward vs. derated growers with upward revisions."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Thursday (week of 2026-12-10)",
+    "event": "Jensen Huang testifying again before congressional committees",
+    "related_assets": "NVDA"
+   },
+   {
+    "date": "2028",
+    "event": "Potential AI/data center regulation and next election cycle affecting AI capex",
+    "related_assets": "Semiconductors, AI infrastructure, Mag 7"
+   },
+   {
+    "date": "2028",
+    "event": "Memory capacity additions coming online into possibly lower AI capex",
+    "related_assets": "SanDisk, memory stocks"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bullish",
+    "speaker": "Ankur Crawford",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "hold",
+    "target_price": "$120 floor",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "Jensen Huang testimony; possible earnings restatement",
+    "reasoning": "Still a significant position. Scenario analysis with cut numbers and a reasonable multiple puts the floor around $120, and even ex-Asia earnings of ~$13 are 'lower, but not disastrous'.",
+    "quote": "NVIDIA is a fantastic business with great margins, with a great CEO that is an N of one.",
+    "timestamp": ""
+   },
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bullish",
+    "speaker": "Adam Parker",
+    "confidence": "medium",
+    "horizon": "long (2030)",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Sees earnings potentially reaching ~$25 by 2030, implying a low multiple on 2030 earnings after the drawdown.",
+    "quote": "But maybe $25 in 2030.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Semiconductors",
+    "sentiment": "bullish",
+    "speaker": "Adam Parker",
+    "confidence": "high",
+    "horizon": "2-5 years",
+    "claim_type": "prediction",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "SMH,SOXX",
+    "catalyst_date": "",
+    "reasoning": "Compute should grow 6-10% above global GDP for 10-15 years at 50-80% margins, and the business is hard to replicate. Being down 40% makes them more attractive.",
+    "quote": "I couldn't be more confident that semiconductors are going beat the S and P 500 over a meaningful any two, three, four, five year period of time",
+    "timestamp": ""
+   },
+   {
+    "asset": "Semiconductors",
+    "sentiment": "mixed",
+    "speaker": "Ankur Crawford",
+    "confidence": "medium",
+    "horizon": "choppy next few months, bullish long term",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "SMH,SOXX",
+    "catalyst_date": "",
+    "reasoning": "Expects near-term choppiness as estimates for 2028 and beyond are cut, but believes long-term AI growth numbers will be achieved.",
+    "quote": "semis in general probably still are having, like, a choppy few months ahead of them",
+    "timestamp": ""
+   },
+   {
+    "asset": "SanDisk",
+    "sentiment": "bearish",
+    "speaker": "Ankur Crawford",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SNDK",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Chinese NAND entrant YMTC is rapidly taking share, and new capacity is being added into a possibly lower 2028 capex number. The 3x forward earnings multiple is therefore not sustainable.",
+    "quote": "Any market where you have a Chinese entrant, you want to run like hell.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Memory semiconductors",
+    "sentiment": "bearish",
+    "speaker": "Adam Parker",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "MU,SNDK,WDC,STX",
+    "catalyst_date": "",
+    "reasoning": "Expects an eventual collapse in memory earnings, unlike other derated stocks with sustainable growth.",
+    "quote": "some of those are not going to see the collapse in earnings that you're ultimately going see in the memory complex",
+    "timestamp": ""
+   },
+   {
+    "asset": "Caterpillar",
+    "sentiment": "bullish",
+    "speaker": "Adam Parker",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CAT",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "A 5-10% AI play that has delivered growth and upward revisions, yet its multiple fell from 29x to 19x.",
+    "quote": "So maybe CAT is an interesting one, where it's a five, 10% AI play, it traded at 29 times a year ago, it trades at 19 times now",
+    "timestamp": ""
+   },
+   {
+    "asset": "Consumer staples and pharma",
+    "sentiment": "bearish",
+    "speaker": "Adam Parker",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "XLP,XLV",
+    "catalyst_date": "",
+    "reasoning": "Many staples and pharma names are up a lot despite slow growth and downward revisions. Owning a defensive stock that then misses is the worst outcome.",
+    "quote": "Don't want to add those names because there's nothing worse than, like, owning a defensive stock and then it misses",
+    "timestamp": ""
+   },
+   {
+    "asset": "Procter & Gamble",
+    "sentiment": "bearish",
+    "speaker": "Adam Parker",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "PG",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Named among defensive stocks that rallied without fundamental delivery (slow growth, down revisions).",
+    "quote": "there's a lot of classic Pharma and Staples and Procter and Gamble and that kind of stuff. That's not inspiring.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Magnificent Seven",
+    "sentiment": "bullish",
+    "speaker": "Ankur Crawford",
+    "confidence": "medium",
+    "horizon": "next two years",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "MSFT,AAPL,GOOGL,AMZN,META,NVDA,TSLA",
+    "catalyst_date": "",
+    "reasoning": "Multiples are compressed due to capex surprise and free cash flow burn. She believes the spending pays off, and positive FCF would restore multiples.",
+    "quote": "if their free cash flow is in fact positive and not negative over the next two years, the market will give them back their multiple, or at least partially.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Magnificent Seven",
+    "sentiment": "bullish",
+    "speaker": "Adam Parker",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "MSFT,AAPL,GOOGL,AMZN,META,NVDA,TSLA",
+    "catalyst_date": "",
+    "reasoning": "Institutions are broadly underweight the Mag 7. Better free cash flow would drive outperformance as the pain trade.",
+    "quote": "if you started getting better free cash flow characteristics, I think it would hurt a lot of institutional investors",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI infrastructure capex",
+    "sentiment": "mixed",
+    "speaker": "Ankur Crawford",
+    "confidence": "medium",
+    "horizon": "2028",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2028 / next election",
+    "reasoning": "Long-term bullish on AI, but post-blue-sweep anti-AI sentiment risks blocking data center builds. That could leave the supply chain overbuilt and erode pricing power.",
+    "quote": "I think today is the first time that I'm questioning if CapEx is going to come down relative to expectations.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Derated stocks with sustained upward revisions",
+    "sentiment": "bullish",
+    "speaker": "Adam Parker",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "considering_buying",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Some stocks have gotten much cheaper while delivering absolute growth and upward revisions, and he believes their earnings are sustainable.",
+    "quote": "I feel like I probably want to own some things that are down a lot that I still believe could be sustainable.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Alger Concentrated Growth ETF",
+    "sentiment": "bullish",
+    "speaker": "Ankur Crawford",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "CNEQ",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "She manages the fund and believes its holdings will reach the high long-term growth numbers despite near-term estimate cuts.",
+    "quote": "I do think that long term we're going to get to those growth numbers, the 38% revenue growth",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-10T22:00:00+00:00",
+  "retrieved_at": "2026-12-11T05:54:00+00:00",
+  "transcript_sha256": "9b69f71f9abf0876bcfddc274495e5bfc706d616521048d19146cd3e5e7c728e",
+  "theme_ideas": [
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Semiconductors have fallen about 40% from their peak, led by Nvidia's 47% drop on a CEO scandal, while long-term compute demand is still seen growing 6-10% above global GDP.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Scandal and capex worries compress chip multiples -> valuations now price in the bear case (NVDA floor seen near $120) -> sustained AI compute growth at high margins drives a re-rating over multi-year periods",
+    "invalidation": "2028+ estimate cuts deepen materially, Huang testimony triggers regulatory or legal action that impairs Nvidia's business, or hyperscaler capex guidance falls sharply",
+    "picks": [
+     "SMH",
+     "NVDA"
+    ],
+    "speakers": "Adam Parker, Ankur Crawford"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "After the blue sweep, anti-AI political sentiment and possible data center regulation threaten 2028 data center build-outs.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Political/regulatory pushback on data centers -> 2028 builds fall short of supply-chain expectations -> overbuilt power/cooling/infrastructure supply chain loses pricing power and multiples compress",
+    "invalidation": "Clear bipartisan support for data center permitting, or hyperscalers reaffirm or raise 2027-2028 capex plans",
+    "picks": [],
+    "speakers": "Ankur Crawford"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "The memory boom (prices up 3-5x, roughly 85% gross margins) looks set to peak as new capacity and Chinese NAND entrant YMTC arrive into possibly lower 2028 AI capex.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Capacity additions plus YMTC share gains -> memory pricing and margins revert -> memory earnings collapse and drag the memory and equipment sub-sector",
+    "invalidation": "Memory prices keep rising through 2027 with disciplined capacity additions, and YMTC fails to gain meaningful share",
+    "picks": [],
+    "speakers": "Ankur Crawford, Adam Parker"
+   },
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "Mag 7 multiples are compressed (down 2% vs. S&P 493 up 12% in 2026) on capex-driven free cash flow burn, while institutions are underweight the group.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "AI spending starts paying off -> free cash flow turns positive and improves -> multiples re-rate and underweight institutions chase in a pain trade",
+    "invalidation": "Capex keeps rising without revenue payback, FCF stays negative, or AI regulation hits the hyperscalers directly",
+    "picks": [
+     "QQQ",
+     "MSFT"
+    ],
+    "speakers": "Ankur Crawford, Adam Parker"
+   },
+   {
+    "theme": "defensive_staples_healthcare",
+    "event": "Staples and pharma have rallied despite slow growth and downward earnings revisions, leaving poor risk/reward.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Defensives re-rated without earnings delivery -> further misses or estimate cuts -> multiple compression as money rotates into derated growers with upward revisions",
+    "invalidation": "Recession fears intensify and drive further defensive inflows, or staples and pharma earnings revisions turn positive",
+    "picks": [],
+    "speakers": "Adam Parker"
+   }
+  ]
  }
 ]
