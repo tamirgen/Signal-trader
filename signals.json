@@ -14063,5 +14063,239 @@
     "speakers": "Tom Lee"
    }
   ]
+ },
+ {
+  "id": "chip-stock-investor-2026-12-11-a96d",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2026-12-11",
+  "title": "The Fed Hiked. Is This 2022 All Over Again for Stocks?",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/The-Fed-Hiked--Is-This-2022-All-Over-Again-for-Stocks-e3u1e0g",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1797023500750,
+  "summary": "Casey and Nick of Chip Stock Investor say the market selloff after Broadcom's earnings was driven by the Fed signaling more rate hikes, not by Broadcom's results. They compare the moment to a 'mini 2022.' Broadcom was the lone gainer: revenue nearly doubled, operating margins topped 54%, and software margins were 94% gross and 83% operating. Nick argues the hikes cannot fix inflation driven by energy costs and budget deficits, but they are compressing valuations on richly valued and AI-infrastructure stocks. Both see long-term upside for patient holders of quality companies at compressed valuations.",
+  "themes": [
+   {
+    "theme": "Fed hiking cycle resembling 2022",
+    "market_impact": "Higher rates compress valuations on richly valued risk assets and AI infrastructure names; the Fed funds rate is at 4.25% and may approach the 2023-24 peak."
+   },
+   {
+    "theme": "Energy-driven inflation from geopolitical conflict",
+    "market_impact": "Rising energy and freight costs push up prices broadly, and the hosts argue rate hikes cannot address this."
+   },
+   {
+    "theme": "Flight to quality: margin control and cheap forward valuations",
+    "market_impact": "The market is relatively rewarding companies like Broadcom that control their operating leverage, while names that rode the capex boom are punished."
+   },
+   {
+    "theme": "Long-term opportunity in compressed valuations",
+    "market_impact": "Patient investors may benefit from buying or holding great businesses at depressed multiples."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "unspecified (following this week's Fed comments)",
+    "event": "Further Fed rate hikes signaled by the Federal Reserve",
+    "related_assets": "Fed funds rate, richly valued stocks, AI infrastructure stocks"
+   },
+   {
+    "date": "upcoming",
+    "event": "Annual shareholder meetings where shareholders can vote on big tech governance issues",
+    "related_assets": "Big tech stocks"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Broadcom",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Broadcom has a cheap forward valuation, revenue that nearly doubled, operating margins above 54%, and long-term control over pricing and profitability. Cash rose and debt fell in the quarter.",
+    "quote": "overall, long term, the company has very much been able to control its pricing and control its profitability to pretty incredible effect, really.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Broadcom",
+    "sentiment": "bullish",
+    "speaker": "Casey",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Infrastructure software margins of 94% gross and 83% operating put Broadcom in a strong position.",
+    "quote": "Great story for Broadcom.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Fed funds rate",
+    "sentiment": "bearish",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Future Fed meetings",
+    "reasoning": "The Fed signaled more hikes; the rate is now 4.25% and likely to approach its prior 2023-24 peak, which pressures stock valuations.",
+    "quote": "if the Fed follows through on what it said this week, we're probably looking at close to approaching the last peak in the Fed funds rate in 2023, 2024.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Richly valued stocks / risk assets",
+    "sentiment": "bearish",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Higher interest rates bring down the valuations of richly valued risk assets.",
+    "quote": "higher interest rates brings down risk assets that are richly valued",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI infrastructure / data center beneficiaries without margin control",
+    "sentiment": "bearish",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "These companies saw operating leverage only as a side benefit of the capex boom. The market perceives a coming cyclical slowdown, and they lack the ability to sustain those margins.",
+    "quote": "those companies don't really have the ability to hold on to those operating margins long term.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Inflation (energy-driven)",
+    "sentiment": "bearish",
+    "speaker": "Nick",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Conflicts in the Middle East and Eastern Europe are raising energy costs, which feed into freight and food prices. Rate hikes cannot solve this, and unaddressed budget deficits add to inflation.",
+    "quote": "raising interest rates is not going to solve that problem.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Quality growth stocks with compressed valuations",
+    "sentiment": "bullish",
+    "speaker": "Casey",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Valuations have compressed on great companies that are still doubling revenue and expanding margins, so patient holders should see upside.",
+    "quote": "if you stay in the game long enough and you come out the other side of this, there's going to be a lot of positive upside.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Marvell Technology",
+    "sentiment": "bullish",
+    "speaker": "Casey",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MRVL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Marvell's recent earnings report shows the AI infrastructure build-out is not slowing down.",
+    "quote": "continues to show that the AI infrastructure build out is not slowing down, Marvell Technology.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-11T15:00:01+00:00",
+  "retrieved_at": "2026-12-11T21:11:40+00:00",
+  "transcript_sha256": "fa0b289b4f93eff6a9c2d7437564b8adf3f4d5b0de5a51e79314074a26b6a09a",
+  "theme_ideas": [
+   {
+    "theme": "banks_rates_up",
+    "event": "The Fed has signaled further rate hikes from a 4.25% Fed funds rate, possibly back toward the 2023-24 peak.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "More Fed hikes -> higher-for-longer short rates -> wider net interest margins for large banks",
+    "invalidation": "The Fed reverses to cuts or pauses, or hikes cause credit stress and widening loan losses that outweigh margin gains.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Nick"
+   },
+   {
+    "theme": "oil_gas_producers",
+    "event": "Conflicts in the Middle East and Eastern Europe are pushing up energy costs, which then feed into freight and food prices.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Geopolitical conflict -> energy supply risk and higher oil/gas prices -> stronger producer cash flows and earnings",
+    "invalidation": "Ceasefires or de-escalation, or rising OPEC supply, push crude prices sharply lower.",
+    "picks": [
+     "XLE",
+     "XOM"
+    ],
+    "speakers": "Nick"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Fed hikes are compressing valuations on richly valued AI-infrastructure names, and the market is pricing in a cyclical capex slowdown.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Higher discount rates -> multiple compression on high-valuation chip stocks -> fears of a capex slowdown hit names without margin control",
+    "invalidation": "The Fed pauses, or strong AI capex guidance (e.g., Marvell, Broadcom) re-rates the group higher.",
+    "picks": [],
+    "speakers": "Nick, Casey"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "The Fed is signaling more rate hikes rather than cuts, which keeps mortgage and long-term yields elevated.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "More hikes -> higher mortgage rates and bond yields -> weaker housing demand and falling long-bond prices",
+    "invalidation": "Inflation cools quickly or growth weakens enough for the Fed to pivot to cuts.",
+    "picks": [],
+    "speakers": "Nick"
+   }
+  ]
  }
 ]
