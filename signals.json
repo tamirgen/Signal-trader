@@ -15052,5 +15052,213 @@
     "speakers": "Gary Gensler"
    }
   ]
+ },
+ {
+  "id": "micha-stocks-2026-12-11-de08",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-11",
+  "title": "הטעות שעולה למשקיעים כסף: לקנות מניה ולהחזיק אותה לשנים",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/ep-e3u26jf",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1797057104829,
+  "summary": "Micha argues that buying and holding individual stocks for years is a costly mistake. He revisits five stocks widely touted as long-term holds in 2021: Disney, Netflix, Bank of America, Intel and Novo Nordisk. All five badly lagged the S&P 500, which rose about 50% over the same five years. Using the 150-day moving average, he shows exit points where each thesis broke, and adds Nike and Novo as chart 'collapses.' His conclusion is that only a broad index qualifies as a long-term hold; individual stocks must be actively traded with stops.",
+  "themes": [
+   {
+    "theme": "Index over single-stock buy-and-hold",
+    "market_impact": "Favors broad index exposure (S&P 500/Nasdaq) as the core long-term holding versus concentrated single-stock positions."
+   },
+   {
+    "theme": "Broken long-term theses in big-name stocks",
+    "market_impact": "Large, well-known companies (Disney, Netflix, BAC, Intel, Novo, Nike) underperformed due to thesis breakdowns; argues for trend-following exits using the 150-day moving average."
+   },
+   {
+    "theme": "Rate sensitivity of banks",
+    "market_impact": "Bank of America described as highly sensitive to rate cuts that have not yet materialized in 2026."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "unspecified (not yet in 2026)",
+    "event": "Interest rate cuts",
+    "related_assets": "Bank of America (BAC)"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "S&P 500",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "",
+    "reasoning": "S&P 500 rose ~50% in five years while popular long-term single-stock picks lagged; he says only a big index is suitable for long-term holding.",
+    "quote": "שום מניה שהיא לא מדד גדול בעיניי היא לא לטווח ארוך",
+    "timestamp": "11:39"
+   },
+   {
+    "asset": "Buy-and-hold individual stocks",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Most famous long-term picks lost to the S&P over five years as their theses broke; holding single stocks for years without exits loses money.",
+    "quote": "לבחור מניות לשנים רבות זה טעות שעולה כסף",
+    "timestamp": "9:12"
+   },
+   {
+    "asset": "Disney",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "DIS",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Down 13.6% over five years amid streaming losses and CEO turmoil; the recent rally from 101 to 131 looks overextended on the chart.",
+    "quote": "אתם רואים שגם עכשיו היא כבר מוקצנת, מוגזמת, עלתה יותר מדי",
+    "timestamp": "7:11"
+   },
+   {
+    "asset": "Netflix",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NFLX",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Delivered 0% return in five years after growth slowed, but he says it can rise from here; only traders would capture that move.",
+    "quote": "האם זה אומר שהיא לא יכולה לעלות מפה? להפך, זה אומר שהיא יכולה לעלות, אבל עוד פעם, אם לא נסחור אותה, לא נתפוס את זה.",
+    "timestamp": "5:03"
+   },
+   {
+    "asset": "Bank of America",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "BAC",
+    "ticker_inferred": "",
+    "catalyst_date": "rate cuts (not yet in 2026)",
+    "reasoning": "Only ~2.5% return over five years; rates rose too fast, Berkshire cut its stake, and the stock is very sensitive to rate cuts that haven't happened.",
+    "quote": "והיא רגישה מאוד להורדות ריבית שעוד לא קורות ב2026",
+    "timestamp": "1:29"
+   },
+   {
+    "asset": "Intel",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "INTC",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Returned only ~7-8% in five years despite a recent strong run; CEO change and strategic shifts mean it's not the same company as the 2021 thesis.",
+    "quote": "זו לא אותה חברה שלפני 5 2",
+    "timestamp": "1:29"
+   },
+   {
+    "asset": "Novo Nordisk",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Fell 28% in five years despite inventing the revolutionary weight-loss injections; he describes its chart as a collapse.",
+    "quote": "על אף שהיא המציאה את זריקות ההרזיה שעשו מהפכה רדיקלית בעולם ירדה ב28% בחמש שנים",
+    "timestamp": "8:56"
+   },
+   {
+    "asset": "Nike",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NKE",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Cited as another well-known brand whose long-term chart shows a broad collapse.",
+    "quote": "נייקי? מי לא מכיר את המותג? תסתכלו איך זה נראה. קריסה כללית.",
+    "timestamp": "8:56"
+   },
+   {
+    "asset": "Tesla",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "TSLA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He includes Tesla among stocks where picking for many years is a costly mistake.",
+    "quote": "לבחור מניות לשנים רבות זה טעות שעולה כסף, כולל טסלה",
+    "timestamp": "9:12"
+   },
+   {
+    "asset": "NVIDIA and AMD",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "NVDA, AMD",
+    "catalyst_date": "",
+    "reasoning": "Acknowledged as long-term winners, but he notes very few people actually bought NVIDIA five years ago, so they don't validate buy-and-hold picking.",
+    "quote": "לפני 5 שנים אף 1 לא קנה ענבדיה",
+    "timestamp": "9:12"
+   }
+  ],
+  "published_at": "2026-12-12T03:30:01+00:00",
+  "retrieved_at": "2026-12-12T06:31:44+00:00",
+  "transcript_sha256": "ab2ea73bca9c99138a91fa0a5be9985581d92e4566bd225ab1901caf73b073bf",
+  "theme_ideas": []
  }
 ]
