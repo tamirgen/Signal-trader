@@ -15260,5 +15260,382 @@
   "retrieved_at": "2026-12-12T06:31:44+00:00",
   "transcript_sha256": "ab2ea73bca9c99138a91fa0a5be9985581d92e4566bd225ab1901caf73b073bf",
   "theme_ideas": []
+ },
+ {
+  "id": "micha-stocks-2026-12-12-a316",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-12",
+  "title": "מתקפת הסייבר שנעלה אמריקאים מחוץ לפנסיה — 5 תעודות סל בבדיקה",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/5-e3u25bb",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1797138724916,
+  "summary": "Micha describes a wave of US cyberattacks, including a 9-day outage at Principal Financial that locked savers out of their 401(k) accounts and sent PFG shares down 16.5%. He frames cybersecurity as a large, growing spending market. He also notes stretched valuations at CrowdStrike (about 150x forward earnings, shorted by Michael Burry), Rubrik and Palo Alto, while Check Point is the cheapest. He compares five cyber ETFs and finds software-heavy funds (BUG, WCBR, HACK) outperformed the hardware-tilted CIBR. Technically, HACK and BUG look like the most suitable entries now, while IHAK, WCBR and CIBR need more confirmation. All of this comes with a not-financial-advice disclaimer.",
+  "themes": [
+   {
+    "theme": "Wave of US cyberattacks on financial and infrastructure firms",
+    "market_impact": "Pressure on breached firms like Principal Financial; renewed interest in cybersecurity stocks and ETFs."
+   },
+   {
+    "theme": "Cybersecurity valuation concerns",
+    "market_impact": "CrowdStrike (about 150x), Rubrik (about 140x) and Palo Alto (about 100x) are seen as expensive; Michael Burry is shorting CrowdStrike; Check Point is cheapest at about 16x."
+   },
+   {
+    "theme": "Software vs hardware within cyber ETFs",
+    "market_impact": "Software-heavy ETFs (BUG, WCBR, HACK) beat the hardware-tilted CIBR; the laggard is not expected to simply catch up."
+   },
+   {
+    "theme": "Growing cyber spending",
+    "market_impact": "Projected $276.1B cyber spend in 2027 and large M&A (Google–Wiz) support a long-term growth thesis."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-02 onward",
+    "event": "Principal Financial 401(k) portal outage, 9+ days without access",
+    "related_assets": "PFG"
+   },
+   {
+    "date": "2027",
+    "event": "Estimated $276.1B in cybersecurity spending",
+    "related_assets": "Cybersecurity sector, CIBR, HACK, BUG, IHAK, WCBR"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Principal Financial Group",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "PFG",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The 9-day 401(k) access outage after a cyberattack drove an initial 16.5% drop, and he questions whether clients will keep money with the firm.",
+    "quote": "אי אפשר להיכנס לראות את הנתונים שלך מי ישאיר את הכסף אצלך זה מטורף",
+    "timestamp": "0:00"
+   },
+   {
+    "asset": "Cybersecurity sector",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CIBR, HACK, BUG",
+    "catalyst_date": "2027",
+    "reasoning": "Massive projected cyber spending and big M&A make it a market with a lot of money and potential, amid the current attack wave.",
+    "quote": "זה שוק עם הרבה כסף, עם הרבה פוטנציאל",
+    "timestamp": "8:19"
+   },
+   {
+    "asset": "Cybersecurity software vs hardware",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He observes that software-focused cyber names outperformed hardware names this year, based on ETF performance differences.",
+    "quote": "המניות שתפקדו בצורה הטובה ביותר היו דווקא מניות התוכנה מביניהם ולא מניות החומרה",
+    "timestamp": "8:58"
+   },
+   {
+    "asset": "CrowdStrike",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRWD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "At about 150x next-year earnings it is clearly expensive and must deliver a lot of profitability, though the company says orders keep flowing.",
+    "quote": "אין ספק שהיא יקרה, היא צריכה להביא הרבה מאוד רווחיות",
+    "timestamp": "4:34"
+   },
+   {
+    "asset": "CrowdStrike",
+    "sentiment": "bearish",
+    "speaker": "Michael Burry",
+    "confidence": "high",
+    "horizon": "unclear",
+    "claim_type": "reported_fact",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRWD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "As reported by Micha, Burry started shorting CrowdStrike because it is expensive at about 150x next-year earnings.",
+    "quote": "מייקל ברי התחיל לפתוח שורט על קראודסטרייק",
+    "timestamp": "4:34"
+   },
+   {
+    "asset": "Rubrik",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "RBRK",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Cited as trading at about 140x next-year earnings, among the expensive cyber names.",
+    "quote": "הרובריק הRBRK היא מכפיל של 140 על הרווחיות שנה הבאה",
+    "timestamp": "4:34"
+   },
+   {
+    "asset": "Palo Alto Networks",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "PANW",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Trades at about 100x earnings and is the largest holding across most cyber ETFs; he asks whether it is too expensive.",
+    "quote": "פלואלטו היא מכפיל 100 על הרווחיות",
+    "timestamp": "4:34"
+   },
+   {
+    "asset": "Check Point Software",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CHKP",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "At about 16x earnings it is the cheapest cyber name by multiple.",
+    "quote": "צ'קפוינט היא בעצם ברמת המכפיל הזולה ביותר",
+    "timestamp": "4:34"
+   },
+   {
+    "asset": "Amplify Cybersecurity ETF (HACK)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short-medium",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "about 16% upside (cup measured move)",
+    "kind": "ETF",
+    "ticker_stated": "HACK",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "It broke above resistance and retested support at 134.12; if that holds, the cup pattern implies about 16% upside. He names it one of the most suitable for entry now.",
+    "quote": "אם היא נשארת מעל 134.12, היא בעצם יכולה להתחיל לממש את הקאפ הזה",
+    "timestamp": "11:54"
+   },
+   {
+    "asset": "Global X Cybersecurity ETF (BUG)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short-medium",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "about 18.5% upside",
+    "kind": "ETF",
+    "ticker_stated": "BUG",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "It is 100% software and has a chart similar to HACK, with 18.5% potential as long as it holds its support level. He names it one of the most suitable for entry.",
+    "quote": "למניה הזו לבאג יש פוטנציאל של 18.5% מהנקודה שבה היא נמצאת",
+    "timestamp": "13:15"
+   },
+   {
+    "asset": "iShares Cybersecurity and Tech ETF (IHAK)",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "ETF",
+    "ticker_stated": "IHAK",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "It underperformed and has no close stop level, so it is not an ideal entry and he skips it.",
+    "quote": "היא כבר לא מספקת לנו נקודת כניסה אידיאלית כי אין לנו איפה לשים סטופ קרוב ולכן אנחנו נדלג עליה",
+    "timestamp": "14:27"
+   },
+   {
+    "asset": "WisdomTree Cybersecurity Fund (WCBR)",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "ETF",
+    "ticker_stated": "WCBR",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "It is the best performer, but its correction was deeper and it sits inside its gap. It needs to break 52.36 or close the gap near 48.71 before an entry.",
+    "quote": "היא קודם כל צריכה לעבור את 52 36",
+    "timestamp": "14:27"
+   },
+   {
+    "asset": "First Trust NASDAQ Cybersecurity ETF (CIBR)",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "ETF",
+    "ticker_stated": "CIBR",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "With 26% hardware exposure it lagged (49% vs 69% YTD for HACK) and is not expected to simply catch up because chart structures are similar. It sits in its gap, so he waits for a breakout or gap close.",
+    "quote": "בטח כדאי לי לקנות את CIBR כי היא תעלה ותעקוף התשובה היא לא",
+    "timestamp": "8:58"
+   }
+  ],
+  "published_at": "2026-12-13T03:30:00+00:00",
+  "retrieved_at": "2026-12-13T05:12:04+00:00",
+  "transcript_sha256": "535a22094e46a036fb6411c5080b00b3cbd6aeeb5833cb2bfdd97b9c51d56210",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "A wave of US cyberattacks on financial and infrastructure firms, including a 9-day 401(k) portal outage at Principal Financial, is spotlighting cyber risk as cyber spending is projected to reach about $276B in 2027.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "High-profile breaches lock savers out of accounts -> boards and regulators push for higher security budgets -> revenue and sentiment rise for cyber software vendors and ETFs",
+    "invalidation": "The attack wave fades without budget increases, or valuation compression (e.g., CRWD at ~150x forward earnings derates on Burry-style shorts) drags HACK below its 134.12 support.",
+    "picks": [
+     "HACK",
+     "PANW"
+    ],
+    "speakers": "Micha"
+   }
+  ]
+ },
+ {
+  "id": "chip-stock-investor-2026-12-12-b9b9",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2026-12-12",
+  "title": "Why This Software Stock Could Thrive in the AI Era (VEEV)",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Why-This-Software-Stock-Could-Thrive-in-the-AI-Era-VEEV-e3u3o3e",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1797138739502,
+  "summary": "Chip Stock Investor reviews Veeva Systems (VEEV) after Q3 FY2027. Revenue rose 18% to $953M, and Veeva raised its full-year guidance to just over $3.7B (about 16% growth). The company also expanded its addressable market to $30B and says 14 of the top 20 biopharmas have chosen Vault CRM, which the host frames as share taken from Salesforce. The host argues Veeva is hard for AI to replace because of its regulated-industry data and workflows, sees the Falcon AI agents as an add-on revenue driver, and says the $281 price implies only about 11.6% annual FCF-per-share growth versus nearly 20% historically. CSI already holds a position and is holding.",
+  "themes": [
+   {
+    "theme": "SaaSpocalypse / AI disruption of software",
+    "market_impact": "The host argues vertical, regulated-industry SaaS like Veeva is resilient and can monetize AI agents as add-ons."
+   },
+   {
+    "theme": "Pharma CRM share shift from Salesforce to Veeva Vault CRM",
+    "market_impact": "Supports Veeva's commercial cloud and is a competitive headwind for Salesforce in life sciences."
+   },
+   {
+    "theme": "Life sciences as a steady-growth portfolio diversifier",
+    "market_impact": "Customer industry growth of about 6% a year gives Veeva steady demand."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2030",
+    "event": "Veeva target of a $6B annualized revenue run rate",
+    "related_assets": "VEEV"
+   },
+   {
+    "date": "FY2027",
+    "event": "Raised full-year revenue guide to just over $3.7B (~16% growth)",
+    "related_assets": "VEEV"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Veeva Systems",
+    "sentiment": "bullish",
+    "speaker": "Speaker 0",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "hold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "VEEV",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Veeva is winning pharma CRM share, raised guidance, and has a debt-free balance sheet with $7.7B in cash. The $281 price implies only 11.6% FCF-per-share growth versus nearly 20% historically, and CSI already owns it and is holding.",
+    "quote": "this is one of the reasons that we're holding it at CSI. We've already taken a position in it.",
+    "timestamp": "14:00"
+   },
+   {
+    "asset": "Salesforce",
+    "sentiment": "bearish",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRM",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The host says Salesforce is losing pharma CRM share to Veeva, calls it a slower, 'lumbering' business with only 12% revenue growth, and notes its margins trail Veeva's.",
+    "quote": "a bigger lumbering business, I would say, only 12% revenue growth, and their margins are not nearly as good",
+    "timestamp": "6:50"
+   },
+   {
+    "asset": "IQVIA",
+    "sentiment": "neutral",
+    "speaker": "Speaker 0",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "IQV",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "IQVIA is described as a symbiotic partner of Veeva with only about 10% overlap, but with weaker margins and revenue growth than Veeva.",
+    "quote": "IQVIA, again, a bigger company, but the margins are not as good, and the revenue growth is not there as well.",
+    "timestamp": "6:50"
+   }
+  ],
+  "published_at": "2026-12-12T16:02:22+00:00",
+  "retrieved_at": "2026-12-13T05:12:19+00:00",
+  "transcript_sha256": "61f8e8edb87f3d2d3fed00545f1b390dd9a7cd4de4c71a04b2a6ac989049d10a",
+  "theme_ideas": []
  }
 ]
