@@ -15637,5 +15637,212 @@
   "retrieved_at": "2026-12-13T05:12:19+00:00",
   "transcript_sha256": "61f8e8edb87f3d2d3fed00545f1b390dd9a7cd4de4c71a04b2a6ac989049d10a",
   "theme_ideas": []
+ },
+ {
+  "id": "patrick-boyle-2026-12-13-79af",
+  "podcast": "Patrick Boyle",
+  "source": "Podcasts",
+  "date": "2026-12-13",
+  "title": "What Happens If AI Breaks the Math Behind Modern Finance?",
+  "url": "https://podcasters.spotify.com/pod/show/patrickboyle/episodes/What-Happens-If-AI-Breaks-the-Math-Behind-Modern-Finance-e3u3eha",
+  "transcript_source": "feed transcript",
+  "savedAt": 1797220024331,
+  "summary": "Patrick Boyle examines the market fallout after the NSA warned that frontier AI labs had found weaknesses in some cryptography currently in use. Bitcoin fell from about $60,000 to $41,000 in three days before bouncing to about $46,500. He argues that banks and the centralized internet can upgrade their encryption quietly, while Bitcoin's decentralized governance makes a post-quantum upgrade slow and contentious, with Satoshi's 1.1 million coins posing a possible supply-shock risk. He details how leveraged holders were hurt: Strategy has a roughly $25B paper loss and its Stretch preferred trades at 87 cents, Trump Media faced margin calls, spot Bitcoin ETF holders are sitting on paper losses and futures longs were liquidated. Cybersecurity vendors like Palo Alto Networks were the beneficiaries.",
+  "themes": [
+   {
+    "theme": "AI-discovered weaknesses in elliptic curve / public-key cryptography",
+    "market_impact": "Sharp sell-off in Bitcoin and crypto-linked equities; rally in cybersecurity vendors."
+   },
+   {
+    "theme": "Bitcoin governance problem for a post-quantum upgrade",
+    "market_impact": "Slow, contentious upgrade path and the risk of exposed or lost coins (including Satoshi's) being stolen and dumped create an overhang on Bitcoin."
+   },
+   {
+    "theme": "Leverage amplifying the crypto scare",
+    "market_impact": "Futures liquidations, paper losses for ETF holders, and funding pressure on Bitcoin treasury companies (Strategy, Trump Media)."
+   },
+   {
+    "theme": "Bank cybersecurity upgrade costs",
+    "market_impact": "BCG estimates a $25B bill for global banks, which may wipe out promised AI cost savings."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "End of January 2027",
+    "event": "Bitcoin Security Consortium developers aim to publish draft post-quantum proposals",
+    "related_assets": "Bitcoin, Strategy, Coinbase, Bitcoin ETFs"
+   },
+   {
+    "date": "March 2027",
+    "event": "Chrome begins warning users away from websites using 256-bit elliptic curve certificates",
+    "related_assets": "Cybersecurity sector"
+   },
+   {
+    "date": "Next two years",
+    "event": "Strategy bondholders can ask for about $5.9B back",
+    "related_assets": "Strategy (MSTR)"
+   },
+   {
+    "date": "Days after 2026-12-13",
+    "event": "Trump Media merger with a nuclear fusion startup",
+    "related_assets": "Trump Media & Technology Group"
+   },
+   {
+    "date": "After 2030 / 2035",
+    "event": "NIST phase-out of vulnerable signature algorithms after 2030, full prohibition after 2035",
+    "related_assets": "Banks, cybersecurity, crypto"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "medium to long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Draft post-quantum proposals by end of January",
+    "reasoning": "Bitcoin cannot quietly upgrade its cryptography the way banks can, and its upgrade track record is poor. Exposed or lost coins, including Satoshi's ~1.1M, could be stolen and dumped, creating a sudden supply shock.",
+    "quote": "no one in charge sounds like a great selling point right up until someone needs to make a decision.",
+    "timestamp": "00:21:44"
+   },
+   {
+    "asset": "Strategy (MicroStrategy)",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MSTR",
+    "ticker_inferred": "",
+    "catalyst_date": "$5.9B of bond puts over next two years",
+    "reasoning": "Strategy holds 852,500 BTC at an average cost of $75,424, a roughly $25B loss. It faces $5.9B of potential bond repayments and depends on continued demand for its securities. It is now selling shares and some Bitcoin to fund dividends.",
+    "quote": "Strategy isn't buying Bitcoin any longer, it's just trying to buy time.",
+    "timestamp": "00:29:09"
+   },
+   {
+    "asset": "Strategy Stretch preferred stock",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "STRC",
+    "catalyst_date": "",
+    "reasoning": "The preferred, pitched as a high-yield bank account alternative, closed at about 87 cents on the dollar.",
+    "quote": "If your actual bank account were trading at 87 cents on the dollar, you'd probably phone your branch manager.",
+    "timestamp": "00:28:47"
+   },
+   {
+    "asset": "Trump Media & Technology Group",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "DJT",
+    "catalyst_date": "Imminent fusion startup merger",
+    "reasoning": "It borrowed $450M against its Bitcoin with about $30M a year in interest on just $5.5M of nine-month revenue. Margin calls have left more than 40% of its Bitcoin with Blockchain.com.",
+    "quote": "That is revenue, not profit.",
+    "timestamp": "00:30:00"
+   },
+   {
+    "asset": "Palo Alto Networks",
+    "sentiment": "bullish",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "PANW",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The stock rose 14% the day after the NSA warning. The same news was a windfall for sellers of new security 'locks'.",
+    "quote": "the windfall for people selling new ones.",
+    "timestamp": "00:20:11"
+   },
+   {
+    "asset": "US spot Bitcoin ETFs",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT, FBTC",
+    "catalyst_date": "",
+    "reasoning": "About $50B of inflows were sitting on an estimated $30B of paper losses per Glassnode.",
+    "quote": "Even the most staid crypto investors have taken a beating.",
+    "timestamp": "00:26:54"
+   },
+   {
+    "asset": "Global banks",
+    "sentiment": "mixed",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Banks can upgrade their cryptography quietly and have strong security. However, they face a $25B upgrade bill that may wipe out promised AI savings.",
+    "quote": "the costs are expected to wipe out the savings banks have promised from AI.",
+    "timestamp": "00:19:04"
+   }
+  ],
+  "published_at": "2026-12-13T12:01:00+00:00",
+  "retrieved_at": "2026-12-14T03:47:04+00:00",
+  "transcript_sha256": "899b7d66f12682bc8bd2a4a348e64eaaa80dde729a2fb3794596d906c9e2819a",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "An NSA warning that frontier AI labs found weaknesses in widely used public-key cryptography is forcing banks, browsers and the wider internet into a post-quantum encryption upgrade cycle. Milestones include Chrome's March 2027 warnings on elliptic-curve certificates and a BCG-estimated $25B upgrade bill for global banks.",
+    "effect": "tailwind",
+    "strength": "high",
+    "horizon": "medium",
+    "causal_chain": "AI exposes cryptographic weaknesses -> banks, enterprises and websites must replace vulnerable encryption on firm deadlines (Chrome Mar 2027, NIST 2030/2035) -> multi-year spending surge for security vendors",
+    "invalidation": "The NSA warning is walked back or found to be narrow, or the upgrade work goes mostly to in-house teams and standards bodies rather than vendors. Security vendor bookings and guidance would then fail to accelerate in coming quarters.",
+    "picks": [
+     "CIBR",
+     "PANW"
+    ],
+    "speakers": "Patrick Boyle"
+   },
+   {
+    "theme": "banks_rates_up",
+    "event": "Global banks face an estimated $25B cryptography upgrade bill after AI-discovered encryption weaknesses, which could wipe out promised AI cost savings.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Mandatory post-quantum upgrades -> unplanned tech and security spending -> pressure on bank efficiency ratios and expected AI cost savings",
+    "invalidation": "Banks absorb upgrade costs within existing tech budgets with no change to expense guidance.",
+    "picks": [],
+    "speakers": "Patrick Boyle (citing BCG)"
+   }
+  ]
  }
 ]
