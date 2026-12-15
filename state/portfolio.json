@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-15T20:11:24.885334+00:00",
- "market_open": true,
+ "updated_at": "2026-12-15T21:13:54.553931+00:00",
+ "market_open": false,
  "today": "2026-12-15",
  "account": {
-  "equity": 9714.849999999991,
+  "equity": 9687.049999999988,
   "last_equity": 9700.552522981583,
-  "cash": 6287.342501999991,
-  "buying_power": 6287.342501999991,
-  "long_mv": 3427.51,
+  "cash": 6287.344931999989,
+  "buying_power": 6287.344931999989,
+  "long_mv": 3399.71,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 100918.42
+  "raw_equity": 100890.62
  },
  "positions": [
   {
@@ -18,70 +18,70 @@
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 107.765,
-   "value": 561.67437,
-   "pnl": 61.68437,
-   "day_pct": 0.02624
+   "last": 106.77,
+   "value": 556.488401,
+   "pnl": 56.498401,
+   "day_pct": 0.01676
   },
   {
    "symbol": "CRWD",
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 235.6,
-   "value": 553.71648,
-   "pnl": 53.72648,
-   "day_pct": 0.03633
+   "last": 232.9,
+   "value": 547.370833,
+   "pnl": 47.380833,
+   "day_pct": 0.02446
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 632.0899,
-   "value": 494.320125,
-   "pnl": -5.669875,
-   "day_pct": 0.00046
+   "last": 627.2781,
+   "value": 490.557101,
+   "pnl": -9.432899,
+   "day_pct": -0.00716
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 555.0413,
-   "value": 477.826772,
-   "pnl": -22.163228,
-   "day_pct": -0.01129
+   "last": 554.0,
+   "value": 476.930332,
+   "pnl": -23.059668,
+   "day_pct": -0.01315
   },
   {
    "symbol": "SMH",
    "side": "long",
    "qty": 1.122160876,
    "avg_entry": 445.56,
-   "last": 415.21,
-   "value": 465.932417,
-   "pnl": -34.057583,
-   "day_pct": 0.0008
+   "last": 410.03,
+   "value": 460.119624,
+   "pnl": -39.870376,
+   "day_pct": -0.01169
   },
   {
    "symbol": "AAPL",
    "side": "long",
    "qty": 1.402787675,
    "avg_entry": 356.426,
-   "last": 329.83,
-   "value": 462.681459,
-   "pnl": -37.308541,
-   "day_pct": -0.00854
+   "last": 327.85,
+   "value": 459.903939,
+   "pnl": -40.086061,
+   "day_pct": -0.01449
   },
   {
    "symbol": "NVDA",
    "side": "long",
    "qty": 3.413600054,
    "avg_entry": 146.47,
-   "last": 120.505,
-   "value": 411.355875,
-   "pnl": -88.634125,
-   "day_pct": -0.0252
+   "last": 119.62,
+   "value": 408.334838,
+   "pnl": -91.655162,
+   "day_pct": -0.03236
   }
  ],
  "halt": null,
@@ -94,7 +94,7 @@
   "min_price": 5.0,
   "max_orders_per_run": 12
  },
- "spy": 693.24,
+ "spy": 688.52,
  "window": {
   "state": "running",
   "day": 11,
@@ -115,24 +115,24 @@
  },
  "summary": {
   "budget": 10000.0,
-  "nav": 9714.849999999991,
-  "equity": 9714.849999999991,
-  "cash": 6287.342501999991,
-  "put_to_work": 3427.507498,
+  "nav": 9687.049999999988,
+  "equity": 9687.049999999988,
+  "cash": 6287.344931999989,
+  "put_to_work": 3399.7050679999998,
   "capital": 3712.659105,
   "baseline_equity": 10000.0,
-  "active_pnl": -285.15000000000873,
-  "active_ret": -0.07680478921859127,
-  "passive_value": 3501.6241707031104,
-  "passive_pnl": -211.0349342968898,
-  "passive_ret": -0.05684199069413074,
-  "diff": -74.11506570311894,
-  "diff_ret": -0.019962798524460527,
+  "active_pnl": -312.95000000001164,
+  "active_ret": -0.08429268380136172,
+  "passive_value": 3477.782981380915,
+  "passive_pnl": -234.87612361908532,
+  "passive_ret": -0.06326358466436291,
+  "diff": -78.07387638092632,
+  "diff_ret": -0.02102909913699881,
   "avg_net_exposure": null,
   "matched_ret": null,
   "matched_pnl": null,
   "skill_ret": null,
-  "max_drawdown": -0.02634246712837618,
+  "max_drawdown": -0.027697480678511632,
   "daily_vol": null
  },
  "series": [
@@ -187,10 +187,10 @@
   },
   {
    "date": "2026-12-15",
-   "ours": -285.24,
-   "spy": -211.03,
-   "ours_pct": -0.07682901208298094,
-   "spy_pct": -0.056840647945139065
+   "ours": -312.95,
+   "spy": -234.88,
+   "ours_pct": -0.08429266348116983,
+   "spy_pct": -0.06326461351160624
   }
  ]
 }

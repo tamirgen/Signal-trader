@@ -17325,5 +17325,475 @@
     "speakers": "Gili, Roy"
    }
   ]
+ },
+ {
+  "id": "joseph-carlson-show-2026-12-15-7512",
+  "podcast": "Joseph Carlson Show",
+  "source": "Podcasts",
+  "date": "2026-12-15",
+  "title": "Let’s Talk About The Market In 2026",
+  "url": "https://podcasters.spotify.com/pod/show/joseph-carlson21/episodes/Lets-Talk-About-The-Market-In-2026-e3uajvv",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1797369114320,
+  "summary": "Joseph Carlson reviews his 2026 portfolio: he is down about 4.7% year to date against S&P 500 and QQQ gains of roughly 4.4-4.6%, though he still leads both since 2022. His biggest move was a $186,000 purchase of Meta, funded mainly by fully selling Salesforce, Intuit and Equifax. He sold them because he thinks Anthropic's Claude Cowork and the 'SaaSpocalypse' threaten software and data companies. He kept and added to Duolingo during its drawdown, added to Amazon (which he sees as worth about $100 more per share), trimmed an overvalued ASML, bought TSMC, and opened a new position in Chili's parent Brinker International (EAT).",
+  "themes": [
+   {
+    "theme": "SaaSpocalypse / AI disruption of software",
+    "market_impact": "Bearish for seat-based SaaS and data/analytics firms such as Salesforce, Adobe, Intuit, Equifax and FactSet, as AI agents like Claude Cowork disintermediate them. Bullish for AI beneficiaries such as Meta."
+   },
+   {
+    "theme": "Rotation from software into Meta, semiconductors and a consumer turnaround",
+    "market_impact": "Capital moved from CRM, INTU and EFX into META, TSM and EAT."
+   },
+   {
+    "theme": "Valuation discipline in semiconductors",
+    "market_impact": "ASML viewed as overvalued near $1,800 and was trimmed. TSMC seen as the more attractive valuation."
+   },
+   {
+    "theme": "Contrarian buying of AI-feared consumer apps",
+    "market_impact": "Bullish on Duolingo, whose chess vertical surpassed chess.com in daily active users, despite the AI-translation bear case."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-01-30",
+    "event": "Anthropic released 11 plug-ins for Claude Cowork, triggering a software sell-off",
+    "related_assets": "CRM, ADBE, INTU, FDS, MORN, LZ"
+   },
+   {
+    "date": "2026-01 (late)",
+    "event": "Meta Q4 earnings showing 18% ad impression growth and 6% higher price per ad",
+    "related_assets": "META"
+   },
+   {
+    "date": "2026",
+    "event": "Intuit cut its TurboTax forecast; fewer TurboTax users year over year",
+    "related_assets": "INTU"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Meta Platforms",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "META",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Revenue is growing about 30% at a low P/E, below Salesforce's, and he sees no AI disruption risk; AI only helps Meta. This was his largest buy ever.",
+    "quote": "I bought a $186,000 of Meta. Massive buy. This is the biggest buy that I've ever done of any company ever in my portfolio.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Salesforce",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "sold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRM",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-01-30",
+    "reasoning": "He believes Claude is disintermediating Salesforce, which could reduce seat counts. Organic revenue is decelerating and growth increasingly depends on acquisitions.",
+    "quote": "I believe that Anthropic is setting up a bad situation for Salesforce.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Intuit",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "sold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "INTU",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "TurboTax user counts are falling, and AI is very effective at helping people figure out their taxes.",
+    "quote": "I was out of Intuit. I didn't want anything to do with this company. I sold it at $310 per share.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Equifax",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "sold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "EFX",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He sold it as part of his exits from software and credit-data companies amid AI disruption concerns, using the proceeds to fund Meta.",
+    "quote": "I raised cash by selling Salesforce, Intuit, and Equifax.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Adobe",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ADBE",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He changed his mind on Adobe as a turnaround play because its product is directly in the crosshairs of AI disintermediation.",
+    "quote": "You have a product that is directly in the crosshairs of being disintermediated by AI.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Duolingo",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "DUOL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "People learn languages for self-improvement, not for lack of translation tools. Duolingo's chess vertical passed chess.com in daily active users, showing it can cross-sell new verticals.",
+    "quote": "Instead of giving up on this company, I continued to buy when there was maximum fare in the stock.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Mastercard",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "hold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "It remains his largest position; he held it through the 2026 lows and judged it was not hurt much by AI.",
+    "quote": "I maintained Mastercard as my largest position. I held steady in that stock, holding it through the lows of 2026.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Amazon",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "about $100 more than it trades today",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He is willing to wait through heavy capex cycles that suppress free cash flow, believing Amazon has everything going for it.",
+    "quote": "I believe that Amazon is worth about $100 more than it trades today.",
+    "timestamp": ""
+   },
+   {
+    "asset": "ASML",
+    "sentiment": "mixed",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "sold",
+    "target_price": "$1,400-$1,500",
+    "kind": "stock",
+    "ticker_stated": "ASML",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He trimmed because it was overvalued near $1,800. At about $1,300 he now sees it as closer to his fair value estimate.",
+    "quote": "ASML was overvalued at $1,800 per share. That's not the fair value that it should trade at today.",
+    "timestamp": ""
+   },
+   {
+    "asset": "TSMC",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "TSM",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He bought $30,000 because he sees TSMC as an amazing company at a more attractive valuation than ASML.",
+    "quote": "I believe the stock, TSMC, is at a more attractive valuation today than ASML.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Brinker International (Chili's)",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "EAT",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The turnaround is well underway under a strong CEO, with a simplified menu, better value offerings and returning guests, and he sees more room to run.",
+    "quote": "The CEO is doing a great job, but I believe there's more room to run.",
+    "timestamp": ""
+   },
+   {
+    "asset": "S&P Global",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SPGI",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He trimmed about $20,000 at $472 during the SaaS sell-off, then bought back at lower prices; it remains a holding.",
+    "quote": "I sold about $20,000 of S and P Global at $472. And then I bought more at $4.38, $4.15, and $4.12.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Moody's",
+    "sentiment": "neutral",
+    "speaker": "Joseph Carlson",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "sold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MCO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He trimmed $10,000 during the AI-driven software and data sell-off.",
+    "quote": "Moody's by 10,000",
+    "timestamp": ""
+   },
+   {
+    "asset": "Netflix",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NFLX",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He added to his existing Netflix position this year with some of the proceeds from his software exits.",
+    "quote": "some of it going into positions I already own, like Duolingo and Amazon and Netflix.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Software / SaaS sector",
+    "sentiment": "bearish",
+    "speaker": "Joseph Carlson",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "IGV",
+    "catalyst_date": "2026-01-30",
+    "reasoning": "He believes the 'SaaSpocalypse' is real because AI agents disintermediate software products. He finds the story too complex and exited many software names.",
+    "quote": "I've gotten out of many software companies. I think the story is too complex.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Anthropic",
+    "sentiment": "bullish",
+    "speaker": "Joseph Carlson",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He views Anthropic as the most intimidating company in the world, with Claude directly targeting incumbent software value propositions.",
+    "quote": "the big AI lab, the most intimidating company in the world, which is Anthropic",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-15T19:28:19+00:00",
+  "retrieved_at": "2026-12-15T21:11:54+00:00",
+  "transcript_sha256": "e9809fe7a79309af68d7f29d506e42c9ed63a5ea70a465327614d363f2bac5ed",
+  "theme_ideas": [
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "AI agents such as Anthropic's Claude Cowork plug-ins are disintermediating seat-based SaaS and data firms, setting off a 'SaaSpocalypse' sell-off in software.",
+    "effect": "headwind",
+    "strength": "high",
+    "horizon": "medium",
+    "causal_chain": "AI agents automate tasks done in SaaS tools -> fewer seats and weaker pricing power for incumbents like CRM, ADBE and INTU -> software multiples compress and IGV underperforms",
+    "invalidation": "SaaS seat counts and net revenue retention re-accelerate, or software companies successfully monetize AI agents and IGV outperforms",
+    "picks": [],
+    "speakers": "Joseph Carlson"
+   },
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "AI is strengthening ad-driven and hyperscale platforms: Meta reported 18% ad impression growth and 6% higher price per ad, while Amazon keeps investing heavily in capex.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "AI improves ad targeting and engagement -> higher ad volumes and prices at Meta, plus AWS and AI demand at Amazon -> revenue growth at reasonable multiples drives rerating",
+    "invalidation": "Meta ad growth decelerates sharply, or AI capex fails to produce revenue and free cash flow keeps falling without growth payoff",
+    "picks": [
+     "META",
+     "AMZN"
+    ],
+    "speakers": "Joseph Carlson"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "The AI data center build-out continues to drive demand for leading-edge chip manufacturing, with TSMC seen as reasonably valued while ASML looks stretched.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Hyperscaler AI capex stays elevated -> demand for advanced foundry capacity -> TSMC revenue and margin growth",
+    "invalidation": "Hyperscalers cut AI capex guidance, or TSMC advanced-node utilization and orders decline",
+    "picks": [
+     "SMH",
+     "TSM"
+    ],
+    "speakers": "Joseph Carlson"
+   }
+  ]
+ },
+ {
+  "id": "chip-stock-investor-2026-12-15-039e",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2026-12-15",
+  "title": "Is Samsara the Next Big Physical AI Stock? (IOT)",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Is-Samsara-the-Next-Big-Physical-AI-Stock--IOT-e3u9uq8",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1797369136665,
+  "summary": "Chip Stock Investor reviews Samsara (IOT), an end-market IoT/physical-operations company that sells sensors and gateways plus subscription software, and frames it as a real-world data play that AI labs such as Anthropic may try to contest. Q3 FY2027 revenue rose 30% to $541M, with GAAP operating profit, stock-based comp down to 15.7% of revenue and $57M of free cash flow; Q4 guidance implies a slowdown to 23–24% growth. At about 101x trailing free cash flow, their reverse DCF says the stock needs about 27.5% annual FCF-per-share growth for 10 years, which they call a high bar. They set entry price targets of $30 and $35 rather than buying now.",
+  "themes": [
+   {
+    "theme": "Physical AI / physical operations as the next AI end market",
+    "market_impact": "AI labs with deep pockets may push into industrial operations, which could pressure incumbents like Samsara. Samsara's installed hardware and unique real-world data could act as a moat."
+   },
+   {
+    "theme": "Software growth vs. valuation",
+    "market_impact": "High-multiple subscription names that are slowing (30% to 23–24%) face pullback risk even when they beat guidance, so the hosts prefer lower entry prices."
+   },
+   {
+    "theme": "Falling stock-based comp and GAAP profitability",
+    "market_impact": "Reaching GAAP profitability may draw value-oriented investors and possible index inclusion, which supports the shares over the long term."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Q4 FY2027 earnings report (not dated in transcript)",
+    "event": "Samsara Q4 results against guidance of $547–549M revenue (23–24% growth); a beat may still trigger a pullback given the valuation",
+    "related_assets": "IOT"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Samsara",
+    "sentiment": "mixed",
+    "speaker": "unclear",
+    "confidence": "medium",
+    "horizon": "long (10-year reverse DCF)",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "$30 and $35 (entry price targets)",
+    "kind": "stock",
+    "ticker_stated": "IOT",
+    "ticker_inferred": "",
+    "catalyst_date": "Q4 FY2027 earnings",
+    "reasoning": "They like the broad $175B TAM, the real-world data moat, GAAP profitability and falling stock-based comp. However, at about 101x trailing FCF the stock needs about 27.5% annual FCF growth for 10 years, a high bar as growth slows, so they would only revisit it at $30–35.",
+    "quote": "It's a bit of a high bar to clear in our opinion. I think we'll put a couple price targets on this one. Maybe the first one at $30 and then another one at 35.",
+    "timestamp": "12:30"
+   },
+   {
+    "asset": "Samsara growth outlook",
+    "sentiment": "bearish",
+    "speaker": "unclear",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "IOT",
+    "ticker_inferred": "",
+    "catalyst_date": "Q4 FY2027 earnings",
+    "reasoning": "Q4 guidance implies a slowdown, and stock-based comp falling faster than targeted may signal revenue growth trending toward 20%. Even a beat could spark a pullback given the valuation.",
+    "quote": "If they do outperform on revenue, let's see by how much this could be a reason for another pullback.",
+    "timestamp": "10:45"
+   },
+   {
+    "asset": "Physical operations / physical AI end market",
+    "sentiment": "bullish",
+    "speaker": "unclear",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Physical operations make up about 40% of global GDP and IT has historically barely touched them. The market is large enough for many players, including Samsara, Zebra, Impinj, Qualcomm and the AI labs.",
+    "quote": "But the market is so big. Theoretically, there should be lots of room for everybody to carve out their little niche and drive profitability over the long term.",
+    "timestamp": "5:45"
+   },
+   {
+    "asset": "Anthropic",
+    "sentiment": "neutral",
+    "speaker": "unclear",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "AI labs like Anthropic may move into physical operations using their large developer communities and deep pockets, setting up a battle with Samsara's installed base and data.",
+    "quote": "That's kind of like the trade off battle, right, that we're looking at here between, let's say, Anthropic and Samsara.",
+    "timestamp": "14:00"
+   }
+  ],
+  "published_at": "2026-12-15T15:58:02+00:00",
+  "retrieved_at": "2026-12-15T21:12:16+00:00",
+  "transcript_sha256": "009ffa10ae40064220016dc537d7159eb52dc2834917804a51f42c51e3cc56fb",
+  "theme_ideas": []
  }
 ]
