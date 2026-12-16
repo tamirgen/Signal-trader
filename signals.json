@@ -18972,5 +18972,362 @@
     "speakers": "Tom (relayed by Josh Brown)"
    }
   ]
+ },
+ {
+  "id": "all-in-2026-12-16-2884",
+  "podcast": "All-In",
+  "source": "YouTube finance shows",
+  "date": "2026-12-16",
+  "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+  "url": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1797455009820,
+  "summary": "Amazon CEO Andy Jassy tells David Friedberg that AWS AI revenue already exceeds a $25B annual run rate. He says AWS could exceed $1 trillion in annual revenue within 10-20 years and expects roughly 40% revenue growth in both 2027 and 2028 on a ~$185B run rate. He backs this with ~$580B of backlog and ~$220B of 2026 capex, with meaningfully more planned for 2027. He also discusses power and data center constraints, community backlash against data centers, cyber risk from AI-found vulnerabilities, a multi-year timeline for quantum computing, a defense of open-weights models (including Amazon's own Ergo), and warns that the NYC Delivery Protection Act would likely force Amazon to move delivery operations outside the city.",
+  "themes": [
+   {
+    "theme": "Hyperscaler AI capex supercycle",
+    "market_impact": "Amazon's $77B capex quarter, $220B 2026 plan and 'meaningfully more' in 2027 support demand for chips, memory, networking, power and data center construction."
+   },
+   {
+    "theme": "Power and supply constraints on AI growth",
+    "market_impact": "Jassy says growth could be faster absent power, memory and chip constraints. He is hopeful on nuclear/SMRs, which is supportive for power generation and grid investment."
+   },
+   {
+    "theme": "Multi-model enterprise AI and open-weights models",
+    "market_impact": "Jassy argues enterprises avoid lock-in to one model provider. That benefits platforms like Bedrock and argues against a winner-take-all frontier lab outcome."
+   },
+   {
+    "theme": "Data center backlash and local politics",
+    "market_impact": "Community opposition and regulation pose a risk to the pace of the buildout. Amazon is responding with community investment programs and state partnerships such as the Pennsylvania bill."
+   },
+   {
+    "theme": "Gig/delivery labor regulation",
+    "market_impact": "The NYC Delivery Protection Act could raise Amazon's urban delivery costs and push operations outside the city."
+   },
+   {
+    "theme": "AI-driven cybersecurity risk",
+    "market_impact": "AI models are finding vulnerabilities exponentially faster than companies can patch them, raising urgency for security spending and post-quantum encryption upgrades."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027",
+    "event": "Amazon capex expected to be 'meaningfully more' than ~$220B in 2026",
+    "related_assets": "AMZN, AI infrastructure suppliers"
+   },
+   {
+    "date": "2027-2028",
+    "event": "Amazon anticipates ~40% year-over-year revenue growth in both 2027 and 2028 on a ~$185B run rate (as stated by Jassy)",
+    "related_assets": "AMZN"
+   },
+   {
+    "date": "unspecified",
+    "event": "Potential passage of the New York City Delivery Protection Act",
+    "related_assets": "AMZN"
+   },
+   {
+    "date": "2028",
+    "event": "US presidential election; trade unions reportedly withholding support from candidates opposing data centers",
+    "related_assets": "Data center / AI infrastructure"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Amazon / AWS",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "high",
+    "horizon": "long (10-20 years); 2027-2028 for growth guidance",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "2027-2028",
+    "reasoning": "AI revenue is growing about 440x faster than early AWS. He cites a ~$580B diversified backlog, Bedrock use by ~80% of the Fortune 1000, and Trainium commitments from Anthropic and OpenAI. He expects ~40% growth in 2027 and 2028 and a trillion-dollar AWS.",
+    "quote": "We think the AWS business in the next ten to twenty years is gonna end up being over a trillion dollars in annual revenue",
+    "timestamp": ""
+   },
+   {
+    "asset": "Amazon free cash flow / capex cycle",
+    "sentiment": "mixed",
+    "speaker": "Andy Jassy",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Heavy upfront capex creates near-term free cash flow headwinds. He says server gear breaks even in 2-3 years on 5-year deals, so returns over the full equipment life are attractive.",
+    "quote": "that has headwinds with respect to free cash flow. But once you get a couple few years into that cycle ... you really like the free cash flow and the return on invested capital",
+    "timestamp": ""
+   },
+   {
+    "asset": "Amazon NYC delivery operations (NYC Delivery Protection Act)",
+    "sentiment": "bearish",
+    "speaker": "Andy Jassy",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "NYC Delivery Protection Act passage",
+    "reasoning": "The proposed law would bar Amazon's wage floors and vehicle technology for its delivery partners and allow arbitrary suspensions. He says that would force operations outside the city at higher cost.",
+    "quote": "It's almost surely gonna end up with us having to move our you know, our delivery operations in the city outside the city into surrounding areas, which means that'll be more expensive",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI data center buildout",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He compares the buildout to the 1950s highway era, says demand exceeds supply, and calls it essential to US competitiveness with China despite local backlash.",
+    "quote": "I cannot fathom a world right now where we don't build data centers in this country",
+    "timestamp": ""
+   },
+   {
+    "asset": "Power generation / nuclear SMRs",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "OKLO, SMR, CEG",
+    "catalyst_date": "",
+    "reasoning": "He says power is a binding constraint on AI growth and that the industry is helping fund new power, with hope that nuclear becomes a meaningful part of supply.",
+    "quote": "we're hopeful that nuclear is gonna be a meaningful part of this. And, you know, you see all these these inventions like SMR.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Memory and chips supply",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "MU",
+    "catalyst_date": "",
+    "reasoning": "He says AI demand is constrained by memory and chip supply, which implies a tight supply/demand balance.",
+    "quote": "we all believe we could be growing faster than we already are if... Because the demand is there if there weren't constraints on power and memory and chips to some extent",
+    "timestamp": ""
+   },
+   {
+    "asset": "Anthropic",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "medium",
+    "horizon": "3 years",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He expects about six to eight comparable Western models within three years and names Anthropic as one of the big winners. Amazon reportedly owns 20-25% of Anthropic.",
+    "quote": "I feel strongly that Anthropic and OpenAI, they're gonna be two of the big ones",
+    "timestamp": ""
+   },
+   {
+    "asset": "OpenAI",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "medium",
+    "horizon": "3 years",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He names OpenAI as one of the major lasting model providers. He also says it has made multi-gigawatt commitments to Amazon's Trainium chips.",
+    "quote": "I feel strongly that Anthropic and OpenAI, they're gonna be two of the big ones",
+    "timestamp": ""
+   },
+   {
+    "asset": "Quantum computing",
+    "sentiment": "mixed",
+    "speaker": "Andy Jassy",
+    "confidence": "medium",
+    "horizon": "a few years out",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "IONQ, RGTI, QBTS",
+    "catalyst_date": "",
+    "reasoning": "He believes quantum will be impactful for computationally intensive problems and won't be replaced by AI. However, he says it is years from solving even meaningful minority use cases and warns of hype around milestones.",
+    "quote": "I still think it's a few years out before it's solving even meaningful minority use cases that are computationally intensive",
+    "timestamp": ""
+   },
+   {
+    "asset": "One Big Beautiful Bill accelerated depreciation",
+    "sentiment": "neutral",
+    "speaker": "Andy Jassy",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He says the tax benefit is helpful but dwarfed by the scale of capex, so it is not a major driver of the buildout.",
+    "quote": "I think the bill is helpful on the dimension you're talking about, but I I don't think it's the big mover",
+    "timestamp": ""
+   },
+   {
+    "asset": "US GDP / AI buildout contribution",
+    "sentiment": "bullish",
+    "speaker": "David Friedberg",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He cites estimates that the AI buildout is about 6% of GDP and record-low new jobless claims, arguing the economy depends on the buildout.",
+    "quote": "So GDP would be negative if we weren't doing this build out.",
+    "timestamp": ""
+   },
+   {
+    "asset": "US electricity rates / grid",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He says the aged grid was pushed over faster by AI. He expects joint investment to stabilize and eventually lower rates as capacity grows.",
+    "quote": "all those rates will stabilize, and and over time, they may go down as you have more capacity",
+    "timestamp": ""
+   },
+   {
+    "asset": "Robotics",
+    "sentiment": "bullish",
+    "speaker": "Andy Jassy",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He says robotics is growing at an incredibly rapid rate and will have huge positive impacts in industrial settings and homes.",
+    "quote": "I look at robotics, which is growing also at an incredibly rapid rate today",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-16T17:00:00+00:00",
+  "retrieved_at": "2026-12-16T21:03:29+00:00",
+  "transcript_sha256": "a5acbf1f3926307f5348643a002dff8d6a9c71554624d487eb361cac17d73448",
+  "theme_ideas": [
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Amazon plans ~$220B of 2026 capex and 'meaningfully more' in 2027, with AI demand constrained by chip and memory supply.",
+    "effect": "tailwind",
+    "strength": "high",
+    "horizon": "medium",
+    "causal_chain": "Hyperscaler capex rising into 2027 -> sustained orders for accelerators, memory and networking -> tight supply supports chip volumes and pricing",
+    "invalidation": "Amazon or other hyperscalers cut 2027 capex guidance, or memory and chip pricing softens on excess supply.",
+    "picks": [
+     "SMH",
+     "MU"
+    ],
+    "speakers": "Andy Jassy"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "Jassy says power is a binding constraint on AI growth and that hyperscalers are co-funding new generation and grid capacity.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Data center demand exceeds power supply -> hyperscalers fund generation and grid build-out -> orders rise for power equipment and generators",
+    "invalidation": "Data center projects are delayed or cancelled due to local backlash, or hyperscaler capex plateaus.",
+    "picks": [
+     "GRID",
+     "GEV"
+    ],
+    "speakers": "Andy Jassy"
+   },
+   {
+    "theme": "cybersecurity",
+    "event": "AI models are finding software vulnerabilities exponentially faster than companies can patch them, and post-quantum encryption upgrades are looming.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "AI-discovered vulnerabilities outpace patching -> enterprises raise security budgets -> demand grows for endpoint and network security platforms",
+    "invalidation": "Security spending growth decelerates in upcoming earnings and guidance, or AI-driven defense tools commoditize vendors.",
+    "picks": [
+     "CIBR",
+     "CRWD"
+    ],
+    "speakers": "Andy Jassy"
+   },
+   {
+    "theme": "nuclear_uranium",
+    "event": "Jassy hopes nuclear and SMRs become a meaningful part of the power supply for AI data centers.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Power shortage for AI -> hyperscaler interest in firm carbon-free power -> nuclear and fuel supply demand outlook improves",
+    "invalidation": "SMR projects stall on cost or permitting, or hyperscalers turn mainly to gas generation instead.",
+    "picks": [
+     "URA",
+     "CCJ"
+    ],
+    "speakers": "Andy Jassy"
+   },
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "AWS AI revenue already exceeds a $25B run rate, backed by a ~$580B backlog, with ~40% growth expected in 2027-28 and broad enterprise multi-model adoption.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Enterprise AI adoption broadens across models -> hyperscaler platforms capture usage -> cloud revenue growth accelerates",
+    "invalidation": "AWS growth undershoots the ~40% trajectory, or backlog conversion slows.",
+    "picks": [
+     "IGV",
+     "AMZN"
+    ],
+    "speakers": "Andy Jassy"
+   }
+  ]
  }
 ]
