@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17 12:57 ET",
+ "generated": "2026-12-17 13:23 ET",
  "sources": [
   {
    "name": "All-In",
@@ -40,7 +40,7 @@
    "feed": "https://anchor.fm/s/e2cacf78/podcast/rss",
    "status": "ok",
    "latest": "2026-12-17",
-   "new": 1
+   "new": 0
   },
   {
    "name": "Patrick Boyle",
@@ -82,208 +82,8 @@
    "new": 0
   }
  ],
- "episodes": [
-  {
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "date": "2026-12-17",
-   "link": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Why-Is-Samsung-Paying-14-5B-for-a-Cooling-Company--MOD-e3uf14i",
-   "transcript_source": "Deepgram speech-to-text",
-   "transcript_chars": 10940,
-   "status": "extracted",
-   "id": "chip-stock-investor-2026-12-17-087c",
-   "mentions": 7
-  }
- ],
- "new_signals": [
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "Broadcom",
-   "ticker": "AVGO",
-   "ticker_stated": "AVGO",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Casey",
-   "horizon": "unspecified",
-   "hold_days": 60,
-   "reasoning": "Presented as a contrast to Samsung: a company with a clearer path that the hosts really like.",
-   "quote": "Speaking of a company with a much clearer path that we really like, make sure you check out this video right here talking about Broadcom.",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "AI data center heat is becoming a bottleneck, driving rapid cooling demand (Modexus data center revenue +95% YoY) and a wave of cooling M&A (Samsung's $14.5B Modexus deal, Eaton, Ecolab, Flex, Jabil).",
-   "ticker": "GRID",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "AI data center power density rises -> cooling demand surges and strategic buyers pay up for cooling assets -> revenue growth and valuation support for listed cooling/power infrastructure leaders like Vertiv  Wrong if: Hyperscaler capex cuts or a slowdown in data center cooling order growth; cooling M&A activity stalls or deal multiples compress",
-   "quote": "",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "AI data center heat is becoming a bottleneck, driving rapid cooling demand (Modexus data center revenue +95% YoY) and a wave of cooling M&A (Samsung's $14.5B Modexus deal, Eaton, Ecolab, Flex, Jabil).",
-   "ticker": "VRT",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "AI data center power density rises -> cooling demand surges and strategic buyers pay up for cooling assets -> revenue growth and valuation support for listed cooling/power infrastructure leaders like Vertiv  Wrong if: Hyperscaler capex cuts or a slowdown in data center cooling order growth; cooling M&A activity stalls or deal multiples compress",
-   "quote": "",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "Samsung Electronics",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "mixed",
-   "confidence": "high",
-   "speaker": "Nick",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Great business with a huge cash pile from the memory boom and a smart tuck-in deal. However, the chaebol cross-ownership structure and currency risk make it too hard to own.",
-   "quote": "when it comes down to ownership consideration of Samsung, it kind of just goes into the too hard pile",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "Modexus (formerly Modine)",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "neutral",
-   "confidence": "medium",
-   "speaker": "Nick",
-   "horizon": "mid-2027 deal close",
-   "hold_days": 60,
-   "reasoning": "Being acquired by Samsung for $267.35 per share in cash, with fast data center growth but lower operating margins than peers. On EV/sales, Samsung is getting it at a bit of a discount to larger peers.",
-   "quote": "in some ways, Samsung is getting a bit of a discount, at least on an enterprise value to sales basis compared to some of the larger peers here",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "Data center cooling equipment",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Nick",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "Rising energy use in AI data centers produces heat that must be removed, driving rapid growth in cooling demand. The market remains highly competitive and fragmented.",
-   "quote": "Heat is one of the killers of computing power, and there is a lot of it in these things.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "Vertiv",
-   "ticker": "VRT",
-   "ticker_stated": "VRT",
-   "sentiment": "bullish",
-   "confidence": "low",
-   "speaker": "Casey",
-   "horizon": "unspecified",
-   "hold_days": 60,
-   "reasoning": "Described as a really fast-growing builder of data center cooling infrastructure and a competitor to Modexus.",
-   "quote": "That's been a really fast growing data center cooling infrastructure builder.",
-   "status": "skipped",
-   "skip_reason": "confidence low"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "Jabil",
-   "ticker": "JBL",
-   "ticker_stated": "JBL",
-   "sentiment": "neutral",
-   "confidence": "low",
-   "speaker": "Nick",
-   "horizon": "unspecified",
-   "hold_days": 60,
-   "reasoning": "Buying small power delivery and cooling companies to build full systems, which the hosts call a natural fit given its rack and server manufacturing work.",
-   "quote": "So this is a natural fit for them as well.",
-   "status": "skipped",
-   "skip_reason": "sentiment neutral"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "Flex",
-   "ticker": "FLEX",
-   "ticker_stated": "FLEX",
-   "sentiment": "neutral",
-   "confidence": "low",
-   "speaker": "Casey",
-   "horizon": "unspecified",
-   "hold_days": 60,
-   "reasoning": "Spinning off part of its power, cloud and cooling business as Acxiom. The hosts have called Flex out a number of times before.",
-   "quote": "They're actually spinning off part of their power, cloud, and cooling business, which is going to be known as Acxiom.",
-   "status": "skipped",
-   "skip_reason": "sentiment neutral"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "The memory boom is generating huge cash flow at Samsung (~$150B net cash), signaling continued strong AI-driven memory demand.",
-   "ticker": "SMH",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "low",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "AI data center build-out lifts memory demand and pricing -> memory makers generate outsized free cash flow -> supports earnings momentum for memory and AI chip names  Wrong if: Memory pricing rolls over or DRAM/HBM inventories build up",
-   "quote": "",
-   "status": "skipped",
-   "skip_reason": "theme idea strength low below medium"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "title": "Why Is Samsung Paying $14.5B for a Cooling Company? (MOD)",
-   "asset": "The memory boom is generating huge cash flow at Samsung (~$150B net cash), signaling continued strong AI-driven memory demand.",
-   "ticker": "MU",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "low",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "AI data center build-out lifts memory demand and pricing -> memory makers generate outsized free cash flow -> supports earnings momentum for memory and AI chip names  Wrong if: Memory pricing rolls over or DRAM/HBM inventories build up",
-   "quote": "",
-   "status": "skipped",
-   "skip_reason": "theme idea strength low below medium"
-  }
- ],
+ "episodes": [],
+ "new_signals": [],
  "buys": [],
  "tickets": [],
  "shadow": [
@@ -1874,42 +1674,7 @@
    "quote": ""
   }
  ],
- "theme_ideas": [
-  {
-   "theme": "power_datacenter_infrastructure",
-   "event": "AI data center heat is becoming a bottleneck, driving rapid cooling demand (Modexus data center revenue +95% YoY) and a wave of cooling M&A (Samsung's $14.5B Modexus deal, Eaton, Ecolab, Flex, Jabil).",
-   "effect": "tailwind",
-   "strength": "medium",
-   "horizon": "medium",
-   "causal_chain": "AI data center power density rises -> cooling demand surges and strategic buyers pay up for cooling assets -> revenue growth and valuation support for listed cooling/power infrastructure leaders like Vertiv",
-   "invalidation": "Hyperscaler capex cuts or a slowdown in data center cooling order growth; cooling M&A activity stalls or deal multiples compress",
-   "picks": [
-    "GRID",
-    "VRT"
-   ],
-   "speakers": "Nick, Casey",
-   "episode": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "date": "2026-12-17"
-  },
-  {
-   "theme": "semiconductors_ai_compute",
-   "event": "The memory boom is generating huge cash flow at Samsung (~$150B net cash), signaling continued strong AI-driven memory demand.",
-   "effect": "tailwind",
-   "strength": "low",
-   "horizon": "medium",
-   "causal_chain": "AI data center build-out lifts memory demand and pricing -> memory makers generate outsized free cash flow -> supports earnings momentum for memory and AI chip names",
-   "invalidation": "Memory pricing rolls over or DRAM/HBM inventories build up",
-   "picks": [
-    "SMH",
-    "MU"
-   ],
-   "speakers": "Nick",
-   "episode": "chip-stock-investor-2026-12-17-087c",
-   "podcast": "Chip Stock Investor",
-   "date": "2026-12-17"
-  }
- ],
+ "theme_ideas": [],
  "skipped_orders": [
   {
    "action": "SKIP",
