@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated": "2026-12-18 12:45 ET",
+ "generated": "2026-12-18 13:06 ET",
  "sources": [
   {
    "name": "All-In",
@@ -15,7 +15,7 @@
    "type": "podcast",
    "feed": "\u05e4\u05d5\u05d3\u05e7\u05d0\u05e1\u05d8 \u05e9\u05d5\u05dc\u05d7\u05df 4",
    "status": "ok",
-   "latest": "2026-12-18",
+   "latest": "2026-12-11",
    "new": 0
   },
   {
@@ -39,8 +39,8 @@
    "type": "podcast",
    "feed": "https://anchor.fm/s/e2cacf78/podcast/rss",
    "status": "ok",
-   "latest": "2026-12-18",
-   "new": 1
+   "latest": "2026-12-17",
+   "new": 0
   },
   {
    "name": "Patrick Boyle",
@@ -82,157 +82,8 @@
    "new": 0
   }
  ],
- "episodes": [
-  {
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "date": "2026-12-18",
-   "link": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Micron-MU-Earnings-53B-Profit--So-Why-the-Sell-Off-e3uhjgr",
-   "transcript_source": "Deepgram speech-to-text",
-   "transcript_chars": 15058,
-   "status": "extracted",
-   "id": "chip-stock-investor-2026-12-18-371e",
-   "mentions": 4
-  }
- ],
- "new_signals": [
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "Micron",
-   "ticker": "MU",
-   "ticker_stated": "MU",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "unclear",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Record earnings, a huge cash pile with minimal debt, buybacks, and supply chain investments should put a floor under profits in a downturn. The sell-off has already reset the valuation for a cyclical decline.",
-   "quote": "It's reset the valuation and at least partially is factoring for some sort of cyclical downturn",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "AI demand is keeping memory supply well short of demand into 2028, and Micron guides to $68B revenue and 87% gross margin for next quarter.",
-   "ticker": "SMH",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "AI data center build-out drives HBM and DRAM demand -> memory supply stays tight through 2028 -> record pricing, margins and capex flow to memory makers and equipment suppliers  Wrong if: Micron misses its $68B / 87% gross margin guidance in March 2027, memory prices fall, or hyperscalers cut AI capex, which would confirm the peak-cycle fears.",
-   "quote": "",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "AI demand is keeping memory supply well short of demand into 2028, and Micron guides to $68B revenue and 87% gross margin for next quarter.",
-   "ticker": "MU",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "Theme logic",
-   "horizon": "medium",
-   "hold_days": 60,
-   "reasoning": "AI data center build-out drives HBM and DRAM demand -> memory supply stays tight through 2028 -> record pricing, margins and capex flow to memory makers and equipment suppliers  Wrong if: Micron misses its $68B / 87% gross margin guidance in March 2027, memory prices fall, or hyperscalers cut AI capex, which would confirm the peak-cycle fears.",
-   "quote": "",
-   "status": "eligible",
-   "skip_reason": null
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "Memory makers",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "medium",
-   "speaker": "unclear",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "AI has put memory and storage in a different mode than in the past, though profits may peak around 2028. The hosts treat cyclicality as manageable rather than a dealbreaker.",
-   "quote": "We actually like the memory makers here.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "Memory profit margins",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bearish",
-   "confidence": "medium",
-   "speaker": "unclear",
-   "horizon": "2027-2028",
-   "hold_days": 60,
-   "reasoning": "Revenue and operating profit growth are slowing, and rising capex will pressure free cash flow.",
-   "quote": "Probably not in 2027, maybe in 2028, we start to see some downward pressure on the profit margins.",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "Wolfspeed",
-   "ticker": null,
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "low",
-   "speaker": "unclear",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Micron is partnering with Wolfspeed on silicon carbide interposers and taking an equity stake. The hosts note it is low volume, R&D-stage work far from commercial use.",
-   "quote": "We're a ways off from this being an actual commercial solution",
-   "status": "skipped",
-   "skip_reason": "no stated ticker"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "Micron is committing $25B to an advanced packaging facility in Marcy, NY alongside Wolfspeed, extending onshore semiconductor capex.",
-   "ticker": "PAVE",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "low",
-   "speaker": "Theme logic",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Large US fab and packaging investments -> construction and industrial equipment demand -> more spending on US industrial and construction suppliers  Wrong if: The Marcy project is delayed or scaled back, or US semiconductor capex slows as the memory cycle turns.",
-   "quote": "",
-   "status": "skipped",
-   "skip_reason": "theme idea strength low below medium"
-  },
-  {
-   "episode_id": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
-   "asset": "Micron is committing $25B to an advanced packaging facility in Marcy, NY alongside Wolfspeed, extending onshore semiconductor capex.",
-   "ticker": "URI",
-   "ticker_stated": "",
-   "sentiment": "bullish",
-   "confidence": "low",
-   "speaker": "Theme logic",
-   "horizon": "long",
-   "hold_days": 60,
-   "reasoning": "Large US fab and packaging investments -> construction and industrial equipment demand -> more spending on US industrial and construction suppliers  Wrong if: The Marcy project is delayed or scaled back, or US semiconductor capex slows as the memory cycle turns.",
-   "quote": "",
-   "status": "skipped",
-   "skip_reason": "theme idea strength low below medium"
-  }
- ],
+ "episodes": [],
+ "new_signals": [],
  "buys": [],
  "tickets": [],
  "shadow": [
@@ -1849,56 +1700,7 @@
    "quote": "It's reset the valuation and at least partially is factoring for some sort of cyclical downturn"
   }
  ],
- "theme_ideas": [
-  {
-   "theme": "semiconductors_ai_compute",
-   "event": "AI demand is keeping memory supply well short of demand into 2028, and Micron guides to $68B revenue and 87% gross margin for next quarter.",
-   "effect": "tailwind",
-   "strength": "medium",
-   "horizon": "medium",
-   "causal_chain": "AI data center build-out drives HBM and DRAM demand -> memory supply stays tight through 2028 -> record pricing, margins and capex flow to memory makers and equipment suppliers",
-   "invalidation": "Micron misses its $68B / 87% gross margin guidance in March 2027, memory prices fall, or hyperscalers cut AI capex, which would confirm the peak-cycle fears.",
-   "picks": [
-    "SMH",
-    "MU"
-   ],
-   "speakers": "Chip Stock Investor hosts",
-   "episode": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "date": "2026-12-18"
-  },
-  {
-   "theme": "semiconductors_ai_compute",
-   "event": "The market is selling memory stocks on fears that memory growth and profits are peaking, with margin pressure possible in 2027-2028.",
-   "effect": "headwind",
-   "strength": "medium",
-   "horizon": "long",
-   "causal_chain": "Slowing revenue and profit growth plus rising capex -> investors price in a cyclical memory downturn -> valuation compression for memory and related chip stocks",
-   "invalidation": "Memory pricing and margins keep expanding through 2027, with supply still short of demand.",
-   "picks": [],
-   "speakers": "Chip Stock Investor hosts",
-   "episode": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "date": "2026-12-18"
-  },
-  {
-   "theme": "reshoring_infrastructure",
-   "event": "Micron is committing $25B to an advanced packaging facility in Marcy, NY alongside Wolfspeed, extending onshore semiconductor capex.",
-   "effect": "tailwind",
-   "strength": "low",
-   "horizon": "long",
-   "causal_chain": "Large US fab and packaging investments -> construction and industrial equipment demand -> more spending on US industrial and construction suppliers",
-   "invalidation": "The Marcy project is delayed or scaled back, or US semiconductor capex slows as the memory cycle turns.",
-   "picks": [
-    "PAVE",
-    "URI"
-   ],
-   "speakers": "Chip Stock Investor hosts",
-   "episode": "chip-stock-investor-2026-12-18-371e",
-   "podcast": "Chip Stock Investor",
-   "date": "2026-12-18"
-  }
- ],
+ "theme_ideas": [],
  "skipped_orders": [
   {
    "action": "SKIP",
