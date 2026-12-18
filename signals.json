@@ -21773,5 +21773,160 @@
     "speakers": "Kara Murphy, Josh Brown"
    }
   ]
+ },
+ {
+  "id": "chip-stock-investor-2026-12-18-371e",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2026-12-18",
+  "title": "Micron (MU) Earnings: $53B Profit, So Why the Sell-Off?",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Micron-MU-Earnings-53B-Profit--So-Why-the-Sell-Off-e3uhjgr",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1797615809188,
+  "summary": "Chip Stock Investor reviews Micron's Q1 FY2027 results: $64B revenue, $53B operating profit, $35B free cash flow. Q2 guidance calls for $68B revenue and 87% gross margin. The stock still sold off because the market fears memory growth and profits have peaked, with a downturn possible in 2027-2028. The hosts stay constructive: they point to a $119B cash and investment pile against minimal debt, resumed buybacks, and a $25B Marcy, NY advanced packaging investment alongside Wolfspeed (including an equity stake). They argue these moves, plus interest income and AI use in the fabs, could put a higher floor under earnings in the next downturn.",
+  "themes": [
+   {
+    "theme": "Memory cycle peak fears",
+    "market_impact": "Market selling Micron despite record results on expectations that growth and profit are peaking, with margin pressure possibly starting in 2028."
+   },
+   {
+    "theme": "Micron supply chain integration and advanced packaging",
+    "market_impact": "Micron's $25B Marcy, NY packaging investment and equity stake in Wolfspeed could reduce cyclicality and support Wolfspeed's silicon carbide interposer effort."
+   },
+   {
+    "theme": "Silicon carbide interposers for thermal management",
+    "market_impact": "Potential new end market for Wolfspeed in AI advanced packaging, but still low volume and R&D stage."
+   },
+   {
+    "theme": "AI-driven memory supercycle",
+    "market_impact": "Supply expected to stay well short of demand into 2028, supporting memory makers' profits."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027-03",
+    "event": "Micron Q2 FY2027 earnings report (quarter ending February 2027); guidance $68B revenue, 87% gross margin",
+    "related_assets": "MU"
+   },
+   {
+    "date": "2027-2028",
+    "event": "Potential peak in memory cycle profits / margin downturn",
+    "related_assets": "MU, memory makers"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Micron",
+    "sentiment": "bullish",
+    "speaker": "unclear",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MU",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Record earnings, a huge cash pile with minimal debt, buybacks, and supply chain investments should put a floor under profits in a downturn. The sell-off has already reset the valuation for a cyclical decline.",
+    "quote": "It's reset the valuation and at least partially is factoring for some sort of cyclical downturn",
+    "timestamp": ""
+   },
+   {
+    "asset": "Memory makers",
+    "sentiment": "bullish",
+    "speaker": "unclear",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "MU",
+    "catalyst_date": "2028",
+    "reasoning": "AI has put memory and storage in a different mode than in the past, though profits may peak around 2028. The hosts treat cyclicality as manageable rather than a dealbreaker.",
+    "quote": "We actually like the memory makers here.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Memory profit margins",
+    "sentiment": "bearish",
+    "speaker": "unclear",
+    "confidence": "medium",
+    "horizon": "2027-2028",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "MU",
+    "catalyst_date": "2028",
+    "reasoning": "Revenue and operating profit growth are slowing, and rising capex will pressure free cash flow.",
+    "quote": "Probably not in 2027, maybe in 2028, we start to see some downward pressure on the profit margins.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Wolfspeed",
+    "sentiment": "bullish",
+    "speaker": "unclear",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "WOLF",
+    "catalyst_date": "",
+    "reasoning": "Micron is partnering with Wolfspeed on silicon carbide interposers and taking an equity stake. The hosts note it is low volume, R&D-stage work far from commercial use.",
+    "quote": "We're a ways off from this being an actual commercial solution",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-18T16:46:43+00:00",
+  "retrieved_at": "2026-12-18T17:43:29+00:00",
+  "transcript_sha256": "a3ea5e6d10160117558ff22f3eda8e6838fbf36ca0f53f3ee55bb4c1371e83a1",
+  "theme_ideas": [
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "AI demand is keeping memory supply well short of demand into 2028, and Micron guides to $68B revenue and 87% gross margin for next quarter.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "AI data center build-out drives HBM and DRAM demand -> memory supply stays tight through 2028 -> record pricing, margins and capex flow to memory makers and equipment suppliers",
+    "invalidation": "Micron misses its $68B / 87% gross margin guidance in March 2027, memory prices fall, or hyperscalers cut AI capex, which would confirm the peak-cycle fears.",
+    "picks": [
+     "SMH",
+     "MU"
+    ],
+    "speakers": "Chip Stock Investor hosts"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "The market is selling memory stocks on fears that memory growth and profits are peaking, with margin pressure possible in 2027-2028.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Slowing revenue and profit growth plus rising capex -> investors price in a cyclical memory downturn -> valuation compression for memory and related chip stocks",
+    "invalidation": "Memory pricing and margins keep expanding through 2027, with supply still short of demand.",
+    "picks": [],
+    "speakers": "Chip Stock Investor hosts"
+   },
+   {
+    "theme": "reshoring_infrastructure",
+    "event": "Micron is committing $25B to an advanced packaging facility in Marcy, NY alongside Wolfspeed, extending onshore semiconductor capex.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Large US fab and packaging investments -> construction and industrial equipment demand -> more spending on US industrial and construction suppliers",
+    "invalidation": "The Marcy project is delayed or scaled back, or US semiconductor capex slows as the memory cycle turns.",
+    "picks": [
+     "PAVE",
+     "URI"
+    ],
+    "speakers": "Chip Stock Investor hosts"
+   }
+  ]
  }
 ]
