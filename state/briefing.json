@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-19T05:45+00:00",
+ "generated": "2026-12-19T06:07+00:00",
  "today": "2026-12-19",
  "min_voices": 2,
+ "sector_cap_pct": 30,
+ "sectors": {
+  "Technology": {
+   "usd": 3218,
+   "pct": 32.2
+  },
+  "Financials": {
+   "usd": 496,
+   "pct": 5.0
+  }
+ },
  "context": {
   "SPY": {
    "last": 727.18,
@@ -29,6 +40,7 @@
  "positions": [
   {
    "symbol": "AAPL",
+   "sector": "Technology",
    "avg_entry": 356.426,
    "value": 473.44084,
    "pnl": -26.54916,
@@ -66,6 +78,7 @@
   },
   {
    "symbol": "BRK.B",
+   "sector": "Financials",
    "avg_entry": 580.786,
    "value": 495.869804,
    "pnl": -4.120196,
@@ -85,6 +98,7 @@
   },
   {
    "symbol": "CIBR",
+   "sector": "Technology",
    "avg_entry": 95.93,
    "value": 606.210642,
    "pnl": 106.220642,
@@ -104,6 +118,7 @@
   },
   {
    "symbol": "CRWD",
+   "sector": "Technology",
    "avg_entry": 212.74,
    "value": 598.85683,
    "pnl": 98.86683,
@@ -137,6 +152,7 @@
   },
   {
    "symbol": "NVDA",
+   "sector": "Technology",
    "avg_entry": 146.47,
    "value": 481.181064,
    "pnl": -18.808936,
@@ -176,6 +192,7 @@
   },
   {
    "symbol": "QQQ",
+   "sector": "Technology",
    "avg_entry": 639.34,
    "value": 530.231519,
    "pnl": 30.241519,
@@ -197,6 +214,7 @@
   },
   {
    "symbol": "SMH",
+   "sector": "Technology",
    "avg_entry": 445.56,
    "value": 527.617601,
    "pnl": 27.627601,
@@ -230,6 +248,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -307,6 +327,8 @@
     "Joseph Carlson Show",
     "The Compound and Friends"
    ],
+   "sector": "Communication",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -380,6 +402,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -445,6 +469,8 @@
    "strong_voices": [
     "Joseph Carlson Show"
    ],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -494,6 +520,8 @@
    "strong_voices": [
     "The Compound and Friends"
    ],
+   "sector": "Communication",
+   "sector_room_usd": 3000,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -552,6 +580,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -615,6 +645,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Patrick Boyle": {
      "sentiment": "bullish",
@@ -679,6 +711,8 @@
    "strong_voices": [
     "Joseph Carlson Show"
    ],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -717,6 +751,8 @@
    "strong_voices": [
     "Table Four + HaShor HaZoem (The Angry Bull)"
    ],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -761,6 +797,8 @@
    "strong_voices": [
     "Joseph Carlson Show"
    ],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -814,6 +852,8 @@
    "strong_voices": [
     "Joseph Carlson Show"
    ],
+   "sector": "ConsumerDiscretionary",
+   "sector_room_usd": 3000,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bearish",
@@ -899,6 +939,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bearish",
@@ -971,6 +1013,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Industrials",
+   "sector_room_usd": 3000,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -1007,6 +1051,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1043,6 +1089,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "ConsumerDiscretionary",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1085,6 +1133,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1121,6 +1171,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1163,6 +1215,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "ConsumerStaples",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1219,6 +1273,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Chip Stock Investor": {
      "sentiment": "bearish",
@@ -1303,6 +1359,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -1360,6 +1418,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1396,6 +1456,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1446,6 +1508,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Communication",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -1502,6 +1566,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Financials",
+   "sector_room_usd": 2504,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1554,6 +1620,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1601,6 +1669,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1653,6 +1723,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Masters in Business": {
      "sentiment": "bullish",
@@ -1689,6 +1761,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "ConsumerDiscretionary",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1725,6 +1799,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1761,6 +1837,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Financials",
+   "sector_room_usd": 2504,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -1813,6 +1891,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Masters in Business": {
      "sentiment": "bullish",
@@ -1849,6 +1929,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1893,6 +1975,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -1955,6 +2039,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2010,6 +2096,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2084,6 +2172,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -2130,6 +2220,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2172,6 +2264,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -2226,6 +2320,8 @@
    "contested": true,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "ConsumerDiscretionary",
+   "sector_room_usd": 3000,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -2288,6 +2384,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -2324,6 +2422,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Chip Stock Investor": {
      "sentiment": "bullish",
@@ -2360,6 +2460,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3000,
    "views": {
     "Chip Stock Investor": {
      "sentiment": "bullish",
@@ -2412,6 +2514,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "ConsumerStaples",
+   "sector_room_usd": 3000,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -2464,6 +2568,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bearish",
@@ -2516,6 +2622,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -2552,6 +2660,8 @@
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -217,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",

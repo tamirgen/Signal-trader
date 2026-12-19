@@ -1,6 +1,10 @@
-# Briefing 2026-12-19T05:45+00:00 (live data, read-only)
+# Briefing 2026-12-19T06:07+00:00 (live data, read-only)
 
 **Market:** SPY $727.18 (day -0.0%, 5d +3.1%, 1m -0.4%; 1m range $686.75-$741.24, -1.9% from the high, volume 1.4x normal); QQQ $677.53 (day -0.0%, 5d +5.8%, 1m +2.7%; 1m range $606.28-$677.83, -0.0% from the high, volume 1.0x normal)
+
+## Sector exposure (cap 30% of the account per sector; new buys only)
+- Technology: $3,218 (32.2%)
+- Financials: $496 (5.0%)
 
 ## Open positions
 - **AAPL** entry $356.426, P/L $-27: $337.56 (day -0.1%, 5d -0.3%, 1m -4.2%; 1m range $323.25-$359.49, -6.1% from the high, volume 1.3x normal) · voices: The Compound and Friends
@@ -20,7 +24,7 @@
 - **SMH** entry $445.56, P/L $+28: $470.31 (day +0.4%, 5d +10.1%, 1m +2.4%; 1m range $393.88-$479.88, -2.0% from the high, volume 0.8x normal) · voices: Micha Stocks
 
 ## Candidates (entry bar on sources: 2+ independent bullish voices, none bearish)
-- **AVGO** [MEETS SOURCE BAR] bullish: Chip Stock Investor, Micha Stocks, The Compound and Friends
+- **AVGO** (Technology) [MEETS SOURCE BAR; NO ROOM in Technology (room $0)] bullish: Chip Stock Investor, Micha Stocks, The Compound and Friends
   - $389.70 (day -0.4%, 5d +11.2%, 1m +10.1%; 1m range $278.01-$394.55, -1.2% from the high, volume 1.4x normal)
   - Micha Stocks (2026-12-13, bullish, medium, mention_only): Broadcom reported strong results with good guidance and rose 10.6% on the week.
   - Chip Stock Investor (2026-12-17, bullish, medium, mention_only): Presented as a contrast to Samsung: a company with a clearer path that the hosts really like.
@@ -28,7 +32,7 @@
   - news Dec 17: Reports of SpaceX-Broadcom AI Chip Partnership Denied (fiscal.ai)
   - news Dec 17: SpaceX Developing AI Chip With Broadcom (fiscal.ai)
   - news Dec 16: Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services (fiscal.ai)
-- **META** [MEETS SOURCE BAR] bullish: Joseph Carlson Show, Micha Stocks, The Compound and Friends
+- **META** (Communication) [MEETS SOURCE BAR] bullish: Joseph Carlson Show, Micha Stocks, The Compound and Friends
   - $712.50 (day +1.3%, 5d +3.7%, 1m +15.6%; 1m range $558.98-$716.25, -0.5% from the high, volume 0.7x normal)
   - Micha Stocks (2026-12-13, bullish, low, mention_only): Meta continues its recovery, and its Muse agent was approved to operate across 27 EU countries.
   - Joseph Carlson Show (2026-12-15, bullish, high, bought): Revenue is growing about 30% at a low P/E, below Salesforce's, and he sees no AI disruption risk; AI only helps Meta. This was his largest buy ever.
@@ -36,50 +40,50 @@
   - news Dec 18: UK High Court Dismisses Meta's Legal Challenge Against Ofcom Penalty Calculations (fiscal.ai)
   - news Dec 18: Meta Plans Enterprise Version of Muse AI Assistant for 2027 (fiscal.ai)
   - news Dec 17: Meta to Implement Monthly AI Token Budgets for Employees (fiscal.ai)
-- **AMD** [MEETS SOURCE BAR] bullish: Micha Stocks, The Compound and Friends
+- **AMD** (Technology) [MEETS SOURCE BAR; NO ROOM in Technology (room $0)] bullish: Micha Stocks, The Compound and Friends
   - $512.34 (day -0.1%, 5d +21.9%, 1m -3.4%; 1m range $370.44-$554.99, -7.7% from the high, volume 0.6x normal)
   - Micha Stocks (2026-12-15, bullish, low, mention_only): Rose 1.7% on the day and looks interesting if it attracts more buyers.
   - The Compound and Friends (2026-12-18, bullish, medium, mention_only): Chart looks strong; sees AMD among semis that could take out highs.
   - news Dec 17: Advanced Micro Devices Insider Sold Shares Worth $4,165,304 (fiscal.ai)
   - news Dec 17: Wells Fargo Maintains Buy Rating on Advanced Micro Devices (fiscal.ai)
   - news Dec 17: AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China (fiscal.ai)
-- **DUOL** [MEETS SOURCE BAR] bullish: Joseph Carlson Show, The Compound and Friends
+- **DUOL** (Technology) [MEETS SOURCE BAR; NO ROOM in Technology (room $0)] bullish: Joseph Carlson Show, The Compound and Friends
   - $176.88 (day +2.7%, 5d +6.3%, 1m +10.4%; 1m range $141.94-$181.90, -2.8% from the high, volume 1.4x normal)
   - Joseph Carlson Show (2026-12-15, bullish, high, bought): People learn languages for self-improvement, not for lack of translation tools. Duolingo's chess vertical passed chess.com in daily active users, showing it can cross-sell new verticals.
   - The Compound and Friends (2026-12-15, bullish, low, looks_attractive): It is among his favored smaller internet names, as relayed by Josh Brown.
-- **NFLX** [MEETS SOURCE BAR] bullish: Joseph Carlson Show, The Compound and Friends
+- **NFLX** (Communication) [MEETS SOURCE BAR] bullish: Joseph Carlson Show, The Compound and Friends
   - $61.24 (day -0.5%, 5d -1.1%, 1m +2.4%; 1m range $56.56-$62.70, -2.3% from the high, volume 0.7x normal)
   - Joseph Carlson Show (2026-12-15, bullish, medium, bought): He added to his existing Netflix position this year with some of the proceeds from his software exits.
   - The Compound and Friends (2026-12-15, bullish, high, recommends_buy, target $90): Netflix is a top-three internet pick, with the trio seen having 30-40% upside.
   - news Dec 18: Netflix Korea Greenlights 'Men of the Harem' Adaptation (fiscal.ai)
   - news Dec 17: Netflix and Other Streaming Services to Face Stricter UK Regulations (fiscal.ai)
-- **ORCL** [MEETS SOURCE BAR] bullish: Micha Stocks, The Compound and Friends
+- **ORCL** (Technology) [MEETS SOURCE BAR; NO ROOM in Technology (room $0)] bullish: Micha Stocks, The Compound and Friends
   - $120.50 (day +0.3%, 5d +24.0%, 1m +5.8%; 1m range $92.31-$121.42, -0.8% from the high, volume 0.6x normal)
   - Micha Stocks (2026-12-17, bullish, low, mention_only): Oracle signaled strong revenue, early deliveries and customer growth, which he believes calmed investors and helped the rally.
   - The Compound and Friends (2026-12-15, bullish, medium, mention_only): Revenue grew almost 40% to $22B despite a $24.4B quarterly cash burn, and management guided burn down to $5B for the second half. If that holds, the stock may have bottomed.
   - news Dec 18: Natural Gas Pipeline Approved for Oracle's AI Data Center (fiscal.ai)
   - news Dec 17: Oracle Reports $555 Million Restructuring Charge (fiscal.ai)
   - news Dec 17: VeriKlick Joins Oracle PartnerNetwork (fiscal.ai)
-- **PANW** [MEETS SOURCE BAR] bullish: Patrick Boyle, The Compound and Friends
+- **PANW** (Technology) [MEETS SOURCE BAR; NO ROOM in Technology (room $0)] bullish: Patrick Boyle, The Compound and Friends
   - $487.33 (day +4.6%, 5d +10.9%, 1m +43.5%; 1m range $337.74-$503.24, -3.2% from the high, volume 1.1x normal)
   - Patrick Boyle (2026-12-13, bullish, low, mention_only): The stock rose 14% the day after the NSA warning. The same news was a windfall for sellers of new security 'locks'.
   - The Compound and Friends (2026-12-18, bullish, low, mention_only): Cited alongside CrowdStrike as part of the cyber secular trend.
   - news Dec 18: Analysts Update Ratings and Price Targets for Palo Alto Networks (fiscal.ai)
   - news Dec 18: Wells Fargo Raises Palo Alto Networks Price Target to $540 (fiscal.ai)
   - news Dec 18: Palo Alto Networks to Acquire Clutch Security (fiscal.ai)
-- **EAT** [STRONG SINGLE SOURCE, FLAG TO OWNER] bullish: Joseph Carlson Show
+- **EAT** (Unknown) [STRONG SINGLE SOURCE, FLAG TO OWNER] bullish: Joseph Carlson Show
   - $212.56 (day +3.0%, 5d -1.0%, 1m +4.4%; 1m range $185.81-$224.24, -5.2% from the high, volume 0.6x normal)
   - Joseph Carlson Show (2026-12-15, bullish, high, bought): The turnaround is well underway under a strong CEO, with a simplified menu, better value offerings and returning guests, and he sees more room to run.
-- **MELI** [STRONG SINGLE SOURCE, FLAG TO OWNER] bullish: Table Four + HaShor HaZoem (The Angry Bull)
+- **MELI** (Unknown) [STRONG SINGLE SOURCE, FLAG TO OWNER] bullish: Table Four + HaShor HaZoem (The Angry Bull)
   - $1,456.68 (day +0.8%, 5d +0.1%, 1m +2.4%; 1m range $1,335.77-$1,559.00, -6.6% from the high, volume 0.4x normal)
   - Table Four + HaShor HaZoem (The Angry Bull) (2026-12-15, bullish, high, bought): Sees it as Amazon plus PayPal for Latin America, with dominant logistics, about 30% revenue growth for 31 straight quarters and a growing middle class, available 44% below its peak. Credit risk and Chinese competition led them to buy only a
   - news Dec 16: Jefferies Maintains Buy Rating on MercadoLibre (fiscal.ai)
-- **TSM** [STRONG SINGLE SOURCE, FLAG TO OWNER] bullish: Joseph Carlson Show
+- **TSM** (Technology) [STRONG SINGLE SOURCE, FLAG TO OWNER; NO ROOM in Technology (room $0)] bullish: Joseph Carlson Show
   - $354.84 (day -0.6%, 5d +7.3%, 1m -2.1%; 1m range $317.32-$386.48, -8.2% from the high, volume 0.8x normal)
   - Joseph Carlson Show (2026-12-15, bullish, high, bought): He bought $30,000 because he sees TSMC as an amazing company at a more attractive valuation than ASML.
   - news Dec 18: Greater Changhua 2b and 4 Offshore Wind Farms Begin Commercial Operations (fiscal.ai)
   - news Dec 16: TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus (fiscal.ai)
-- **AMZN** [contested] bullish: Joseph Carlson Show, The Compound and Friends · bearish: All-In, Table Four + HaShor HaZoem (The Angry Bull)
+- **AMZN** (ConsumerDiscretionary) [contested] bullish: Joseph Carlson Show, The Compound and Friends · bearish: All-In, Table Four + HaShor HaZoem (The Angry Bull)
   - $264.68 (day +2.0%, 5d +4.9%, 1m -1.1%; 1m range $235.97-$274.00, -3.4% from the high, volume 0.9x normal)
   - Table Four + HaShor HaZoem (The Angry Bull) (2026-12-15, bearish, low, mention_only): 60% of US product searches start on Amazon, but AI assistants like Gemini could intermediate shopping searches, which threatens Amazon.
   - Joseph Carlson Show (2026-12-15, bullish, high, bought, target about $100 more than it trades today): He is willing to wait through heavy capex cycles that suppress free cash flow, believing Amazon has everything going for it.
@@ -88,7 +92,7 @@
   - news Dec 18: Amazon Partners with Zipline for Drone Delivery (fiscal.ai)
   - news Dec 18: Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light (fiscal.ai)
   - news Dec 18: Amazon Pay India CEO Vikas Bansal Resigns (fiscal.ai)
-- **ADBE** [contested] bullish: Micha Stocks · bearish: Joseph Carlson Show, The Compound and Friends
+- **ADBE** (Technology) [contested; NO ROOM in Technology (room $0)] bullish: Micha Stocks · bearish: Joseph Carlson Show, The Compound and Friends
   - $205.14 (day +1.4%, 5d -1.3%, 1m -9.3%; 1m range $194.98-$236.73, -13.3% from the high, volume 0.8x normal)
   - Joseph Carlson Show (2026-12-15, bearish, medium, mention_only): He changed his mind on Adobe as a turnaround play because its product is directly in the crosshairs of AI disintermediation.
   - Micha Stocks (2026-12-16, bullish, medium, hold): Part of Burry's portfolio of broken stocks he believes are not broken companies.
@@ -96,30 +100,30 @@
   - news Dec 18: Wells Fargo Adjusts Adobe Price Target (fiscal.ai)
   - news Dec 17: Adobe Photoshop Named 2027 AI Image Editing Pick by Expert Consumers (fiscal.ai)
   - news Dec 17: Adobe Recognized in Constellation Research's 2026 Enterprise Awards (fiscal.ai)
-- **AER** [one voice] bullish: Table Four + HaShor HaZoem (The Angry Bull)
+- **AER** (Industrials) [one voice] bullish: Table Four + HaShor HaZoem (The Angry Bull)
   - $170.27 (day +0.6%, 5d -1.0%, 1m -1.1%; 1m range $163.37-$179.86, -5.3% from the high, volume 0.8x normal)
   - Table Four + HaShor HaZoem (The Angry Bull) (2026-12-15, bullish, medium, hold): Signed leases with Korean Air for two converted 777 freighters (with Israel Aerospace Industries). Gili adds that the company's theme tailwind cushions it against competition.
-- **BIRK** [one voice] bullish: Micha Stocks
+- **BIRK** (Unknown) [one voice] bullish: Micha Stocks
   - $26.15 (day +0.2%, 5d +3.6%, 1m -27.6%; 1m range $23.56-$36.54, -28.4% from the high, volume 1.1x normal)
   - Micha Stocks (2026-12-16, bullish, medium, hold): Part of Burry's contrarian holdings in beaten-down names.
-- **BKNG** [one voice] bullish: Micha Stocks
+- **BKNG** (ConsumerDiscretionary) [one voice] bullish: Micha Stocks
   - $153.19 (day +3.3%, 5d -1.4%, 1m -0.1%; 1m range $143.70-$158.90, -3.6% from the high, volume 1.5x normal)
   - Micha Stocks (2026-12-16, bullish, medium, hold): Part of Burry's contrarian holdings in beaten-down names.
   - news Dec 18: Wells Fargo Adjusts Booking Holdings Price Target (fiscal.ai)
-- **BUG** [one voice] bullish: Micha Stocks
+- **BUG** (Unknown) [one voice] bullish: Micha Stocks
   - $59.68 (day +5.4%, 5d +11.1%, 1m +28.3%; 1m range $44.84-$60.55, -1.4% from the high, volume 1.0x normal)
   - Micha Stocks (2026-12-12, bullish, medium, looks_attractive, target about 18.5% upside): It is 100% software and has a chart similar to HACK, with 18.5% potential as long as it holds its support level. He names it one of the most suitable for entry.
-- **CME** [one voice] bullish: The Compound and Friends
+- **CME** (Unknown) [one voice] bullish: The Compound and Friends
   - $312.29 (day +1.8%, 5d -0.7%, 1m +0.7%; 1m range $301.47-$324.24, -3.7% from the high, volume 0.6x normal)
   - The Compound and Friends (2026-12-15, bullish, medium, mention_only): Rising futures and commodity trading and hedging activity should benefit CME; he expects a breakout soon. Michael Batnick likes CME the best of the exchange names.
   - news Dec 18: CME Group Fines Merrill Lynch Commodities for Position Limit Violations (fiscal.ai)
-- **COST** [one voice] bullish: The Compound and Friends
+- **COST** (ConsumerStaples) [one voice] bullish: The Compound and Friends
   - $1,040.70 (day +2.1%, 5d -0.8%, 1m -5.1%; 1m range $998.05-$1,122.67, -7.3% from the high, volume 0.9x normal)
   - The Compound and Friends (2026-12-14, bullish, low, mention_only): He cites it as a monster compounder driven by management competence rather than technology.
   - news Dec 18: Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs (fiscal.ai)
   - news Dec 18: Sports Research Expands Costco Partnership with Five New Product Launches (fiscal.ai)
   - news Dec 17: Costco Executive Vice President Sells $2.06 Million in Shares (fiscal.ai)
-- **CRM** [contested] bullish: The Compound and Friends · bearish: Chip Stock Investor, Joseph Carlson Show, Micha Stocks
+- **CRM** (Technology) [contested; NO ROOM in Technology (room $0)] bullish: The Compound and Friends · bearish: Chip Stock Investor, Joseph Carlson Show, Micha Stocks
   - $157.72 (day -1.0%, 5d -4.2%, 1m -17.2%; 1m range $153.54-$200.34, -21.3% from the high, volume 0.7x normal)
   - Chip Stock Investor (2026-12-12, bearish, low, mention_only): The host says Salesforce is losing pharma CRM share to Veeva, calls it a slower, 'lumbering' business with only 12% revenue growth, and notes its margins trail Veeva's.
   - Joseph Carlson Show (2026-12-15, bearish, high, sold): He believes Claude is disintermediating Salesforce, which could reduce seat counts. Organic revenue is decelerating and growth increasingly depends on acquisitions.
@@ -128,105 +132,105 @@
   - news Dec 18: Ellipsis Health Raises $70 Million Series B Funding Co-Led by Salesforce (fiscal.ai)
   - news Dec 18: Salesforce Contributes to NVIDIA Nemotron Model Performance Gains (fiscal.ai)
   - news Dec 18: CloudFiles Launches MCP Server for Salesforce Integration (fiscal.ai)
-- **DECK** [one voice] bullish: Micha Stocks
+- **DECK** (Unknown) [one voice] bullish: Micha Stocks
   - $75.71 (day +1.7%, 5d +0.0%, 1m -9.4%; 1m range $71.58-$88.22, -14.2% from the high, volume 1.0x normal)
   - Micha Stocks (2026-12-16, bullish, medium, hold): Burry holds beaten-down stocks, betting the stock is broken but the company is not.
-- **GEN** [one voice] bullish: The Compound and Friends
+- **GEN** (Unknown) [one voice] bullish: The Compound and Friends
   - $32.00 (day +3.7%, 5d +2.2%, 1m +5.1%; 1m range $28.89-$33.07, -3.2% from the high, volume 1.0x normal)
   - The Compound and Friends (2026-12-15, bullish, low, looks_attractive): It is among his favored smaller internet names in consumer cybersecurity, as relayed by Josh Brown.
   - news Dec 18: Wells Fargo Raises Price Target on Gen Digital to $30 From $28 (fiscal.ai)
   - news Dec 18: Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38 (fiscal.ai)
-- **GOOGL** [contested] bullish: Table Four + HaShor HaZoem (The Angry Bull) · bearish: Micha Stocks, The Compound and Friends
+- **GOOGL** (Communication) [contested] bullish: Table Four + HaShor HaZoem (The Angry Bull) · bearish: Micha Stocks, The Compound and Friends
   - $282.69 (day +0.1%, 5d +5.2%, 1m +0.1%; 1m range $259.17-$301.64, -6.3% from the high, volume 0.6x normal)
   - Micha Stocks (2026-12-13, bearish, low, mention_only): Google weakened during the week for no particular reason.
   - Table Four + HaShor HaZoem (The Angry Bull) (2026-12-18, bullish, low, mention_only): Google's deep pockets let it give Gemini away free until OpenAI runs out of money.
   - The Compound and Friends (2026-12-15, bearish, high, mention_only, target $215 gap fill): The chart looks terrible after new lows, and he expects a gap fill at 215 from 258, despite a 16x forward P/E he finds attractive long term.
-- **GS** [one voice] bullish: The Compound and Friends
+- **GS** (Financials) [one voice] bullish: The Compound and Friends
   - $823.73 (day +1.2%, 5d +4.0%, 1m -5.7%; 1m range $770.36-$891.25, -7.6% from the high, volume 0.6x normal)
   - The Compound and Friends (2026-12-15, bullish, medium, considering_buying): He would buy aggressively if Goldman's selloff deepens to about 40%, believing the bank selloff is overdone.
   - news Dec 18: Goldman Sachs Revises 2027 Oil Spread Forecast (fiscal.ai)
   - news Dec 18: Oppenheimer Upgrades Goldman Sachs to Market Perform (fiscal.ai)
   - news Dec 18: Goldman Sachs Discloses Major Holdings in Delivery Hero SE (fiscal.ai)
-- **HACK** [one voice] bullish: Micha Stocks
+- **HACK** (Technology) [one voice; NO ROOM in Technology (room $0)] bullish: Micha Stocks
   - $149.30 (day +4.9%, 5d +10.2%, 1m +24.7%; 1m range $114.56-$150.99, -1.1% from the high, volume 2.0x normal)
   - Micha Stocks (2026-12-12, bullish, medium, looks_attractive, target about 16% upside (cup measured move)): It broke above resistance and retested support at 134.12; if that holds, the cup pattern implies about 16% upside. He names it one of the most suitable for entry now.
   - news Dec 18: Notice of Extra General Meeting for Hacksaw AB (fiscal.ai)
   - news Dec 17: Major Shareholder Sells Shares in Hacksaw Following Stock Price Decline (fiscal.ai)
-- **ICE** [one voice] bullish: The Compound and Friends
+- **ICE** (Unknown) [one voice] bullish: The Compound and Friends
   - $176.37 (day +1.4%, 5d -2.0%, 1m +2.6%; 1m range $169.77-$184.88, -4.6% from the high, volume 0.5x normal)
   - The Compound and Friends (2026-12-15, bullish, medium, mention_only): Increased trading across asset classes gives exchanges visibility to raise guidance and beat estimates; the chart is near a breakout.
   - news Dec 18: Intercontinental Exchange Completes Acquisition of MarketAxess (fiscal.ai)
   - news Dec 18: Canlan Ice Sports Corp. Hits 52-Week High (fiscal.ai)
   - news Dec 18: ICE Commodity Traceability Platform Accepted as Private Control System for EU Deforestation Regulation (fiscal.ai)
-- **IYRI** [one voice] bullish: Masters in Business
+- **IYRI** (Unknown) [one voice] bullish: Masters in Business
   - $46.83 (day +0.6%, 5d -0.2%, 1m -1.0%; 1m range $45.89-$47.38, -1.2% from the high, volume 4.2x normal)
   - Masters in Business (2026-12-16, bullish, low, mention_only): Long the Dow Jones US Real Estate Capped Index, selling IYR FLEX calls; he says growth has been strong with distributions around 11-12%.
-- **LULU** [one voice] bullish: Micha Stocks
+- **LULU** (ConsumerDiscretionary) [one voice] bullish: Micha Stocks
   - $90.69 (day -1.8%, 5d -5.2%, 1m -18.1%; 1m range $87.85-$110.53, -17.9% from the high, volume 0.6x normal)
   - Micha Stocks (2026-12-16, bullish, medium, hold): Part of Burry's contrarian holdings in beaten-down names.
-- **LYV** [one voice] bullish: The Compound and Friends
+- **LYV** (Unknown) [one voice] bullish: The Compound and Friends
   - $190.39 (day +1.1%, 5d -2.8%, 1m +4.9%; 1m range $174.10-$197.49, -3.6% from the high, volume 1.0x normal)
   - The Compound and Friends (2026-12-15, bullish, low, mention_only): He calls it his favorite experiential stock in passing.
-- **MA** [one voice] bullish: Joseph Carlson Show
+- **MA** (Financials) [one voice] bullish: Joseph Carlson Show
   - $655.04 (day +1.4%, 5d -1.0%, 1m +1.8%; 1m range $624.22-$682.11, -4.0% from the high, volume 0.8x normal)
   - Joseph Carlson Show (2026-12-15, bullish, medium, hold): It remains his largest position; he held it through the 2026 lows and judged it was not hurt much by AI.
   - news Dec 18: Mastercard to Serve as Title Sponsor for Disrupt Asia 2027 (fiscal.ai)
   - news Dec 18: BMO Capital Adjusts Mastercard Price Target to $740 From $702 (fiscal.ai)
   - news Dec 17: Autonomous Research Adjusts Mastercard Price Target (fiscal.ai)
-- **MLPI** [one voice] bullish: Masters in Business
+- **MLPI** (Unknown) [one voice] bullish: Masters in Business
   - $51.48 (day +2.1%, 5d +2.1%, 1m +1.9%; 1m range $48.49-$52.78, -2.5% from the high, volume 1.0x normal)
   - Masters in Business (2026-12-16, bullish, low, mention_only): Offers MLP exposure with a 1099 instead of a K-1 by selling AMLP FLEX calls; distributions run about 13-15%, and he says growth has been strong.
-- **MRNA** [one voice] bullish: The Compound and Friends
+- **MRNA** (Unknown) [one voice] bullish: The Compound and Friends
   - $240.66 (day -0.5%, 5d +2.3%, 1m +22.3%; 1m range $190.19-$282.43, -14.8% from the high, volume 1.7x normal)
   - The Compound and Friends (2026-12-18, bullish, low, mention_only): Personalized cancer vaccine shown to work in bladder cancer, with a large patient population.
   - news Dec 18: Wall Street Analysts Update Ratings and Price Targets for Moderna (fiscal.ai)
-- **MU** [contested] bullish: Chip Stock Investor · bearish: Micha Stocks
+- **MU** (Technology) [contested; NO ROOM in Technology (room $0)] bullish: Chip Stock Investor · bearish: Micha Stocks
   - $804.15 (day -0.3%, 5d +6.3%, 1m +14.1%; 1m range $548.20-$866.00, -7.1% from the high, volume 1.5x normal)
   - Micha Stocks (2026-12-17, bearish, medium, mention_only): Micron beat on revenue but said demand is slowing and didn't sound confident enough, sending the stock down ~7.6% after hours.
   - Chip Stock Investor (2026-12-18, bullish, medium, looks_attractive): Record earnings, a huge cash pile with minimal debt, buybacks, and supply chain investments should put a floor under profits in a downturn. The sell-off has already reset the valuation for a cyclical decline.
   - news Dec 18: Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock Repurchase Program (fiscal.ai)
   - news Dec 18: Micron and Wolfspeed Announce $600 Million Strategic Collaboration (fiscal.ai)
   - news Dec 17: Micron Reports Record Fiscal Q1 2027 Financial Results (fiscal.ai)
-- **NET** [one voice] bullish: Micha Stocks
+- **NET** (Technology) [one voice; NO ROOM in Technology (room $0)] bullish: Micha Stocks
   - $374.77 (day +2.3%, 5d +21.1%, 1m +24.5%; 1m range $265.81-$388.94, -3.6% from the high, volume 0.7x normal)
   - Micha Stocks (2026-12-15, bullish, medium, mention_only): Up 10% after bouncing off the 150-day moving average and signing an $8.6B deal with an unnamed AI company. It is near its all-time high and looks strong relative to the market.
   - news Dec 18: Citi Maintains Buy Rating and $450 Price Target for Cloudflare (fiscal.ai)
   - news Dec 18: BofA Securities Reaffirms Buy Rating on Cloudflare Amid Cybersecurity Sector Outlook (fiscal.ai)
   - news Dec 18: Cloudflare CEO Matthew Prince Discusses AI Cybersecurity Risks (fiscal.ai)
-- **RSP** [contested] bullish: The Compound and Friends · bearish: Micha Stocks
+- **RSP** (Unknown) [contested] bullish: The Compound and Friends · bearish: Micha Stocks
   - $215.49 (day +0.2%, 5d +1.7%, 1m +0.0%; 1m range $206.51-$221.55, -2.7% from the high, volume 0.8x normal)
   - Micha Stocks (2026-12-13, bearish, medium, mention_only): More stocks fell than rose during the week, showing participation is narrowing.
   - The Compound and Friends (2026-12-14, bullish, low, looks_attractive): She suggests it as an alternative for investors who lack conviction in NVIDIA or the AI trade.
-- **SFM** [one voice] bullish: Micha Stocks
+- **SFM** (Unknown) [one voice] bullish: Micha Stocks
   - $47.43 (day +0.1%, 5d -3.3%, 1m -2.3%; 1m range $45.84-$53.84, -11.9% from the high, volume 0.7x normal)
   - Micha Stocks (2026-12-16, bullish, medium, hold): Part of Burry's contrarian holdings in beaten-down names.
   - news Dec 17: Stiller's Soda Launches in Sprouts Farmers Market Stores (fiscal.ai)
-- **SPGI** [one voice] bullish: Joseph Carlson Show
+- **SPGI** (Unknown) [one voice] bullish: Joseph Carlson Show
   - $461.32 (day +1.6%, 5d +0.3%, 1m +3.4%; 1m range $434.09-$481.07, -4.1% from the high, volume 1.0x normal)
   - Joseph Carlson Show (2026-12-15, bullish, medium, bought): He trimmed about $20,000 at $472 during the SaaS sell-off, then bought back at lower prices; it remains a holding.
   - news Dec 18: S&P Global Ratings Forecasts Hong Kong Economic Growth to Moderate in 2027 (fiscal.ai)
   - news Dec 17: S&P Global Ratings Upgrades Tokio Marine HCC Financial Strength Ratings (fiscal.ai)
   - news Dec 17: S&P Global Ratings Publishes Report on Global Aging and Debt (fiscal.ai)
-- **TSLA** [contested] bullish: Table Four + HaShor HaZoem (The Angry Bull) · bearish: Micha Stocks
+- **TSLA** (ConsumerDiscretionary) [contested] bullish: Table Four + HaShor HaZoem (The Angry Bull) · bearish: Micha Stocks
   - $393.46 (day +4.7%, 5d +12.7%, 1m +2.6%; 1m range $343.66-$430.41, -8.6% from the high, volume 1.0x normal)
   - Micha Stocks (2026-12-13, bearish, medium, mention_only): Tesla fell 15% after merger negotiations with SpaceX ended without success, so no merger announcement is expected by year-end.
   - Table Four + HaShor HaZoem (The Angry Bull) (2026-12-18, bullish, low, mention_only): Musk's camera-only approach gives a $15k Cybercab versus about $80k for Google's lidar-based car. Musk correctly sees vision as the direction of AI.
   - news Dec 19: Tesla Receives Approval for Driverless Robotaxi Testing in Arizona (fiscal.ai)
   - news Dec 18: Tesla Awarded $40 Million Texas Semiconductor Innovation Fund Grant (fiscal.ai)
   - news Dec 18: Tesla Cybercab Involved in Road Barrier Collision (fiscal.ai)
-- **TW** [one voice] bullish: The Compound and Friends
+- **TW** (Unknown) [one voice] bullish: The Compound and Friends
   - $124.16 (day +1.4%, 5d -2.2%, 1m -2.6%; 1m range $121.85-$133.82, -7.2% from the high, volume 1.0x normal)
   - The Compound and Friends (2026-12-15, bullish, medium, mention_only): As an institutional bond trading platform it benefits from fixed income activity, and he expects a breakout.
-- **VEEV** [one voice] bullish: Chip Stock Investor
+- **VEEV** (Unknown) [one voice] bullish: Chip Stock Investor
   - $270.39 (day +1.9%, 5d +2.1%, 1m -2.5%; 1m range $245.22-$286.11, -5.5% from the high, volume 0.9x normal)
   - Chip Stock Investor (2026-12-12, bullish, high, hold): Veeva is winning pharma CRM share, raised guidance, and has a debt-free balance sheet with $7.7B in cash. The $281 price implies only 11.6% FCF-per-share growth versus nearly 20% historically, and CSI already owns it and is holding.
-- **VRT** [one voice] bullish: Chip Stock Investor
+- **VRT** (Unknown) [one voice] bullish: Chip Stock Investor
   - $191.80 (day +0.8%, 5d +11.3%, 1m -1.4%; 1m range $160.24-$211.88, -9.5% from the high, volume 0.5x normal)
   - Chip Stock Investor (2026-12-17, bullish, low, mention_only): Described as a really fast-growing builder of data center cooling infrastructure and a competitor to Modexus.
   - news Dec 18: Vertiv Expands Partnership with IIT Madras to Promote Digital Manufacturing in Rural India (fiscal.ai)
   - news Dec 17: Rothschild & Co Redburn Adjusts Vertiv Price Target to $190 From $255 (fiscal.ai)
   - news Dec 15: Analysts Adjust Price Targets for Vertiv Holdings Co. (fiscal.ai)
-- **WMT** [one voice] bullish: The Compound and Friends
+- **WMT** (ConsumerStaples) [one voice] bullish: The Compound and Friends
   - $121.76 (day +1.4%, 5d -1.9%, 1m -4.4%; 1m range $118.29-$133.17, -8.6% from the high, volume 0.9x normal)
   - The Compound and Friends (2026-12-14, bullish, low, mention_only): He cites it as a monster compounder driven by management competence rather than technology.
   - news Dec 16: Research Highlights Walmart's AI Agent Strategy (fiscal.ai)
