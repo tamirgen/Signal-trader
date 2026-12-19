@@ -21928,5 +21928,713 @@
     "speakers": "Chip Stock Investor hosts"
    }
   ]
+ },
+ {
+  "id": "all-in-2026-12-18-a786",
+  "podcast": "All-In",
+  "source": "YouTube finance shows",
+  "date": "2026-12-18",
+  "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+  "url": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1797699774031,
+  "summary": "The besties argue Commerce Secretary Lutnick's Senate hearing on NVIDIA export controls and chip smuggling went well for him, sparking what Sacks calls a 'Lutnick rally': NVIDIA up almost 12%, Nasdaq up over 4% and the S&P up over 3%. Chamath frames AI chip and memory stocks as being at a fork in the road. The question is whether NVIDIA has been over-earning, or whether software and recursive self-improvement make hardware less differentiated. Friedberg and Sacks expect China to catch up on chips, with Sacks citing AEI's estimate of self-sufficiency by 2030, and Sacks laments data center cancellations. Jason criticizes Amazon's DSP model ahead of NYC's new delivery law while noting he is an Amazon shareholder, and the group criticizes Buffett's leaked will.",
+  "themes": [
+   {
+    "theme": "Lutnick hearing defuses NVIDIA chip-smuggling scandal",
+    "market_impact": "Relief rally in NVIDIA (+~12%), Nasdaq (+4%) and S&P 500 (+3%) as the fear of a political 'feeding frenzy' eases."
+   },
+   {
+    "theme": "Hardware vs. software value capture in AI (recursive self-improvement)",
+    "market_impact": "Raises the question of whether AI chip and memory stocks have been over-earning; if software commoditizes hardware, chip stocks could give back gains."
+   },
+   {
+    "theme": "Export controls as a short-term speed bump; China chip self-sufficiency",
+    "market_impact": "Narrowing US advantage over a 2-3 year window; China expected to be semiconductor independent by ~2030 or sooner."
+   },
+   {
+    "theme": "Political opposition to US data center buildout",
+    "market_impact": "Cancellation of 40 of 41 data center projects is a headwind for US AI infrastructure buildout."
+   },
+   {
+    "theme": "AI-driven productivity / revenue per employee",
+    "market_impact": "Rising revenue per employee alongside near-record low unemployment is seen as bullish for productivity and margins."
+   },
+   {
+    "theme": "NYC regulation of Amazon delivery service partners",
+    "market_impact": "Higher delivery costs and potential Amazon exit from NYC delivery; a regulatory risk to Amazon's DSP model."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-17",
+    "event": "Lutnick Senate hearing on NVIDIA export controls and chip smuggling",
+    "related_assets": "NVDA, Nasdaq, S&P 500, AI chip stocks"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Micron earnings (on deck, per episode references)",
+    "related_assets": "MU, memory stocks"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "NYC passes Delivery Protection Act regulating Amazon DSPs",
+    "related_assets": "AMZN"
+   },
+   {
+    "date": "New Year 2027",
+    "event": "Expected congressional legislative push on AI/chip export controls",
+    "related_assets": "NVDA, AI chip stocks"
+   },
+   {
+    "date": "2030",
+    "event": "AEI-estimated China/Huawei full semiconductor self-sufficiency",
+    "related_assets": "NVDA, AI chip stocks"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bullish",
+    "speaker": "David Sacks",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "2026-12-17 Lutnick Senate hearing",
+    "reasoning": "Sacks argues the media feeding frenzy against NVIDIA was built on inaccurate stories, and that Lutnick's strong testimony relieved that pressure, driving a sharp rally.",
+    "quote": "I call this the Lutnick rally. So Nvidia is up almost 12% today.",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI chip and memory stocks (incl. NVIDIA)",
+    "sentiment": "mixed",
+    "speaker": "Chamath Palihapitiya",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "NVDA, MU",
+    "catalyst_date": "",
+    "reasoning": "If NVIDIA is not over-earning, it could recover to September-October levels. If software/RSI marginalizes hardware differentiation, chip and memory stocks will have to give up a lot of their gains.",
+    "quote": "There's a fork in the road where the memory stocks and the AI chip stocks are going to go in one of those two directions.",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI chip hardware moat / export control advantage",
+    "sentiment": "bearish",
+    "speaker": "David Friedberg",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "NVDA",
+    "catalyst_date": "",
+    "reasoning": "Friedberg says China can reverse-engineer chips and will catch up, while the software layer has a compounding advantage via recursive self-improvement.",
+    "quote": "China is going to catch up on chips.",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI software layer / recursive self-improvement",
+    "sentiment": "bullish",
+    "speaker": "Chamath Palihapitiya",
+    "confidence": "high",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Anthropic's data shows a month of work replicated in hours, implying technology improving without human intervention and benefiting everyone; Friedberg agrees AI software has reached escape velocity.",
+    "quote": "now we are in an inexorable march forward where technology is gonna improve on its own without human intervention.",
+    "timestamp": ""
+   },
+   {
+    "asset": "China semiconductor self-sufficiency",
+    "sentiment": "bullish",
+    "speaker": "David Sacks",
+    "confidence": "medium",
+    "horizon": "by 2030",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2030",
+    "reasoning": "Citing an AEI report, Sacks says the US export-control advantage is only a 2-3 year window and that Huawei/China will reach full chip self-sufficiency by 2030; Chamath bets the under on that timeline.",
+    "quote": "They're gonna be completely semiconductor independent by 2030.",
+    "timestamp": ""
+   },
+   {
+    "asset": "US data center buildout",
+    "sentiment": "bearish",
+    "speaker": "David Sacks",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Political opposition after the midterms led to mass cancellation of data center projects, undermining the US effort to maximize compute versus China.",
+    "quote": "40 out of 41 data center projects got canceled",
+    "timestamp": ""
+   },
+   {
+    "asset": "Nasdaq and S&P 500",
+    "sentiment": "bullish",
+    "speaker": "David Sacks",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "QQQ, SPY",
+    "catalyst_date": "2026-12-17 Lutnick Senate hearing",
+    "reasoning": "Sacks attributes the broad market rally to the fading NVIDIA scandal fear after Lutnick's testimony.",
+    "quote": "The Nasdaq is over 4%, and then the S and P is over 3%.",
+    "timestamp": ""
+   },
+   {
+    "asset": "US labor market / productivity",
+    "sentiment": "bullish",
+    "speaker": "David Sacks",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Unemployment remains near historic lows while revenue per employee rises, which Sacks sees as rising productivity and incomes.",
+    "quote": "we're at full employment, basically, and the revenue per employee just keeps going up.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Revenue per employee / AI-driven corporate productivity",
+    "sentiment": "bullish",
+    "speaker": "Chamath Palihapitiya",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Chamath expects headcount per $1M of revenue to fall well under one person soon, enabling lower prices and growth.",
+    "quote": "We see it falling dramatically and being well under one person per million dollars in very short order.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Microsoft",
+    "sentiment": "bullish",
+    "speaker": "Jason Calacanis",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MSFT",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Jason cites Microsoft as an example of AI lifting revenue per employee substantially.",
+    "quote": "If you look at a company like Microsoft, they're at 4 or 500,000 per employee, and they're on their road to 2,000,000 per employee.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Amazon",
+    "sentiment": "mixed",
+    "speaker": "Jason Calacanis",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "hold",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "NYC Delivery Protection Act",
+    "reasoning": "Jason is a long-time shareholder who loves the company, but argues its DSP model shields it from safety liability and fuels anti-capitalist backlash such as NYC's new delivery law.",
+    "quote": "I'm a shareholder of Amazon. I've been day one with Amazon since the beginning.",
+    "timestamp": ""
+   },
+   {
+    "asset": "NYC delivery regulation (Amazon DSP law)",
+    "sentiment": "bearish",
+    "speaker": "David Friedberg",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "AMZN",
+    "catalyst_date": "NYC Delivery Protection Act",
+    "reasoning": "Friedberg argues the law removes flexibility from the delivery model and will make deliveries more expensive for NYC consumers.",
+    "quote": "Delivery costs are gonna go up.",
+    "timestamp": ""
+   },
+   {
+    "asset": "BYD",
+    "sentiment": "neutral",
+    "speaker": "David Sacks",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "BYDDY",
+    "catalyst_date": "",
+    "reasoning": "Sacks recounts that Charlie Munger doubled his BYD position after a lunch with Elon and concedes the trade turned out right.",
+    "quote": "He turned out to be right about that trade.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-19T00:45:00+00:00",
+  "retrieved_at": "2026-12-19T17:02:54+00:00",
+  "transcript_sha256": "1e89b5d414718b4810e2dc7a005e0ccc698e5950926f6018118d6da0bb1ee65f",
+  "theme_ideas": [
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "AI software is reaching 'escape velocity' via recursive self-improvement, with Anthropic data showing a month of work replicated in hours and value shifting from hardware toward the software layer.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "RSI compounds software capability -> value capture shifts from chips to AI platforms and software -> platform owners gain pricing power and revenue per employee rises",
+    "invalidation": "AI platform revenue growth slows or enterprise AI adoption stalls, or chip makers keep capturing most AI profits while software multiples compress.",
+    "picks": [
+     "IGV",
+     "MSFT"
+    ],
+    "speakers": "Chamath Palihapitiya, David Friedberg, Jason Calacanis"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "Political opposition after the midterms led to the cancellation of 40 of 41 US data center projects.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Local and political backlash -> data center projects canceled -> less demand for grid, cooling and power generation tied to the AI build-out",
+    "invalidation": "Cancelled projects get relocated or approved elsewhere, or hyperscaler capex guidance and power procurement keep rising.",
+    "picks": [],
+    "speakers": "David Sacks"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "AI chip and memory stocks may have been over-earning as software commoditizes hardware, while China is expected to reach chip self-sufficiency by about 2030 and Congress plans a new export-control push.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Software/RSI erodes hardware differentiation and China catches up -> shrinking moat and China market -> chip and memory margins and multiples compress",
+    "invalidation": "NVIDIA and memory earnings (e.g., Micron) keep beating with rising guidance, and export legislation stalls or China's progress lags.",
+    "picks": [],
+    "speakers": "Chamath Palihapitiya, David Friedberg, David Sacks"
+   },
+   {
+    "theme": "broad_us_equities",
+    "event": "Unemployment stays near record lows while AI-driven revenue per employee rises, signaling a productivity boom.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "AI raises productivity -> margins expand while employment holds up -> broad earnings growth supports equity indices",
+    "invalidation": "Unemployment rises sharply or productivity data and corporate margins disappoint.",
+    "picks": [
+     "QQQ"
+    ],
+    "speakers": "David Sacks, Chamath Palihapitiya"
+   }
+  ]
+ },
+ {
+  "id": "micha-stocks-2026-12-18-af55",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-18",
+  "title": "🚨 אזהרה: 3 שנים ברצף בלי סנטה ראלי – האם השנה זה ישתנה? 🎅",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/3-e3ufqnq",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1797699791950,
+  "summary": "Micha explains the Santa Claus rally as defined by the Stock Trader's Almanac: the last five trading days of December plus the first two of January, running this year from December 24 through January 5. Historically it occurs in 77% of years since 1950, with an average S&P 500 gain of about 1.27%, but it has failed three years in a row (2023–2025). He notes the market has already fallen three consecutive months and that this December ranks among the ten weakest. He says it is very hard to know whether Santa will show up, and argues that a green Santa rally, green first five days and green January together historically point to a green year about 90% of the time, averaging 17%.",
+  "themes": [
+   {
+    "theme": "Santa Claus rally seasonality and three consecutive misses",
+    "market_impact": "A fourth straight miss would raise the odds of a weak start to 2027; a green rally would support a positive year."
+   },
+   {
+    "theme": "Unusual weakness: three straight down months and a weak December in a midterm year",
+    "market_impact": "Signals an atypical year; Micha calls 2026 problematic so far."
+   },
+   {
+    "theme": "January indicator trio (Santa rally, first five days, January barometer)",
+    "market_impact": "If all three are green, historically about 90% odds of a green year averaging around 17%; if any one fails, odds fall to about 60% with an average year of roughly 3%."
+   },
+   {
+    "theme": "Seasonal drivers: tax-loss harvesting, holiday thin volume, year-end bonuses",
+    "market_impact": "Repurchases after the 31-day wash-sale wait and bonus inflows can lift indices in late December."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-24 to 2027-01-05",
+    "event": "Santa Claus rally window (last 5 trading days of December + first 2 of January)",
+    "related_assets": "S&P 500"
+   },
+   {
+    "date": "First five trading days of January 2027",
+    "event": "First-five-days indicator",
+    "related_assets": "S&P 500"
+   },
+   {
+    "date": "January 2027",
+    "event": "January barometer (whole month green or not)",
+    "related_assets": "S&P 500"
+   },
+   {
+    "date": "2026-12-31",
+    "event": "December monthly close – whether a fourth consecutive down month is recorded",
+    "related_assets": "S&P 500"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "S&P 500",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "Santa rally window through Jan 5 and 2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "Santa rally window Dec 24 – Jan 5; first five days and January barometer",
+    "reasoning": "Seasonality historically favors a Santa rally (77% of years, about +1.27%), but it has failed three years in a row and the market has fallen three straight months, with December among the ten weakest. He says it is very hard to know and calls 2026 problematic so far, while hoping a rally comes to set up a green 2027.",
+    "quote": "אז האם הפעם סנטה יגיע או לא? קשה מאוד לדעת",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-19T03:30:00+00:00",
+  "retrieved_at": "2026-12-19T17:03:11+00:00",
+  "transcript_sha256": "ae11ae8e4e3c78207898f0b51f3d95a7161034aeb3a937810f39cf62481a20f7",
+  "theme_ideas": []
+ },
+ {
+  "id": "masters-in-business-2026-12-18-048b",
+  "podcast": "Masters in Business",
+  "source": "Masters in Business",
+  "date": "2026-12-18",
+  "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
+  "url": "https://omny.fm/shows/masters-in-business/japans-trillion-dollar-asset-manager-masters-in-business-with-shawn-lytle",
+  "transcript_source": "feed transcript",
+  "savedAt": 1797699824843,
+  "summary": "Barry Ritholtz interviews Shawn Lytle, CEO of Nomura Asset Management International, about his career and about Nomura's purchase of Macquarie's public investments business, which closed December 1, 2025. Lytle expects continued high volatility and lower-than-recent US equity returns, while still calling fundamentals and valuations healthy. He recommends that clients take profits from large-cap growth and move out the credit spectrum into muni high yield, US high yield and asset-based private credit, given the 10-year at a 25-year high. He also expects a structural shift from active mutual funds to active ETFs, and he warns that geopolitical risks (the US-Iran war, Russia-Ukraine) are underappreciated.",
+  "themes": [
+   {
+    "theme": "Higher rates make fixed income attractive again",
+    "market_impact": "With the 10-year near a 25-year high, high-yield munis yield over 9% and tax-equivalent muni yields are near 8%. Lytle favors rebalancing from equities into credit."
+   },
+   {
+    "theme": "Lower equity return expectations after a long run",
+    "market_impact": "Healthy fundamentals should support positive but not double-digit returns, with elevated volatility. He suggests trimming concentrated large-cap growth."
+   },
+   {
+    "theme": "Private credit: 'smoke but not fire'",
+    "market_impact": "Default rates are not significant and the software-related fears are settling. He sees opportunity in asset-based private credit over the next 12 months."
+   },
+   {
+    "theme": "Active ETF 'iPhone moment'",
+    "market_impact": "He expects a rapid shift from active equity mutual funds to active ETFs over 5-10 years, plus consolidation of platform shelf space to about 50 large players."
+   },
+   {
+    "theme": "AI disruption varies by industry",
+    "market_impact": "He expects winners and losers to emerge over 5-10 years. Software is hit fastest if it lacks a strong value-add product; healthcare, industrials and energy face slower timelines."
+   },
+   {
+    "theme": "Underappreciated geopolitical risk",
+    "market_impact": "He expects the US-Iran war and Russia-Ukraine to have longer-term economic and market implications than currently priced."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Next 12 months",
+    "event": "Expected opportunities emerging in private credit as sentiment settles",
+    "related_assets": "Private credit, asset-based finance"
+   },
+   {
+    "date": "Next 5-10 years",
+    "event": "Shift from active mutual funds to active ETFs and consolidation of platform shelf space",
+    "related_assets": "Asset managers, active ETFs"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "US equities",
+    "sentiment": "mixed",
+    "speaker": "Shawn Lytle",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He sees company fundamentals and valuations as still healthy. However, with rates at multi-decade highs he expects high volatility and below-trend returns.",
+    "quote": "We do not expect the level of equity market returns that we've experienced the last four or five years.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Large-cap growth equities",
+    "sentiment": "bearish",
+    "speaker": "Shawn Lytle",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "recommends_sell",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "After a strong run in a concentrated market, he advises clients to take profits and rebalance into higher-yielding fixed income.",
+    "quote": "they should be taking profits from their large cap growth allocations that have been doing so well with this concentrated market",
+    "timestamp": ""
+   },
+   {
+    "asset": "High-yield municipal bonds",
+    "sentiment": "bullish",
+    "speaker": "Shawn Lytle",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "recommends_buy",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "HYD",
+    "catalyst_date": "",
+    "reasoning": "High-yield munis are yielding over 9%, and he names them as the first step for clients moving out the credit spectrum.",
+    "quote": "start with muni high yield, then U.S. kind of high yield",
+    "timestamp": ""
+   },
+   {
+    "asset": "US high-yield bonds",
+    "sentiment": "bullish",
+    "speaker": "Shawn Lytle",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "recommends_buy",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "HYG, JNK",
+    "catalyst_date": "",
+    "reasoning": "With yields at multi-decade highs, he recommends moving out the credit spectrum into high yield and barbelling it with floating rate.",
+    "quote": "we are recommending that clients move out the credit spectrum. And invest in high yield, invest in muni high yield, and barbell that with floating rate",
+    "timestamp": ""
+   },
+   {
+    "asset": "Fixed income broadly",
+    "sentiment": "bullish",
+    "speaker": "Shawn Lytle",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Interest rates at a 25-year high give investors a real opportunity to balance their portfolios with fixed income.",
+    "quote": "with interest rates as high as they are now, there's a real opportunity on the fixed income side for investors to balance out their portfolio more",
+    "timestamp": ""
+   },
+   {
+    "asset": "Asset-based private credit",
+    "sentiment": "bullish",
+    "speaker": "Shawn Lytle",
+    "confidence": "medium",
+    "horizon": "next 12 months",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Next 12 months",
+    "reasoning": "A diversified asset-based portfolio, mostly secondaries and securitized with only about 15% direct lending, can produce roughly 9-10% income with good protections. He views the recent industry fears as overdone.",
+    "quote": "we think there are a lot of opportunities when you think about the next 12 months that are going to be in the private credit sector",
+    "timestamp": ""
+   },
+   {
+    "asset": "Direct lending / private credit stress (e.g., Blue Owl)",
+    "sentiment": "neutral",
+    "speaker": "Shawn Lytle",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "OWL",
+    "catalyst_date": "",
+    "reasoning": "He says direct lending default rates were not significant and the worries were mostly speculation focused on software, which is now settling down.",
+    "quote": "There is some smoke, but there's not fire.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Software companies (AI disruption)",
+    "sentiment": "mixed",
+    "speaker": "Shawn Lytle",
+    "confidence": "low",
+    "horizon": "five to 10 year",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He expects AI to disrupt software quickly for firms without a strong value-add product, with winners and losers emerging. Companies won't die overnight.",
+    "quote": "for some industries that can happen quickly like for software if you don't have a value a really strong value-add product",
+    "timestamp": ""
+   },
+   {
+    "asset": "Active ETFs",
+    "sentiment": "bullish",
+    "speaker": "Shawn Lytle",
+    "confidence": "high",
+    "horizon": "five to 10 years",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The industry and wealth platforms have embraced active ETFs as the vehicle of choice. He expects a rapid shift from active equity mutual funds and consolidation of shelf space.",
+    "quote": "over the next five to 10 years, you're going to see a rapid consolidation of, or sorry, shift from active equity mutual funds to active equity ETFs",
+    "timestamp": ""
+   },
+   {
+    "asset": "Geopolitical risk (US-Iran war, Russia-Ukraine)",
+    "sentiment": "bearish",
+    "speaker": "Shawn Lytle",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He believes Middle East instability and a major war on Europe's doorstep will have longer-term economic implications than investors are contemplating.",
+    "quote": "I think we'll have longer-term implications geopolitically and economically than we are really contemplating right now.",
+    "timestamp": ""
+   },
+   {
+    "asset": "US interest rates / 10-year Treasury yield",
+    "sentiment": "bearish",
+    "speaker": "Shawn Lytle",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The 10-year at a 25-year high and mortgage rates above 7% make for a much more challenging environment than the easy-money years.",
+    "quote": "now you have interest rates at a 25-year high, or 10-year, at a 25-year high. You have mortgage rates above 7%.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-18T22:00:00+00:00",
+  "retrieved_at": "2026-12-19T17:03:44+00:00",
+  "transcript_sha256": "c2e686f2b0d963d1db4d32d890b71b42a2a8dcd09974b76f6f81ceaeb230dc7d",
+  "theme_ideas": [
+   {
+    "theme": "defense_aerospace",
+    "event": "The US-Iran war and the Russia-Ukraine war are ongoing, and the guest argues their long-term economic and market effects are underappreciated.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Prolonged Middle East and European wars -> sustained pressure for higher defense budgets and munitions replenishment -> order and revenue growth for defense primes",
+    "invalidation": "A credible ceasefire or peace deal in Iran or Ukraine, or defense budget cuts or stalled appropriations",
+    "picks": [
+     "ITA",
+     "LMT"
+    ],
+    "speakers": "Shawn Lytle"
+   },
+   {
+    "theme": "gold_safe_haven",
+    "event": "Investors are underpricing geopolitical risk from two major active wars, and the guest expects elevated market volatility.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Geopolitical risk is repriced -> demand for safe-haven assets rises -> gold and gold miners gain",
+    "invalidation": "Geopolitical de-escalation, or real yields rising further and strengthening the dollar enough to outweigh safe-haven demand",
+    "picks": [
+     "GLD",
+     "NEM"
+    ],
+    "speakers": "Shawn Lytle"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "The 10-year Treasury yield is near a 25-year high and mortgage rates are above 7%.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "High long-end yields -> mortgage rates above 7% -> weak housing affordability and pressure on homebuilders and long bonds",
+    "invalidation": "A sharp fall in 10-year yields and mortgage rates, for example on Fed cuts or a growth scare",
+    "picks": [],
+    "speakers": "Shawn Lytle"
+   },
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "AI is disrupting software firms that lack a strong value-add product, and the guest advises taking profits in concentrated large-cap growth.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "AI lowers barriers to building software -> weaker software vendors lose pricing power -> combined with rotation out of large-cap growth, valuations compress",
+    "invalidation": "Software firms show accelerating revenue from AI products and large-cap growth keeps leading the market",
+    "picks": [],
+    "speakers": "Shawn Lytle"
+   }
+  ]
  }
 ]
