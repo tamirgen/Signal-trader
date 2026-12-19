@@ -1,0 +1,16 @@
+# Which sector each stock or fund belongs to, for the diversification limit (max_sector_pct in rules.yaml, enforced by
+# risk.sector_problem). A buy of a symbol that is not listed here is refused until it is added, on purpose: deciding the
+# sector is part of deciding to buy. Broad tech funds (QQQ, SMH, CIBR) count as Technology. Add new names as you go.
+Technology: [AAPL, MSFT, NVDA, AVGO, AMD, MU, INTC, QCOM, TSM, ASML, AMAT, LRCX, KLAC, ARM, MRVL, TXN, ORCL, CRM, ADBE, NOW,
+  PLTR, CRWD, PANW, ZS, FTNT, NET, SNOW, DDOG, MDB, SMCI, DELL, ANET, WDC, STX, SNDK, SHOP, DUOL, CIBR, QQQ, SMH, SOXX, XLK, IGV, HACK]
+Communication: [META, GOOGL, GOOG, NFLX, DIS, T, VZ, TMUS, SPOT, RBLX, XLC]
+ConsumerDiscretionary: [AMZN, TSLA, HD, LOW, NKE, SBUX, MCD, BKNG, ABNB, UBER, CCL, RCL, F, GM, LULU, CMG, RIVN, XLY]
+ConsumerStaples: [PG, KO, PEP, WMT, COST, PM, CL, MDLZ, XLP]
+Financials: [BRK.B, JPM, V, MA, BAC, GS, MS, SCHW, HOOD, COIN, PYPL, AXP, SOFI, XLF]
+Healthcare: [LLY, UNH, JNJ, ABBV, MRK, PFE, TMO, ISRG, MDT, NVO, VKTX, XLV]
+Industrials: [AER, BA, GE, CAT, UPS, RTX, LMT, DAL, UAL, FDX, URI, HON, DE, XLI]
+Energy: [XOM, CVX, COP, OXY, SLB, XLE]
+Utilities: [NEE, DUK, SO, VST, CEG, XLU]
+RealEstate: [SPG, SBRA, PLD, AMT, O, EQIX, VNQ, XLRE]
+Materials: [LIN, FCX, NEM, MP, XLB]
+BroadMarket: [VTI, VT, IWM, DIA]

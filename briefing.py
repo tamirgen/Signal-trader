@@ -15,6 +15,8 @@ from pathlib import Path
 
 import yaml
 
+import risk
+
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "state"
 NEVER = {"SPY", "VOO", "IVV", "SPLG"}
@@ -136,22 +138,29 @@ def build(eps: list[dict], portfolio: dict | None, bars: dict, last: dict, news:
     min_voices = int(entry.get("min_independent_voices", 2))
     views = collect_views(eps, today, int(entry.get("window_days", 7)), groups)
     held = {p["symbol"]: p for p in (portfolio or {}).get("positions") or []}
+    sectors = risk.load_sectors()
+    nav = float(((portfolio or {}).get("account") or {}).get("equity") or 0)
+    cap = float((((rules or {}).get("risk") or {}).get("max_sector_pct")) or risk.CEILING["max_sector_pct"])
+    expo = risk.sector_exposure({p["symbol"]: float(p.get("value") or 0) for p in held.values()}, sectors)
+    sector_rows = {s: {"usd": round(v), "pct": round(v / nav * 100, 1) if nav else None} for s, v in sorted(expo.items(), key=lambda kv: -kv[1])}
     cands = []
     for t, v in views.items():
         j = judge(v, min_voices)
         if not j["bullish_voices"] and t not in held:
             continue
-        cands.append({"symbol": t, **j, "views": v, "held": t in held, "price": metrics(bars.get(t, []), last.get(t), ti),
+        sec = sectors.get(t, "Unknown")
+        room = round(cap * nav - expo.get(sec, 0.0)) if nav else None
+        cands.append({"symbol": t, **j, "sector": sec, "sector_room_usd": room, "views": v, "held": t in held, "price": metrics(bars.get(t, []), last.get(t), ti),
                       "news": news.get(t, [])})
     cands.sort(key=lambda c: (not c["meets_bar"], not c["strong_single"], -len(c["bullish_voices"]), c["symbol"]))
     positions = []
     for t, p in sorted(held.items()):
-        positions.append({"symbol": t, "avg_entry": p.get("avg_entry"), "value": p.get("value"), "pnl": p.get("pnl"),
+        positions.append({"symbol": t, "sector": sectors.get(t, "Unknown"), "avg_entry": p.get("avg_entry"), "value": p.get("value"), "pnl": p.get("pnl"),
                           "price": metrics(bars.get(t, []), last.get(t), ti), "news": news.get(t, []),
                           "voices": sorted(views.get(t, {}))})
     context = {t: metrics(bars.get(t, []), last.get(t), ti) for t in CONTEXT}
     return {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "today": today.isoformat(),
-            "min_voices": min_voices, "context": context, "positions": positions, "candidates": cands,
+            "min_voices": min_voices, "sector_cap_pct": round(cap * 100), "sectors": sector_rows, "context": context, "positions": positions, "candidates": cands,
             "news_error": (news.get("_error") or [{}])[0].get("headline", "")}
 
 
@@ -169,6 +178,8 @@ def to_markdown(b: dict) -> str:
     L.append("**Market:** " + "; ".join(f"{t} {_px(m)}" for t, m in b["context"].items()))
     if b.get("news_error"):
         L.append(f"\n_{b['news_error']}_")
+    L += ["", f"## Sector exposure (cap {b['sector_cap_pct']}% of the account per sector; new buys only)"]
+    L += [f"- {s}: ${x['usd']:,} ({x['pct']}%)" for s, x in b["sectors"].items()] or ["- none"]
     L += ["", "## Open positions"]
     for p in b["positions"]:
         pnl = f", P/L ${p['pnl']:+,.0f}" if p.get("pnl") is not None else ""
@@ -182,7 +193,9 @@ def to_markdown(b: dict) -> str:
             continue
         tag = "MEETS SOURCE BAR" if c["meets_bar"] else "STRONG SINGLE SOURCE, FLAG TO OWNER" if c["strong_single"] \
             else "contested" if c["contested"] else "one voice"
-        L.append(f"- **{c['symbol']}** [{tag}] bullish: {', '.join(c['bullish_voices']) or '–'}"
+        if c["sector_room_usd"] is not None and c["sector_room_usd"] < 250:
+            tag += f"; NO ROOM in {c['sector']} (room ${max(c['sector_room_usd'], 0):,})"
+        L.append(f"- **{c['symbol']}** ({c['sector']}) [{tag}] bullish: {', '.join(c['bullish_voices']) or '–'}"
                  + (f" · bearish: {', '.join(c['bearish_voices'])}" if c["bearish_voices"] else ""))
         L.append(f"  - {_px(c['price'])}")
         for v, x in c["views"].items():

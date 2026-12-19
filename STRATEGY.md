@@ -32,7 +32,21 @@ All of these, for every buy ticket:
    a dated catalyst; say why in the ticket.
 4. **A catalyst or a reason now.** What happens, and by when, that should move the price.
 5. **The `sanity` line** (valuation against its own history or peers, and the worst-case drop).
-6. **Room.** Fewer than 20 positions, and the size fits the free cash.
+6. **Room.** Fewer than 20 positions, the size fits the free cash, and the sector has room (see Diversification below).
+
+## Diversification (owner, 2026-12-19: imitate a real, healthy account, like the Angry Bull's team)
+- **No sector above 30% of the account** (Technology, Communication, Financials, Healthcare, Industrials, Consumer, Energy,
+  Utilities, Real Estate, Materials; `sectors.yaml` maps each name). Enforced in code on every buy (`risk.sector_problem`);
+  a buy of a name that is not in `sectors.yaml` is refused until it is added. Selling is always allowed. The cap does not
+  force sales of what we already hold; it stops new buys in a full sector.
+- **Broad tech funds count as Technology** (QQQ, SMH, CIBR). Do not add another broad tech fund: it doubles what the account
+  already owns (the Angry Bull skipped QQQ for exactly this reason).
+- **Spread across themes, not just tickers**: aim for at least 5 sectors once the book is built, and for ideas that win in
+  more than one world (the Angry Bull's second-order AI plays, air travel, aging population, the high-end consumer).
+- **Keep cash as the risk dial**: at least 10% of the account stays in cash, 15-25% when the market is shaky (the Angry
+  Bull ran 15-20%). Undeployed cash is not compared with anything, so holding some costs the test nothing.
+- A name that meets the source bar but whose sector is full is a **rotation candidate**: sell the weakest holding in that
+  sector first (exit bar, "better use of the money"), then buy.
 
 ## The exit bar (to sell)
 Any of these, checked every turn on every position:

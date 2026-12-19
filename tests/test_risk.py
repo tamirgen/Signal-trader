@@ -29,6 +29,36 @@ class Limits(unittest.TestCase):
         self.assertEqual(risk.limits_from_rules({"risk": {"max_positions": 12}}).max_positions, 12)
 
 
+SECT = {"AAPL": "Technology", "NVDA": "Technology", "JPM": "Financials", "AER": "Industrials"}
+SL = risk.Limits(max_sector_pct=0.30)
+
+
+class Sectors(unittest.TestCase):
+    def test_a_buy_cannot_push_one_sector_over_the_cap(self):
+        held = {"NVDA": 25_000.0}
+        self.assertIn("Technology would be", risk.sector_problem("AAPL", "buy", 6_000, EQ, held, SECT, SL))
+        self.assertIsNone(risk.sector_problem("AAPL", "buy", 5_000, EQ, held, SECT, SL))      # exactly 30%
+        self.assertIsNone(risk.sector_problem("JPM", "buy", 20_000, EQ, held, SECT, SL))      # another sector has room
+
+    def test_sells_are_always_allowed_and_unlisted_buys_are_refused(self):
+        self.assertIsNone(risk.sector_problem("NVDA", "sell", 5_000, EQ, {"NVDA": 40_000.0}, SECT, SL))
+        self.assertIn("no sector on file", risk.sector_problem("ZZZ", "buy", 500, EQ, {}, SECT, SL))
+        self.assertIsNone(risk.sector_problem("ZZZ", "buy", 500, EQ, {}, {}, SL))             # no sector file: check is off
+
+    def test_rules_can_tighten_the_cap_but_not_pass_forty_percent(self):
+        self.assertEqual(risk.limits_from_rules({"risk": {"max_sector_pct": 0.3}}).max_sector_pct, 0.3)
+        self.assertEqual(risk.limits_from_rules({"risk": {"max_sector_pct": 0.9}}).max_sector_pct, 0.4)
+
+    def test_the_sector_file_lists_every_name_once(self):
+        m = risk.load_sectors()
+        self.assertEqual(m["CIBR"], "Technology")
+        self.assertEqual(m["AER"], "Industrials")
+        import yaml
+        raw = yaml.safe_load((Path(__file__).resolve().parents[1] / "sectors.yaml").read_text())
+        names = [s for syms in raw.values() for s in syms]
+        self.assertEqual(len(names), len(set(names)), "a symbol is listed under two sectors")
+
+
 class Orders(unittest.TestCase):
     def test_a_normal_buy_passes(self):
         self.assertIsNone(check())

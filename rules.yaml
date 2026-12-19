@@ -88,6 +88,7 @@ risk:
   halt_drawdown_pct: 0.15      # down this much from the peak: no NEW risk until the owner says so
   min_price: 5.0               # no penny stocks
   max_orders_per_run: 12
+  max_sector_pct: 0.30         # diversification: one sector at most 30% of equity (sectors.yaml); applies to new buys
   max_positions: 20            # open positions at once (owner, 2026-12-19: a team of up to 20, rotated actively)
 
 # What runs by itself. The contest is managed by Claude through reviewed trade tickets (tickets/), so the

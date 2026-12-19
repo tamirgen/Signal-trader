@@ -13,7 +13,8 @@ from dataclasses import dataclass
 
 # Hard ceilings (the owner approved these on 2026-11-30).
 CEILING = {"max_gross_x": 2.0, "max_position_pct": 0.20, "max_net_short_pct": 0.50,
-           "halt_daily_loss_pct": 0.05, "halt_drawdown_pct": 0.15, "min_price": 5.0, "max_orders_per_run": 12, "max_positions": 20}
+           "halt_daily_loss_pct": 0.05, "halt_drawdown_pct": 0.15, "min_price": 5.0, "max_orders_per_run": 12, "max_positions": 20,
+           "max_sector_pct": 0.40}
 NEVER_TRADE = frozenset({"SPY", "VOO", "IVV", "SPLG"})                       # the benchmark funds
 MAJOR_EXCHANGES = frozenset({"NYSE", "NASDAQ", "ARCA", "AMEX", "BATS"})
 SYMBOL_RE = re.compile(r"^[A-Z]{1,5}(\.[A-Z]{1,2})?$")
@@ -30,6 +31,7 @@ class Limits:
     min_price: float = 5.0
     max_orders_per_run: int = 12
     max_positions: int = 20
+    max_sector_pct: float = 0.40
 
 
 def limits_from_rules(rules: dict | None) -> Limits:
@@ -45,6 +47,41 @@ def limits_from_rules(rules: dict | None) -> Limits:
         else:
             vals[key] = min(float(wanted), float(ceiling))
     return Limits(**vals)
+
+
+def load_sectors(path=None) -> dict[str, str]:
+    """symbol -> sector, from sectors.yaml (empty if the file is missing, which switches the sector check off)."""
+    import yaml
+    from pathlib import Path
+    p = Path(path) if path else Path(__file__).resolve().parent / "sectors.yaml"
+    try:
+        raw = yaml.safe_load(p.read_text()) or {}
+    except FileNotFoundError:
+        return {}
+    return {sym: sector for sector, syms in raw.items() for sym in syms or []}
+
+
+def sector_exposure(positions: dict[str, float], sectors: dict[str, str]) -> dict[str, float]:
+    out: dict[str, float] = {}
+    for sym, v in positions.items():
+        if v > 0:
+            out[sectors.get(sym, "Unknown")] = out.get(sectors.get(sym, "Unknown"), 0.0) + v
+    return out
+
+
+def sector_problem(symbol: str, side: str, value: float, equity: float, positions: dict[str, float], sectors: dict[str, str],
+                   limits: "Limits") -> str | None:
+    """A buy may not take one sector above max_sector_pct of equity. Sells are always allowed. No sector file: no check."""
+    if side != "buy" or not sectors:
+        return None
+    sector = sectors.get(symbol)
+    if sector is None:
+        return f"{symbol} has no sector on file; add it to sectors.yaml first"
+    after = sector_exposure(positions, sectors).get(sector, 0.0) + value
+    if after > limits.max_sector_pct * equity:
+        return (f"{sector} would be ${after:,.0f}, above {limits.max_sector_pct:.0%} of equity "
+                f"(${limits.max_sector_pct * equity:,.0f}); diversify or sell something in {sector} first")
+    return None
 
 
 def gross(positions: dict[str, float]) -> float:

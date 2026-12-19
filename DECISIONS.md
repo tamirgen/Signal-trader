@@ -54,3 +54,8 @@ Owner asked to replace our trade reason (in the opened position) with a short pl
 - Honest risk (critical-thinking): more trading is not the same as more profit. Most active traders trail the index, the signals arrive slowly (weekly shows), and the paper account has no commissions or slippage, so a good result here overstates what real money would do. That is why the exit bar and the weekly pass-log exist, and why the result will be read as evidence, not proof.
 
 - 2026-12-19 (later): owner confirmed the thesis is "active, not aggressive, beats a steady S&P investment" and that the 60-day clock is NOT restarted (Day 0 stays 2026-12-04, end 2027-02-02). Strategy changes apply from now on only. Position size stays about $500 (up to $1,000 on strong evidence).
+
+## 2026-12-19: diversification rules (owner: "imitate a real, healthy account")
+- Rule: no sector above 30% of the account (new buys only; nothing is force-sold), at least 10% cash, no extra broad tech fund, aim for 5+ sectors. Enforced in code: `sectors.yaml` + `risk.sector_problem` (ceiling 40%, rules.yaml 30%); a buy of a name with no sector on file is refused. `state/briefing.md` shows sector exposure and flags candidates whose sector is full.
+- Effect today (honest): the seven starting picks are almost all Technology (CRWD, CIBR, NVDA, QQQ, SMH, AAPL, about a third of the account), so Technology is at or over the cap and new tech buys (AVGO, AMD, DUOL) are blocked until something in tech is sold. New money goes to Communication, Financials, Industrials, Healthcare, Consumer and so on, or is raised by rotating out of weak tech. This is the intended pressure toward diversification.
+- Not a safety rule change: it is stricter than before, never looser.

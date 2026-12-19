@@ -175,6 +175,7 @@ def run(tc, rules: dict, tickets: list[dict], today: dt.date, paper: bool, state
     signed = {p["symbol"]: p["value"] for p in state["positions"]}
     qty_held = {p["symbol"]: (p["qty"] if p["side"] == "long" else -p["qty"]) for p in state["positions"]}
     halt = state.get("halt")
+    sectors = risk.load_sectors()
     sent = 0
     for t, res in pending:
         sym = t["symbol"]
@@ -192,6 +193,8 @@ def run(tc, rules: dict, tickets: list[dict], today: dt.date, paper: bool, state
         order, problem = plan_order(t, float(price), qty_held.get(sym, 0.0), asset)
         if problem is None:
             problem = risk.check_order(sym, order["side"], order["value"], equity, signed, limits, float(price), asset, halt)
+        if problem is None:
+            problem = risk.sector_problem(sym, order["side"], order["value"], equity, signed, sectors, limits)
         if problem:
             results.append({**res, "status": "refused", "note": problem})
             continue
