@@ -35,17 +35,18 @@ All of these, for every buy ticket:
 6. **Room.** Fewer than 20 positions, the size fits the free cash, and the sector has room (see Diversification below).
 
 ## Diversification (owner, 2026-12-19: imitate a real, healthy account, like the Angry Bull's team)
-- **No sector above 30% of the account** (Technology, Communication, Financials, Healthcare, Industrials, Consumer, Energy,
-  Utilities, Real Estate, Materials; `sectors.yaml` maps each name). Enforced in code on every buy (`risk.sector_problem`);
-  a buy of a name that is not in `sectors.yaml` is refused until it is added. Selling is always allowed. The cap does not
-  force sales of what we already hold; it stops new buys in a full sector.
+- **Target: about 30% per sector, as a rule of thumb, not a hard rule** (owner, 2026-12-19: hold more tech if the signals are
+  really good; a 50% tech account is fine if that is what is right; do whatever makes the most profit in 60 days). The
+  briefing flags a sector over 30%; the manager may exceed it and writes why in the ticket's sanity line. The only code
+  limit is a 60% backstop per sector on a new buy (`risk.sector_problem`). A name missing from `sectors.yaml` is refused until
+  it is added. Selling is always allowed.
 - **Broad tech funds count as Technology** (QQQ, SMH, CIBR). Do not add another broad tech fund: it doubles what the account
   already owns (the Angry Bull skipped QQQ for exactly this reason).
 - **Spread across themes, not just tickers**: aim for at least 5 sectors once the book is built, and for ideas that win in
   more than one world (the Angry Bull's second-order AI plays, air travel, aging population, the high-end consumer).
 - **Keep cash as the risk dial**: at least 10% of the account stays in cash, 15-25% when the market is shaky (the Angry
   Bull ran 15-20%). Undeployed cash is not compared with anything, so holding some costs the test nothing.
-- A name that meets the source bar but whose sector is full is a **rotation candidate**: sell the weakest holding in that
+- A name that meets the source bar but whose sector is over the guideline is a **rotation candidate** if the signal is not strong enough to simply add: sell the weakest holding in that
   sector first (exit bar, "better use of the money"), then buy.
 
 ## The exit bar (to sell)

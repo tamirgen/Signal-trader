@@ -140,7 +140,7 @@ def build(eps: list[dict], portfolio: dict | None, bars: dict, last: dict, news:
     held = {p["symbol"]: p for p in (portfolio or {}).get("positions") or []}
     sectors = risk.load_sectors()
     nav = float(((portfolio or {}).get("account") or {}).get("equity") or 0)
-    cap = float((((rules or {}).get("risk") or {}).get("max_sector_pct")) or risk.CEILING["max_sector_pct"])
+    cap = float((((rules or {}).get("risk") or {}).get("sector_guideline_pct")) or 0.30)
     expo = risk.sector_exposure({p["symbol"]: float(p.get("value") or 0) for p in held.values()}, sectors)
     sector_rows = {s: {"usd": round(v), "pct": round(v / nav * 100, 1) if nav else None} for s, v in sorted(expo.items(), key=lambda kv: -kv[1])}
     cands = []
@@ -178,7 +178,7 @@ def to_markdown(b: dict) -> str:
     L.append("**Market:** " + "; ".join(f"{t} {_px(m)}" for t, m in b["context"].items()))
     if b.get("news_error"):
         L.append(f"\n_{b['news_error']}_")
-    L += ["", f"## Sector exposure (cap {b['sector_cap_pct']}% of the account per sector; new buys only)"]
+    L += ["", f"## Sector exposure (guideline {b['sector_cap_pct']}% per sector, soft: exceed it for strong signals; hard backstop 60%)"]
     L += [f"- {s}: ${x['usd']:,} ({x['pct']}%)" for s, x in b["sectors"].items()] or ["- none"]
     L += ["", "## Open positions"]
     for p in b["positions"]:
@@ -194,7 +194,7 @@ def to_markdown(b: dict) -> str:
         tag = "MEETS SOURCE BAR" if c["meets_bar"] else "STRONG SINGLE SOURCE, FLAG TO OWNER" if c["strong_single"] \
             else "contested" if c["contested"] else "one voice"
         if c["sector_room_usd"] is not None and c["sector_room_usd"] < 250:
-            tag += f"; NO ROOM in {c['sector']} (room ${max(c['sector_room_usd'], 0):,})"
+            tag += f"; {c['sector']} is over the {b['sector_cap_pct']}% guideline (soft: fine if the signal is strong, say why)"
         L.append(f"- **{c['symbol']}** ({c['sector']}) [{tag}] bullish: {', '.join(c['bullish_voices']) or '–'}"
                  + (f" · bearish: {', '.join(c['bearish_voices'])}" if c["bearish_voices"] else ""))
         L.append(f"  - {_px(c['price'])}")

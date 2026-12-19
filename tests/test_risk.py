@@ -30,7 +30,7 @@ class Limits(unittest.TestCase):
 
 
 SECT = {"AAPL": "Technology", "NVDA": "Technology", "JPM": "Financials", "AER": "Industrials"}
-SL = risk.Limits(max_sector_pct=0.30)
+SL = risk.Limits(max_sector_pct=0.30)  # explicit; the real backstop is 0.60
 
 
 class Sectors(unittest.TestCase):
@@ -45,9 +45,9 @@ class Sectors(unittest.TestCase):
         self.assertIn("no sector on file", risk.sector_problem("ZZZ", "buy", 500, EQ, {}, SECT, SL))
         self.assertIsNone(risk.sector_problem("ZZZ", "buy", 500, EQ, {}, {}, SL))             # no sector file: check is off
 
-    def test_rules_can_tighten_the_cap_but_not_pass_forty_percent(self):
+    def test_rules_can_tighten_the_cap_but_not_pass_sixty_percent(self):
         self.assertEqual(risk.limits_from_rules({"risk": {"max_sector_pct": 0.3}}).max_sector_pct, 0.3)
-        self.assertEqual(risk.limits_from_rules({"risk": {"max_sector_pct": 0.9}}).max_sector_pct, 0.4)
+        self.assertEqual(risk.limits_from_rules({"risk": {"max_sector_pct": 0.9}}).max_sector_pct, 0.6)
 
     def test_the_sector_file_lists_every_name_once(self):
         m = risk.load_sectors()

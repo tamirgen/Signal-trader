@@ -14,7 +14,7 @@ from dataclasses import dataclass
 # Hard ceilings (the owner approved these on 2026-11-30).
 CEILING = {"max_gross_x": 2.0, "max_position_pct": 0.20, "max_net_short_pct": 0.50,
            "halt_daily_loss_pct": 0.05, "halt_drawdown_pct": 0.15, "min_price": 5.0, "max_orders_per_run": 12, "max_positions": 20,
-           "max_sector_pct": 0.40}
+           "max_sector_pct": 0.60}
 NEVER_TRADE = frozenset({"SPY", "VOO", "IVV", "SPLG"})                       # the benchmark funds
 MAJOR_EXCHANGES = frozenset({"NYSE", "NASDAQ", "ARCA", "AMEX", "BATS"})
 SYMBOL_RE = re.compile(r"^[A-Z]{1,5}(\.[A-Z]{1,2})?$")
@@ -31,7 +31,7 @@ class Limits:
     min_price: float = 5.0
     max_orders_per_run: int = 12
     max_positions: int = 20
-    max_sector_pct: float = 0.40
+    max_sector_pct: float = 0.60
 
 
 def limits_from_rules(rules: dict | None) -> Limits:
@@ -71,7 +71,7 @@ def sector_exposure(positions: dict[str, float], sectors: dict[str, str]) -> dic
 
 def sector_problem(symbol: str, side: str, value: float, equity: float, positions: dict[str, float], sectors: dict[str, str],
                    limits: "Limits") -> str | None:
-    """A buy may not take one sector above max_sector_pct of equity. Sells are always allowed. No sector file: no check."""
+    """Backstop only (60%): a buy may not take one sector above max_sector_pct of equity. The 30% diversification target is a guideline in the briefing, not a rule. Sells are always allowed. No sector file: no check."""
     if side != "buy" or not sectors:
         return None
     sector = sectors.get(symbol)
