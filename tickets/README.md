@@ -17,7 +17,7 @@ tickets:
     sanity: "Price sanity (required for buy/short): rough valuation vs its own history or peers, and the worst-case drop, in one or two sentences."
 ```
 
-Current test (2026-12-03): a $10K budget, long only (`buy` and `sell` only; shorts are refused), no leverage, at most $2,000 per position, no same-day round trips. The rules below are the code ceilings; rules.yaml tightens them.
+Current test (2026-12-03): a $10K budget, long only (`buy` and `sell` only; shorts are refused), no leverage, at most $2,000 per position, at most 20 open positions, and same-day round trips only with a written reason (at most 3 in any 5 trading days; see `STRATEGY.md`). The rules below are the code ceilings; rules.yaml tightens them.
 
 Rules enforced in code (`risk.py`, ceilings that the rules file can only tighten):
 total exposure at most 2x equity; one position at most 20% of equity; short exposure at most 50% of equity;

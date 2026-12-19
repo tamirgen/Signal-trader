@@ -88,6 +88,7 @@ risk:
   halt_drawdown_pct: 0.15      # down this much from the peak: no NEW risk until the owner says so
   min_price: 5.0               # no penny stocks
   max_orders_per_run: 12
+  max_positions: 20            # open positions at once (owner, 2026-12-19: a team of up to 20, rotated actively)
 
 # What runs by itself. The contest is managed by Claude through reviewed trade tickets (tickets/), so the
 # old automatic rules-based buying and the automatic 60-day exits are OFF. Signals still flow in as ideas and the
@@ -97,3 +98,10 @@ autotrade:
   theme_book: false            # world-event ideas: recorded as shadow ideas, not bought automatically
   exits: false                 # no automatic sell after 60 trading days
 
+
+# The entry bar for the active book (owner, 2026-12-19; written out in STRATEGY.md). briefing.py applies the source part.
+entry:
+  min_independent_voices: 2          # bullish voices needed; one strong single source is flagged to the owner instead
+  window_days: 7                     # the voices must be this recent
+  shared_voices:                     # shows with a shared host count as ONE voice
+    - ["Table Four", "HaShor HaZoem (The Angry Bull)"]     # both feature Gili Biman

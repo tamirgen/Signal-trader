@@ -13,7 +13,7 @@ from dataclasses import dataclass
 
 # Hard ceilings (the owner approved these on 2026-11-30).
 CEILING = {"max_gross_x": 2.0, "max_position_pct": 0.20, "max_net_short_pct": 0.50,
-           "halt_daily_loss_pct": 0.05, "halt_drawdown_pct": 0.15, "min_price": 5.0, "max_orders_per_run": 12}
+           "halt_daily_loss_pct": 0.05, "halt_drawdown_pct": 0.15, "min_price": 5.0, "max_orders_per_run": 12, "max_positions": 20}
 NEVER_TRADE = frozenset({"SPY", "VOO", "IVV", "SPLG"})                       # the benchmark funds
 MAJOR_EXCHANGES = frozenset({"NYSE", "NASDAQ", "ARCA", "AMEX", "BATS"})
 SYMBOL_RE = re.compile(r"^[A-Z]{1,5}(\.[A-Z]{1,2})?$")
@@ -29,6 +29,7 @@ class Limits:
     halt_drawdown_pct: float = 0.15
     min_price: float = 5.0
     max_orders_per_run: int = 12
+    max_positions: int = 20
 
 
 def limits_from_rules(rules: dict | None) -> Limits:
@@ -39,7 +40,7 @@ def limits_from_rules(rules: dict | None) -> Limits:
         wanted = r.get(key, ceiling)
         if key == "min_price":                      # a higher minimum price is the tighter setting
             vals[key] = max(float(wanted), ceiling)
-        elif key == "max_orders_per_run":
+        elif key in ("max_orders_per_run", "max_positions"):
             vals[key] = min(int(wanted), int(ceiling))
         else:
             vals[key] = min(float(wanted), float(ceiling))
@@ -118,6 +119,8 @@ def check_order(symbol: str, side: str, value: float, equity: float, positions: 
         return f"trading new risk is halted: {halt}"
     if price < limits.min_price:
         return f"price ${price:,.2f} is below the ${limits.min_price:,.0f} minimum (no penny stocks)"
+    if current == 0 and sum(1 for v in positions.values() if abs(v) > 1e-9) >= limits.max_positions:
+        return f"already {limits.max_positions} open positions, the maximum; sell one first"
     if abs(after) > limits.max_position_pct * equity:
         return (f"position would be ${abs(after):,.0f}, above {limits.max_position_pct:.0%} of equity "
                 f"(${limits.max_position_pct * equity:,.0f})")

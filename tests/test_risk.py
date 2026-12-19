@@ -25,11 +25,21 @@ class Limits(unittest.TestCase):
                                                   "min_price": 1, "max_orders_per_run": 500, "max_net_short_pct": 3}})
         self.assertEqual(looser, risk.Limits())
         self.assertEqual(risk.limits_from_rules(None), risk.Limits())
+        self.assertEqual(risk.limits_from_rules({"risk": {"max_positions": 99}}).max_positions, 20)
+        self.assertEqual(risk.limits_from_rules({"risk": {"max_positions": 12}}).max_positions, 12)
 
 
 class Orders(unittest.TestCase):
     def test_a_normal_buy_passes(self):
         self.assertIsNone(check())
+
+    def test_at_most_twenty_open_positions(self):
+        names = [chr(65 + i) * 2 for i in range(20)]            # AA, BB, ... valid symbols
+        full = {n: 1000.0 for n in names}
+        self.assertIn("20 open positions", check(symbol="AAPL", value=1000, positions=full))
+        self.assertIsNone(check(symbol=names[3], value=500, positions=full))          # adding to a held name is fine
+        self.assertIsNone(check(symbol=names[3], side="sell", value=500, positions=full))
+        self.assertIsNone(check(symbol="AAPL", value=1000, positions={**full, names[0]: 0.0}))   # a closed name does not count
 
     def test_position_size_limit(self):
         self.assertIn("above 20% of equity", check(value=20_000.01))

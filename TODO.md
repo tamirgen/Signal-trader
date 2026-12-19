@@ -22,6 +22,7 @@ Last updated 2026-12-03.
 | 10 | `activity/latest.json` appears after the next daily run; confirm the dashboard "Today" panel shows | Claude | Known gap until then. |
 
 | 11 | Add the heartbeat messages' first live check (open 9:35 ET and close 4:10 PM ET on 2026-12-01) | Claude | Built 2026-12-01. |
+| 12 | Active book (2026-12-19): run `briefing.yml` before each manager turn, trade by the entry and exit bars in `STRATEGY.md`, flag any STRONG SINGLE SOURCE to the owner. Score the weekly pass-log on Fridays | Claude | Replaces "wait for a perfect idea". |
 
 ## Before any real-money trading (hard blockers; full list in SECURITY.md)
 
