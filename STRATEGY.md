@@ -5,6 +5,13 @@ The experiment: one account that is **actively managed** for 60 days (Day 0 = 20
 buy-and-hold test. Positions are held as long as the thesis lives, usually days to a few weeks, and sold when it
 stops working. Paper account only. Money is `$10,000`, long only, no leverage.
 
+## The thesis (owner, 2026-12-19)
+Does an **active** account, one that checks the market every day and buys and sells on the signals, beat a steady
+investment in the S&P 500? Active, not aggressive: no need to trade for the sake of trading, but never sit on a
+position just because the test is 60 days long. A holding that is no good is sold; a good opportunity is bought.
+**The 60-day clock is not restarted**: Day 0 stays 2026-12-04, measured at the close of 2027-02-02. The seven starting
+picks have no special status; they are sold when the exit bar says so. The S&P comparison is unchanged.
+
 ## The team
 - **Up to 20 positions** at once (code limit `max_positions: 20`, `risk.py`).
 - Aim for about **$500 each** (5% of the budget); up to **$1,000** (10%) when the evidence is strong. The code limit
