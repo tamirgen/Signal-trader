@@ -13,3 +13,6 @@ NVDA:  {kind: Company, text: "Nvidia. Designs the graphics chips (GPUs) that pow
 SMH:   {kind: Fund, text: "VanEck Semiconductor fund. Holds the largest chip companies, such as Nvidia, TSMC, Broadcom and ASML. A broad bet on chips."}
 BRK.B: {kind: Company, text: "Berkshire Hathaway. Warren Buffett's holding company: owns GEICO insurance, the BNSF railroad, utilities and a large stock portfolio, plus lots of cash."}
 AAPL:  {kind: Company, text: "Apple. Makes the iPhone, Mac and iPad, and earns growing income from services such as the App Store and iCloud."}
+META:  {kind: Company, text: "Meta Platforms. Owns Facebook, Instagram and WhatsApp. Makes its money from advertising and is spending heavily on AI."}
+NFLX:  {kind: Company, text: "Netflix. The largest video streaming service. Earns from subscriptions and a growing ad-supported plan."}
+AVGO:  {kind: Company, text: "Broadcom. Designs chips for networking and data centers, including custom AI chips for big tech, plus enterprise software."}
