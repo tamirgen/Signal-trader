@@ -16,3 +16,4 @@ AAPL:  {kind: Company, text: "Apple. Makes the iPhone, Mac and iPad, and earns g
 META:  {kind: Company, text: "Meta Platforms. Owns Facebook, Instagram and WhatsApp. Makes its money from advertising and is spending heavily on AI."}
 NFLX:  {kind: Company, text: "Netflix. The largest video streaming service. Earns from subscriptions and a growing ad-supported plan."}
 AVGO:  {kind: Company, text: "Broadcom. Designs chips for networking and data centers, including custom AI chips for big tech, plus enterprise software."}
+TSLA:  {kind: Company, text: "Tesla. Makes electric cars and energy storage, and is developing self-driving software and robotaxis. A volatile stock."}
