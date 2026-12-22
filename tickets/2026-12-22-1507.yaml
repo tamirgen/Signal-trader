@@ -1,0 +1,8 @@
+date: 2026-12-22
+tickets:
+  - id: 20261222-1507-01
+    action: sell
+    symbol: NVDA
+    shares: all
+    source: news
+    reason: "Exit bar: down about 7.8% from entry ($146.47), at the 8% stop, and today brought a new reason against it: Congress passed new export restrictions on advanced chips, which hits Nvidia's China sales directly, plus ongoing litigation headlines. The four bullish voices predate this news. Sell the whole position and take the small loss; the money is free for a better idea. AVGO and SMH stay for now because they are only down 2% and 1%."
