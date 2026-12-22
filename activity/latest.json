@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22 14:56 ET",
+ "generated": "2026-12-22 15:16 ET",
  "sources": [
   {
    "name": "All-In",
@@ -39,7 +39,7 @@
    "type": "podcast",
    "feed": "https://anchor.fm/s/e2cacf78/podcast/rss",
    "status": "ok",
-   "latest": "2026-12-22",
+   "latest": "2026-12-18",
    "new": 0
   },
   {
@@ -141,6 +141,25 @@
    "file": "2026-12-21-1507.yaml",
    "status": "already",
    "note": "already sent to the broker"
+  },
+  {
+   "id": "20261222-1507-01",
+   "action": "sell",
+   "symbol": "NVDA",
+   "usd": null,
+   "shares": "all",
+   "source": "news",
+   "reason": "Exit bar: down about 7.8% from entry ($146.47), at the 8% stop, and today brought a new reason against it: Congress passed new export restrictions on advanced chips, which hits Nvidia's China sales directly, plus ongoing litigation headlines. The four bullish voices predate this news. Sell the whole position and take the small loss; the money is free for a better idea. AVGO and SMH stay for now because they are only down 2% and 1%.",
+   "sanity": null,
+   "date": "2026-12-22",
+   "file": "2026-12-22-1507.yaml",
+   "status": "sent",
+   "price": 135.01,
+   "side": "sell",
+   "qty": 3.413600054,
+   "notional": null,
+   "value": 460.87,
+   "note": "order pending_new"
   }
  ],
  "shadow": [
