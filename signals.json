@@ -26586,5 +26586,71 @@
     "speakers": "Michael Batnick, Josh Brown"
    }
   ]
+ },
+ {
+  "id": "masters-in-business-2026-12-23-6223",
+  "podcast": "Masters in Business",
+  "source": "Masters in Business",
+  "date": "2026-12-23",
+  "title": "At The Money: How Rational Are Markets Really?",
+  "url": "https://omny.fm/shows/masters-in-business/at-the-money-how-rational-are-markets-really",
+  "transcript_source": "feed transcript",
+  "savedAt": 1798060292209,
+  "summary": "Barry Ritholtz interviews Justin Fox about the updated edition of his book 'The Myth of the Rational Market', tracing efficient market theory from Cowles, Working, Samuelson and Fama through Shiller's evidence that prices overshoot fundamentals. Fox argues that markets process information quickly but are not perfectly rational. High valuations tend to precede lower returns, yet timing them is extremely hard. His practical advice is to avoid heavy leverage, have a plan that tolerates big swings, and keep long-term confidence in the upward trajectory of US and Western economies.",
+  "themes": [
+   {
+    "theme": "Markets are hard to beat but not perfectly rational",
+    "market_impact": "Supports passive/index investing and skepticism of market timing; bubbles are recognizable in hindsight but hard to profit from."
+   },
+   {
+    "theme": "High valuations imply lower forward returns (Shiller)",
+    "market_impact": "Elevated valuations signal lower expected long-run returns, but not a near-term crash timing signal."
+   },
+   {
+    "theme": "Leverage amplifies busts",
+    "market_impact": "Debt-financed investing (margin, options, mortgages) turns price declines into economic damage; investors are advised to limit leverage."
+   }
+  ],
+  "catalysts": [],
+  "mentions": [
+   {
+    "asset": "US and Western equities (long-term)",
+    "sentiment": "bullish",
+    "speaker": "Justin Fox",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Fox argues that a couple hundred years of history give investors some confidence that the overall trajectory will be upward. Investors should therefore hold a plan that tolerates multi-year swings rather than try to time the market.",
+    "quote": "can have some level of confidence that the overall trajectory will be upward.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Leveraged / margin investing",
+    "sentiment": "bearish",
+    "speaker": "Justin Fox",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Prices can fall a lot after strong runs. Debt-supported investments, including margin and option-based leverage, can turn such declines into disasters.",
+    "quote": "you don't want to have a lot of, you know, have your investments be supported by a whole lot of debt. like margin investing.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-23T21:03:31+00:00",
+  "retrieved_at": "2026-12-23T21:11:32+00:00",
+  "transcript_sha256": "5fd683b8dec916e2801cbe2b4479cd02a38756c4d1b3dfb9d39413029d3adb98",
+  "theme_ideas": []
  }
 ]
