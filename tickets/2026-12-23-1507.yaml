@@ -1,0 +1,16 @@
+date: 2026-12-23
+tickets:
+  - id: 20261223-1507-01
+    action: buy
+    symbol: GOOGL
+    usd: 500
+    source: signal
+    reason: "Two independent voices from Dec 22, both high confidence: the Table Four / Angry Bull team (search decline is temporary, Gemini and YouTube will earn more, and its 13.5% Anthropic stake adds value) and The Compound and Friends (Batnick bought after the gap fill). Calm today (-0.3%), 4% below its high. Normal $500 position. Wrong if it falls about 8% from entry or search revenue drops faster than AI revenue grows."
+    sanity: "About $289 after a +8.7% week, so not cheap. Worst case about a 15% drop if AI search competition hurts ad revenue; Anthropic stake and cloud growth are the cushion."
+  - id: 20261223-1507-02
+    action: buy
+    symbol: UBER
+    usd: 500
+    source: signal
+    reason: "Two independent voices from Dec 22, both high confidence: Joseph Carlson (Ackman holds it as a large position and thinks it is deeply undervalued) and The Compound and Friends (Batnick bought; $60 is long-standing support; about 14x forward earnings with 25% EPS growth). Price $61 sits right at that support, 10% below its monthly high, and it adds a non-tech consumer name. Wrong if it breaks clearly below $58 (about -5%) or the autonomous-car threat grows."
+    sanity: "About 12x trailing free cash flow and 14x forward earnings, cheap for its growth. Worst case about a 15% drop if self-driving rivals bite or consumer spending slows."
