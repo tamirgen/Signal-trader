@@ -1,48 +1,48 @@
 {
- "generated": "2026-12-23T14:36+00:00",
+ "generated": "2026-12-23T20:12+00:00",
  "today": "2026-12-23",
  "min_voices": 2,
  "sector_cap_pct": 30,
  "sectors": {
   "Technology": {
-   "usd": 3190,
-   "pct": 32.1
+   "usd": 3235,
+   "pct": 32.3
   },
   "Communication": {
-   "usd": 1011,
+   "usd": 1018,
    "pct": 10.2
   },
   "Financials": {
    "usd": 505,
-   "pct": 5.1
+   "pct": 5.0
   },
   "ConsumerDiscretionary": {
-   "usd": 489,
-   "pct": 4.9
+   "usd": 497,
+   "pct": 5.0
   }
  },
  "context": {
   "SPY": {
-   "last": 728.53,
-   "day_pct": -0.0,
-   "d5_pct": 4.7,
-   "m1_pct": 0.8,
+   "last": 733.12,
+   "day_pct": 0.6,
+   "d5_pct": 5.3,
+   "m1_pct": 1.5,
    "hi_1m": 741.24,
    "lo_1m": 687.78,
-   "off_high_pct": -1.7,
-   "range_pos": 0.76,
-   "vol_ratio": 0.0
+   "off_high_pct": -1.1,
+   "range_pos": 0.85,
+   "vol_ratio": 0.4
   },
   "QQQ": {
-   "last": 668.42,
-   "day_pct": -0.1,
-   "d5_pct": 4.6,
-   "m1_pct": 2.6,
+   "last": 675.7,
+   "day_pct": 1.0,
+   "d5_pct": 5.7,
+   "m1_pct": 3.8,
    "hi_1m": 681.47,
    "lo_1m": 607.81,
-   "off_high_pct": -1.9,
-   "range_pos": 0.82,
-   "vol_ratio": 0.0
+   "off_high_pct": -0.8,
+   "range_pos": 0.92,
+   "vol_ratio": 0.4
   }
  },
  "positions": [
@@ -50,18 +50,18 @@
    "symbol": "AAPL",
    "sector": "Technology",
    "avg_entry": 356.426,
-   "value": 479.85158,
-   "pnl": -20.13842,
+   "value": 480.496862,
+   "pnl": -19.493138,
    "price": {
-    "last": 342.04,
-    "day_pct": 0.1,
-    "d5_pct": 4.8,
-    "m1_pct": -2.1,
+    "last": 342.52,
+    "day_pct": 0.3,
+    "d5_pct": 4.9,
+    "m1_pct": -2.0,
     "hi_1m": 359.49,
     "lo_1m": 323.25,
-    "off_high_pct": -4.9,
-    "range_pos": 0.52,
-    "vol_ratio": 0.0
+    "off_high_pct": -4.7,
+    "range_pos": 0.53,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -86,18 +86,18 @@
    "symbol": "AVGO",
    "sector": "Technology",
    "avg_entry": 395.504,
-   "value": 490.958666,
-   "pnl": -9.031334,
+   "value": 503.097365,
+   "pnl": 3.107365,
    "price": {
-    "last": 388.35,
-    "day_pct": -0.2,
-    "d5_pct": 7.9,
-    "m1_pct": 23.9,
+    "last": 397.9,
+    "day_pct": 2.3,
+    "d5_pct": 10.6,
+    "m1_pct": 26.9,
     "hi_1m": 402.89,
     "lo_1m": 278.01,
-    "off_high_pct": -3.6,
-    "range_pos": 0.88,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.2,
+    "range_pos": 0.96,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -126,18 +126,18 @@
    "symbol": "BRK.B",
    "sector": "Financials",
    "avg_entry": 580.786,
-   "value": 504.96075,
-   "pnl": 4.97075,
+   "value": 504.556134,
+   "pnl": 4.566134,
    "price": {
-    "last": 586.55,
+    "last": 586.09,
     "day_pct": 0.4,
-    "d5_pct": 5.2,
-    "m1_pct": 2.5,
-    "hi_1m": 587.44,
+    "d5_pct": 5.1,
+    "m1_pct": 2.4,
+    "hi_1m": 588.44,
     "lo_1m": 549.6,
-    "off_high_pct": -0.2,
-    "range_pos": 0.98,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.4,
+    "range_pos": 0.94,
+    "vol_ratio": 0.5
    },
    "news": [],
    "voices": []
@@ -146,18 +146,18 @@
    "symbol": "CIBR",
    "sector": "Technology",
    "avg_entry": 95.93,
-   "value": 610.276546,
-   "pnl": 110.286546,
+   "value": 616.009779,
+   "pnl": 116.019779,
    "price": {
-    "last": 116.91,
-    "day_pct": -0.0,
-    "d5_pct": 7.7,
-    "m1_pct": 23.2,
-    "hi_1m": 118.35,
+    "last": 118.11,
+    "day_pct": 1.0,
+    "d5_pct": 8.8,
+    "m1_pct": 24.4,
+    "hi_1m": 118.41,
     "lo_1m": 90.69,
-    "off_high_pct": -1.2,
-    "range_pos": 0.95,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.2,
+    "range_pos": 0.99,
+    "vol_ratio": 0.3
    },
    "news": [],
    "voices": [
@@ -168,18 +168,18 @@
    "symbol": "CRWD",
    "sector": "Technology",
    "avg_entry": 212.74,
-   "value": 593.412029,
-   "pnl": 93.422029,
+   "value": 603.471055,
+   "pnl": 103.481055,
    "price": {
-    "last": 251.97,
-    "day_pct": -0.6,
-    "d5_pct": 7.2,
-    "m1_pct": 20.6,
+    "last": 256.84,
+    "day_pct": 1.3,
+    "d5_pct": 9.3,
+    "m1_pct": 22.9,
     "hi_1m": 278.23,
     "lo_1m": 194.85,
-    "off_high_pct": -9.4,
-    "range_pos": 0.69,
-    "vol_ratio": 0.0
+    "off_high_pct": -7.7,
+    "range_pos": 0.74,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -206,74 +206,78 @@
    "symbol": "META",
    "sector": "Communication",
    "avg_entry": 726.898,
-   "value": 502.30252,
-   "pnl": 2.312521,
+   "value": 502.020505,
+   "pnl": 2.030506,
    "price": {
-    "last": 730.63,
-    "day_pct": -0.2,
-    "d5_pct": 7.8,
-    "m1_pct": 22.2,
+    "last": 729.63,
+    "day_pct": -0.3,
+    "d5_pct": 7.7,
+    "m1_pct": 22.0,
     "hi_1m": 736.69,
     "lo_1m": 567.8,
-    "off_high_pct": -0.8,
+    "off_high_pct": -1.0,
     "range_pos": 0.96,
-    "vol_ratio": 0.0
+    "vol_ratio": 0.4
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 23",
+     "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 22",
      "headline": "KeyBanc Adjusts Meta Platforms Price Target to $880",
      "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 22",
-     "headline": "Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 22",
-     "headline": "Meta Accelerates Transition to Post-Quantum Cryptography",
-     "source": "fiscal.ai"
     }
    ],
-   "voices": []
+   "voices": [
+    "Joseph Carlson Show"
+   ]
   },
   {
    "symbol": "NFLX",
    "sector": "Communication",
    "avg_entry": 62.48,
-   "value": 509.192761,
-   "pnl": 9.202761,
+   "value": 516.074826,
+   "pnl": 16.084826,
    "price": {
-    "last": 63.61,
-    "day_pct": 0.6,
-    "d5_pct": 6.8,
-    "m1_pct": 9.5,
-    "hi_1m": 64.22,
+    "last": 64.48,
+    "day_pct": 2.0,
+    "d5_pct": 8.2,
+    "m1_pct": 11.0,
+    "hi_1m": 64.91,
     "lo_1m": 57.02,
-    "off_high_pct": -0.9,
-    "range_pos": 0.92,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.6,
+    "range_pos": 0.95,
+    "vol_ratio": 0.6
    },
    "news": [],
-   "voices": []
+   "voices": [
+    "Joseph Carlson Show"
+   ]
   },
   {
    "symbol": "QQQ",
    "sector": "Technology",
    "avg_entry": 639.34,
-   "value": 522.747388,
-   "pnl": 22.757388,
+   "value": 528.292058,
+   "pnl": 28.302058,
    "price": {
-    "last": 668.42,
-    "day_pct": -0.1,
-    "d5_pct": 4.6,
-    "m1_pct": 2.6,
+    "last": 675.7,
+    "day_pct": 1.0,
+    "d5_pct": 5.7,
+    "m1_pct": 3.8,
     "hi_1m": 681.47,
     "lo_1m": 607.81,
-    "off_high_pct": -1.9,
-    "range_pos": 0.82,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.8,
+    "range_pos": 0.92,
+    "vol_ratio": 0.4
    },
    "news": [],
    "voices": []
@@ -282,18 +286,18 @@
    "symbol": "SMH",
    "sector": "Technology",
    "avg_entry": 445.56,
-   "value": 493.066267,
-   "pnl": -6.923733,
+   "value": 503.154494,
+   "pnl": 3.164494,
    "price": {
-    "last": 439.53,
-    "day_pct": -1.0,
-    "d5_pct": 1.8,
-    "m1_pct": -4.4,
+    "last": 448.62,
+    "day_pct": 1.1,
+    "d5_pct": 3.9,
+    "m1_pct": -2.4,
     "hi_1m": 473.66,
     "lo_1m": 393.88,
-    "off_high_pct": -7.2,
-    "range_pos": 0.57,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.3,
+    "range_pos": 0.69,
+    "vol_ratio": 0.3
    },
    "news": [],
    "voices": [
@@ -304,20 +308,25 @@
    "symbol": "TSLA",
    "sector": "ConsumerDiscretionary",
    "avg_entry": 395.396,
-   "value": 489.398299,
-   "pnl": -10.591701,
+   "value": 497.156189,
+   "pnl": -2.833811,
    "price": {
-    "last": 387.8,
-    "day_pct": -1.1,
-    "d5_pct": 6.7,
-    "m1_pct": 0.7,
+    "last": 393.18,
+    "day_pct": 0.3,
+    "d5_pct": 8.2,
+    "m1_pct": 2.1,
     "hi_1m": 430.41,
     "lo_1m": 343.66,
-    "off_high_pct": -9.9,
-    "range_pos": 0.51,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.7,
+    "range_pos": 0.57,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Tesla Launches FSD (Supervised) in Germany",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 23",
      "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
@@ -326,11 +335,6 @@
     {
      "when": "Dec 23",
      "headline": "Tesla Receives German Approval to Acquire Assets of EMAG",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 22",
-     "headline": "FP Markets Extends Trading Hours for Tesla Share CFDs",
      "source": "fiscal.ai"
     }
    ],
@@ -354,7 +358,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Chip Stock Investor": {
      "sentiment": "bullish",
@@ -389,15 +393,15 @@
    },
    "held": true,
    "price": {
-    "last": 388.35,
-    "day_pct": -0.2,
-    "d5_pct": 7.9,
-    "m1_pct": 23.9,
+    "last": 397.9,
+    "day_pct": 2.3,
+    "d5_pct": 10.6,
+    "m1_pct": 26.9,
     "hi_1m": 402.89,
     "lo_1m": 278.01,
-    "off_high_pct": -3.6,
-    "range_pos": 0.88,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.2,
+    "range_pos": 0.96,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -418,6 +422,57 @@
    ]
   },
   {
+   "symbol": "GOOGL",
+   "bullish_voices": [
+    "Table Four + HaShor HaZoem (The Angry Bull)",
+    "The Compound and Friends"
+   ],
+   "bearish_voices": [],
+   "meets_bar": true,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [
+    "The Compound and Friends"
+   ],
+   "sector": "Communication",
+   "sector_room_usd": 1983,
+   "views": {
+    "Table Four + HaShor HaZoem (The Angry Bull)": {
+     "sentiment": "bullish",
+     "stance": "hold",
+     "confidence": "high",
+     "date": "2026-12-22",
+     "show": "HaShor HaZoem (The Angry Bull)",
+     "speaker": "Gili",
+     "target": "",
+     "why": "He sees the search decline as temporary: Gemini and YouTube will eventually earn more than classic search. Its 13.5% Anthropic stake also adds major value, and it gains even if AI rivals fail."
+    },
+    "The Compound and Friends": {
+     "sentiment": "bullish",
+     "stance": "bought",
+     "confidence": "high",
+     "date": "2026-12-22",
+     "show": "The Compound and Friends",
+     "speaker": "Michael Batnick",
+     "target": "",
+     "why": "Batnick bought after the stock filled its gap around 210, and it has rallied since."
+    }
+   },
+   "held": false,
+   "price": {
+    "last": 289.03,
+    "day_pct": -0.3,
+    "d5_pct": 8.7,
+    "m1_pct": 2.4,
+    "hi_1m": 301.64,
+    "lo_1m": 259.17,
+    "off_high_pct": -4.2,
+    "range_pos": 0.7,
+    "vol_ratio": 0.3
+   },
+   "news": []
+  },
+  {
    "symbol": "MSFT",
    "bullish_voices": [
     "All-In",
@@ -429,7 +484,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "All-In": {
      "sentiment": "bullish",
@@ -454,17 +509,22 @@
    },
    "held": false,
    "price": {
-    "last": 457.37,
-    "day_pct": -0.3,
-    "d5_pct": 8.5,
-    "m1_pct": -7.2,
+    "last": 459.42,
+    "day_pct": 0.1,
+    "d5_pct": 9.0,
+    "m1_pct": -6.8,
     "hi_1m": 501.75,
     "lo_1m": 418.67,
-    "off_high_pct": -8.8,
-    "range_pos": 0.47,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.4,
+    "range_pos": 0.49,
+    "vol_ratio": 0.3
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 22",
      "headline": "Microsoft Resolves Xbox Service Outage",
@@ -473,76 +533,6 @@
     {
      "when": "Dec 22",
      "headline": "Microsoft Reports Ongoing Xbox Live Outage",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 22",
-     "headline": "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
-     "source": "fiscal.ai"
-    }
-   ]
-  },
-  {
-   "symbol": "MU",
-   "bullish_voices": [
-    "Chip Stock Investor",
-    "Micha Stocks"
-   ],
-   "bearish_voices": [],
-   "meets_bar": true,
-   "contested": false,
-   "strong_single": false,
-   "strong_voices": [],
-   "sector": "Technology",
-   "sector_room_usd": -207,
-   "views": {
-    "Micha Stocks": {
-     "sentiment": "bullish",
-     "stance": "mention_only",
-     "confidence": "low",
-     "date": "2026-12-21",
-     "show": "Micha Stocks",
-     "speaker": "Micha",
-     "target": "",
-     "why": "After dropping post-earnings, the chart does not look too broken."
-    },
-    "Chip Stock Investor": {
-     "sentiment": "bullish",
-     "stance": "looks_attractive",
-     "confidence": "medium",
-     "date": "2026-12-18",
-     "show": "Chip Stock Investor",
-     "speaker": "unclear",
-     "target": "",
-     "why": "Record earnings, a huge cash pile with minimal debt, buybacks, and supply chain investments should put a floor under profits in a downturn. The sell-off has already reset the valuation for a cyclical decline."
-    }
-   },
-   "held": false,
-   "price": {
-    "last": 765.02,
-    "day_pct": -1.1,
-    "d5_pct": -4.5,
-    "m1_pct": 8.1,
-    "hi_1m": 866.0,
-    "lo_1m": 548.2,
-    "off_high_pct": -11.7,
-    "range_pos": 0.68,
-    "vol_ratio": 0.0
-   },
-   "news": [
-    {
-     "when": "Dec 23",
-     "headline": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 22",
-     "headline": "Congress Passes Export Controls Modernization Act of 2026",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 22",
-     "headline": "Semiconductor Stocks Decline Following Export-Controls Legislation",
      "source": "fiscal.ai"
     }
    ]
@@ -559,7 +549,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 2494,
+   "sector_room_usd": 2504,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -584,17 +574,22 @@
    },
    "held": true,
    "price": {
-    "last": 387.8,
-    "day_pct": -1.1,
-    "d5_pct": 6.7,
-    "m1_pct": 0.7,
+    "last": 393.18,
+    "day_pct": 0.3,
+    "d5_pct": 8.2,
+    "m1_pct": 2.1,
     "hi_1m": 430.41,
     "lo_1m": 343.66,
-    "off_high_pct": -9.9,
-    "range_pos": 0.51,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.7,
+    "range_pos": 0.57,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Tesla Launches FSD (Supervised) in Germany",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 23",
      "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
@@ -604,10 +599,72 @@
      "when": "Dec 23",
      "headline": "Tesla Receives German Approval to Acquire Assets of EMAG",
      "source": "fiscal.ai"
+    }
+   ]
+  },
+  {
+   "symbol": "UBER",
+   "bullish_voices": [
+    "Joseph Carlson Show",
+    "The Compound and Friends"
+   ],
+   "bearish_voices": [],
+   "meets_bar": true,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [
+    "The Compound and Friends"
+   ],
+   "sector": "ConsumerDiscretionary",
+   "sector_room_usd": 2504,
+   "views": {
+    "Joseph Carlson Show": {
+     "sentiment": "bullish",
+     "stance": "looks_attractive",
+     "confidence": "high",
+     "date": "2026-12-22",
+     "show": "Joseph Carlson Show",
+     "speaker": "Bill Ackman",
+     "target": "",
+     "why": "Ackman holds Uber as a large position and reportedly believes it is deeply undervalued and that the bear cases are irrelevant."
+    },
+    "The Compound and Friends": {
+     "sentiment": "bullish",
+     "stance": "bought",
+     "confidence": "high",
+     "date": "2026-12-22",
+     "show": "The Compound and Friends",
+     "speaker": "Michael Batnick",
+     "target": "",
+     "why": "Batnick cites $60 as a long-standing support level and roughly 12x trailing free cash flow. He notes about 14x forward earnings against 25% EPS growth, well above peers in the same valuation decile."
+    }
+   },
+   "held": false,
+   "price": {
+    "last": 61.14,
+    "day_pct": 0.4,
+    "d5_pct": 4.9,
+    "m1_pct": -4.6,
+    "hi_1m": 67.74,
+    "lo_1m": 56.14,
+    "off_high_pct": -9.7,
+    "range_pos": 0.43,
+    "vol_ratio": 0.6
+   },
+   "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Uber, Pony AI, and Verne Announce Plans for Autonomous Rides in Berlin",
+     "source": "fiscal.ai"
     },
     {
      "when": "Dec 22",
-     "headline": "FP Markets Extends Trading Hours for Tesla Share CFDs",
+     "headline": "Uber to Bring WeRide Autonomous Vehicles to London",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 22",
+     "headline": "Uber Expands Intercity Partnership with Zoomcar in India",
      "source": "fiscal.ai"
     }
    ]
@@ -625,7 +682,7 @@
     "Table Four + HaShor HaZoem (The Angry Bull)"
    ],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 2494,
+   "sector_room_usd": 2504,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -640,15 +697,15 @@
    },
    "held": false,
    "price": {
-    "last": 1504.7,
-    "day_pct": -0.3,
-    "d5_pct": 6.1,
-    "m1_pct": 5.6,
+    "last": 1515.36,
+    "day_pct": 0.4,
+    "d5_pct": 6.9,
+    "m1_pct": 6.3,
     "hi_1m": 1559.0,
     "lo_1m": 1366.94,
-    "off_high_pct": -3.5,
-    "range_pos": 0.72,
-    "vol_ratio": 0.0
+    "off_high_pct": -2.8,
+    "range_pos": 0.77,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -661,6 +718,7 @@
   {
    "symbol": "AMZN",
    "bullish_voices": [
+    "Joseph Carlson Show",
     "Micha Stocks",
     "The Compound and Friends"
    ],
@@ -672,7 +730,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 2494,
+   "sector_room_usd": 2504,
    "views": {
     "All-In": {
      "sentiment": "bearish",
@@ -703,19 +761,29 @@
      "speaker": "Micha",
      "target": "",
      "why": "The stock broke its descending highs, and Amazon is preparing power infrastructure for years ahead."
+    },
+    "Joseph Carlson Show": {
+     "sentiment": "bullish",
+     "stance": "mention_only",
+     "confidence": "medium",
+     "date": "2026-12-22",
+     "show": "Joseph Carlson Show",
+     "speaker": "Joseph Carlson",
+     "target": "",
+     "why": "He sees a clean story, with AWS picking up speed and investors excited about the direction."
     }
    },
    "held": false,
    "price": {
-    "last": 271.64,
-    "day_pct": -0.4,
-    "d5_pct": 8.6,
-    "m1_pct": 6.4,
+    "last": 272.85,
+    "day_pct": 0.0,
+    "d5_pct": 9.1,
+    "m1_pct": 6.9,
     "hi_1m": 273.1,
     "lo_1m": 235.97,
-    "off_high_pct": -0.5,
-    "range_pos": 0.96,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.1,
+    "range_pos": 0.99,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -739,6 +807,7 @@
    "symbol": "NVDA",
    "bullish_voices": [
     "All-In",
+    "Joseph Carlson Show",
     "Micha Stocks"
    ],
    "bearish_voices": [
@@ -751,7 +820,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -777,11 +846,11 @@
      "sentiment": "bearish",
      "stance": "mention_only",
      "confidence": "medium",
-     "date": "2026-12-18",
+     "date": "2026-12-22",
      "show": "The Compound and Friends",
-     "speaker": "Josh Brown",
+     "speaker": "Michael Batnick",
      "target": "",
-     "why": "Legal overhang with state AGs and FBI will drag on. Data center moratoria and a possible capex peak remain even if the legal issue resolves."
+     "why": "Batnick cites a relentless stream of negative press: margin scrutiny, China workarounds, an S&P credit downgrade, and Senator Warren on the Hugging Face deal. He expects negative headlines to continue."
     },
     "All-In": {
      "sentiment": "bullish",
@@ -802,21 +871,36 @@
      "speaker": "unclear",
      "target": "",
      "why": "Federal and state investigations will force new management layers and defense-contractor-like compliance, ending Nvidia's lean structure and pressuring peak margins."
+    },
+    "Joseph Carlson Show": {
+     "sentiment": "bullish",
+     "stance": "looks_attractive",
+     "confidence": "medium",
+     "date": "2026-12-22",
+     "show": "Joseph Carlson Show",
+     "speaker": "Joseph Carlson",
+     "target": "",
+     "why": "Despite Jensen-related issues, regulation, chip restrictions and the S&P downgrade, the stock is down 28% YTD on persistently bad news. He thinks any slight improvement in sentiment should spark a big rally."
     }
    },
    "held": false,
    "price": {
-    "last": 134.41,
-    "day_pct": -0.4,
-    "d5_pct": 9.2,
-    "m1_pct": -18.6,
+    "last": 139.93,
+    "day_pct": 3.7,
+    "d5_pct": 13.7,
+    "m1_pct": -15.3,
     "hi_1m": 159.97,
     "lo_1m": 118.27,
-    "off_high_pct": -16.0,
-    "range_pos": 0.39,
-    "vol_ratio": 0.0
+    "off_high_pct": -12.5,
+    "range_pos": 0.52,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 23",
      "headline": "NVIDIA Reports $70 Billion in 2026 AI Investments",
@@ -826,10 +910,82 @@
      "when": "Dec 23",
      "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
      "source": "fiscal.ai"
+    }
+   ]
+  },
+  {
+   "symbol": "MU",
+   "bullish_voices": [
+    "Chip Stock Investor",
+    "Micha Stocks"
+   ],
+   "bearish_voices": [
+    "The Compound and Friends"
+   ],
+   "meets_bar": false,
+   "contested": true,
+   "strong_single": false,
+   "strong_voices": [],
+   "sector": "Technology",
+   "sector_room_usd": -234,
+   "views": {
+    "Micha Stocks": {
+     "sentiment": "bullish",
+     "stance": "mention_only",
+     "confidence": "low",
+     "date": "2026-12-21",
+     "show": "Micha Stocks",
+     "speaker": "Micha",
+     "target": "",
+     "why": "After dropping post-earnings, the chart does not look too broken."
     },
+    "Chip Stock Investor": {
+     "sentiment": "bullish",
+     "stance": "looks_attractive",
+     "confidence": "medium",
+     "date": "2026-12-18",
+     "show": "Chip Stock Investor",
+     "speaker": "unclear",
+     "target": "",
+     "why": "Record earnings, a huge cash pile with minimal debt, buybacks, and supply chain investments should put a floor under profits in a downturn. The sell-off has already reset the valuation for a cyclical decline."
+    },
+    "The Compound and Friends": {
+     "sentiment": "bearish",
+     "stance": "mention_only",
+     "confidence": "low",
+     "date": "2026-12-22",
+     "show": "The Compound and Friends",
+     "speaker": "Josh Brown",
+     "target": "",
+     "why": "Josh says Micron's gains come from pricing, not volume, and agrees with bears that this justifies a very low multiple."
+    }
+   },
+   "held": false,
+   "price": {
+    "last": 771.51,
+    "day_pct": -0.3,
+    "d5_pct": -3.7,
+    "m1_pct": 9.0,
+    "hi_1m": 866.0,
+    "lo_1m": 548.2,
+    "off_high_pct": -10.9,
+    "range_pos": 0.7,
+    "vol_ratio": 0.4
+   },
+   "news": [
     {
      "when": "Dec 23",
-     "headline": "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
+     "headline": "Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 22",
+     "headline": "Congress Passes Export Controls Modernization Act of 2026",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 22",
+     "headline": "Semiconductor Stocks Decline Following Export-Controls Legislation",
      "source": "fiscal.ai"
     }
    ]
@@ -847,7 +1003,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -872,15 +1028,15 @@
    },
    "held": false,
    "price": {
-    "last": 205.88,
-    "day_pct": -0.0,
-    "d5_pct": 2.3,
-    "m1_pct": -8.1,
+    "last": 204.78,
+    "day_pct": -0.5,
+    "d5_pct": 1.7,
+    "m1_pct": -8.5,
     "hi_1m": 236.73,
     "lo_1m": 194.98,
-    "off_high_pct": -13.0,
-    "range_pos": 0.26,
-    "vol_ratio": 0.0
+    "off_high_pct": -13.5,
+    "range_pos": 0.23,
+    "vol_ratio": 0.5
    },
    "news": [
     {
@@ -906,7 +1062,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Industrials",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -921,15 +1077,15 @@
    },
    "held": false,
    "price": {
-    "last": 172.66,
-    "day_pct": 0.4,
+    "last": 174.81,
+    "day_pct": 1.2,
     "d5_pct": 3.3,
-    "m1_pct": 5.2,
+    "m1_pct": 3.6,
     "hi_1m": 179.86,
     "lo_1m": 164.47,
-    "off_high_pct": -4.0,
-    "range_pos": 0.53,
-    "vol_ratio": 0.5
+    "off_high_pct": -2.8,
+    "range_pos": 0.67,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -950,7 +1106,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -965,15 +1121,15 @@
    },
    "held": false,
    "price": {
-    "last": 472.06,
-    "day_pct": -0.7,
-    "d5_pct": 4.0,
-    "m1_pct": 4.2,
+    "last": 481.24,
+    "day_pct": 1.2,
+    "d5_pct": 6.0,
+    "m1_pct": 6.2,
     "hi_1m": 515.63,
     "lo_1m": 370.44,
-    "off_high_pct": -8.4,
-    "range_pos": 0.7,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.7,
+    "range_pos": 0.76,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -1004,7 +1160,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1019,17 +1175,23 @@
    },
    "held": false,
    "price": {
-    "last": 325.19,
-    "day_pct": 0.7,
-    "d5_pct": 3.8,
-    "m1_pct": -2.0,
+    "last": 323.59,
+    "day_pct": 0.2,
+    "d5_pct": 3.3,
+    "m1_pct": -2.5,
     "hi_1m": 351.23,
     "lo_1m": 310.19,
-    "off_high_pct": -7.4,
-    "range_pos": 0.37,
-    "vol_ratio": 0.0
+    "off_high_pct": -7.9,
+    "range_pos": 0.33,
+    "vol_ratio": 0.3
    },
-   "news": []
+   "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Aon Expands U.S. Apprenticeship Program to Six Additional Markets",
+     "source": "fiscal.ai"
+    }
+   ]
   },
   {
    "symbol": "AR",
@@ -1042,7 +1204,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1057,15 +1219,15 @@
    },
    "held": false,
    "price": {
-    "last": 33.62,
-    "day_pct": -0.3,
-    "d5_pct": 5.2,
-    "m1_pct": -3.2,
+    "last": 34.02,
+    "day_pct": 0.9,
+    "d5_pct": 6.5,
+    "m1_pct": -2.0,
     "hi_1m": 39.29,
     "lo_1m": 31.73,
-    "off_high_pct": -14.4,
-    "range_pos": 0.25,
-    "vol_ratio": 0.0
+    "off_high_pct": -13.4,
+    "range_pos": 0.3,
+    "vol_ratio": 0.7
    },
    "news": []
   },
@@ -1082,7 +1244,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Financials",
-   "sector_room_usd": 2478,
+   "sector_room_usd": 2496,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1107,15 +1269,15 @@
    },
    "held": false,
    "price": {
-    "last": 301.08,
-    "day_pct": 0.3,
-    "d5_pct": 4.2,
-    "m1_pct": -1.9,
+    "last": 301.62,
+    "day_pct": 0.4,
+    "d5_pct": 4.3,
+    "m1_pct": -1.8,
     "hi_1m": 321.92,
     "lo_1m": 286.02,
-    "off_high_pct": -6.5,
-    "range_pos": 0.42,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.3,
+    "range_pos": 0.43,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -1141,7 +1303,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1156,15 +1318,15 @@
    },
    "held": false,
    "price": {
-    "last": 87.93,
-    "day_pct": 0.0,
-    "d5_pct": 1.8,
-    "m1_pct": -4.4,
+    "last": 87.15,
+    "day_pct": -0.9,
+    "d5_pct": 0.9,
+    "m1_pct": -5.3,
     "hi_1m": 93.71,
     "lo_1m": 83.62,
-    "off_high_pct": -6.2,
-    "range_pos": 0.43,
-    "vol_ratio": 0.0
+    "off_high_pct": -7.0,
+    "range_pos": 0.35,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -1195,7 +1357,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1210,15 +1372,15 @@
    },
    "held": false,
    "price": {
-    "last": 298.02,
-    "day_pct": 0.1,
-    "d5_pct": 1.2,
-    "m1_pct": 19.3,
+    "last": 300.9,
+    "day_pct": 1.0,
+    "d5_pct": 0.7,
+    "m1_pct": 17.2,
     "hi_1m": 310.73,
-    "lo_1m": 250.5,
-    "off_high_pct": -4.1,
-    "range_pos": 0.79,
-    "vol_ratio": 0.6
+    "lo_1m": 255.49,
+    "off_high_pct": -3.2,
+    "range_pos": 0.82,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -1244,7 +1406,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1259,15 +1421,15 @@
    },
    "held": false,
    "price": {
-    "last": 27.29,
-    "day_pct": -0.1,
-    "d5_pct": 8.1,
-    "m1_pct": -20.9,
+    "last": 27.46,
+    "day_pct": 0.5,
+    "d5_pct": 8.7,
+    "m1_pct": -20.4,
     "hi_1m": 36.54,
     "lo_1m": 23.56,
-    "off_high_pct": -25.3,
-    "range_pos": 0.29,
-    "vol_ratio": 0.0
+    "off_high_pct": -24.8,
+    "range_pos": 0.3,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -1284,7 +1446,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 2494,
+   "sector_room_usd": 2504,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1309,15 +1471,15 @@
    },
    "held": false,
    "price": {
-    "last": 152.89,
-    "day_pct": 0.1,
-    "d5_pct": 4.7,
-    "m1_pct": 5.5,
+    "last": 151.09,
+    "day_pct": -1.1,
+    "d5_pct": 3.4,
+    "m1_pct": 4.2,
     "hi_1m": 158.9,
     "lo_1m": 143.7,
-    "off_high_pct": -3.8,
-    "range_pos": 0.6,
-    "vol_ratio": 0.0
+    "off_high_pct": -4.9,
+    "range_pos": 0.49,
+    "vol_ratio": 0.9
    },
    "news": [
     {
@@ -1343,7 +1505,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 2494,
+   "sector_room_usd": 2504,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1358,15 +1520,15 @@
    },
    "held": false,
    "price": {
-    "last": 30.68,
-    "day_pct": 0.5,
-    "d5_pct": 6.9,
-    "m1_pct": 9.9,
+    "last": 30.38,
+    "day_pct": -0.5,
+    "d5_pct": 5.9,
+    "m1_pct": 8.8,
     "hi_1m": 31.77,
     "lo_1m": 27.07,
-    "off_high_pct": -3.4,
-    "range_pos": 0.77,
-    "vol_ratio": 0.0
+    "off_high_pct": -4.4,
+    "range_pos": 0.7,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -1397,7 +1559,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -1412,15 +1574,53 @@
    },
    "held": true,
    "price": {
-    "last": 116.91,
-    "day_pct": -0.0,
-    "d5_pct": 7.7,
-    "m1_pct": 23.2,
-    "hi_1m": 118.35,
+    "last": 118.11,
+    "day_pct": 1.0,
+    "d5_pct": 8.8,
+    "m1_pct": 24.4,
+    "hi_1m": 118.41,
     "lo_1m": 90.69,
-    "off_high_pct": -1.2,
-    "range_pos": 0.95,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.2,
+    "range_pos": 0.99,
+    "vol_ratio": 0.3
+   },
+   "news": []
+  },
+  {
+   "symbol": "CNK",
+   "bullish_voices": [
+    "The Compound and Friends"
+   ],
+   "bearish_voices": [],
+   "meets_bar": false,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3001,
+   "views": {
+    "The Compound and Friends": {
+     "sentiment": "bullish",
+     "stance": "mention_only",
+     "confidence": "medium",
+     "date": "2026-12-22",
+     "show": "The Compound and Friends",
+     "speaker": "Josh Brown",
+     "target": "",
+     "why": "Josh credits operational focus, a resolved streaming window and Gen Z returning to theaters. He expects the stock to break out above its 2017-2018 pre-pandemic highs."
+    }
+   },
+   "held": false,
+   "price": {
+    "last": 39.02,
+    "day_pct": 1.3,
+    "d5_pct": 6.6,
+    "m1_pct": -1.0,
+    "hi_1m": 41.08,
+    "lo_1m": 36.07,
+    "off_high_pct": -5.0,
+    "range_pos": 0.59,
+    "vol_ratio": 0.4
    },
    "news": []
   },
@@ -1437,7 +1637,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1462,17 +1662,22 @@
    },
    "held": false,
    "price": {
-    "last": 169.35,
-    "day_pct": -0.3,
-    "d5_pct": 3.5,
-    "m1_pct": -6.0,
+    "last": 170.31,
+    "day_pct": 0.3,
+    "d5_pct": 4.1,
+    "m1_pct": -5.4,
     "hi_1m": 186.82,
     "lo_1m": 162.32,
-    "off_high_pct": -9.4,
-    "range_pos": 0.29,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.8,
+    "range_pos": 0.33,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Law Firms Investigate Proposed Acquisition of Cars.com by Capital One Financial Corporation",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 21",
      "headline": "Capital One to Acquire Cars.com",
@@ -1481,11 +1686,6 @@
     {
      "when": "Dec 21",
      "headline": "Capital One Nears Deal to Acquire Cars.com",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 21",
-     "headline": "Capital One Executive Brian Johnson Confirmed to Oversee CFPB",
      "source": "fiscal.ai"
     }
    ]
@@ -1496,6 +1696,7 @@
     "The Compound and Friends"
    ],
    "bearish_voices": [
+    "Joseph Carlson Show",
     "Micha Stocks"
    ],
    "meets_bar": false,
@@ -1503,7 +1704,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -1524,19 +1725,29 @@
      "speaker": "Kara Murphy",
      "target": "",
      "why": "Data integrations, customizations and consultants make it hard to replicate, unlike single-function apps."
+    },
+    "Joseph Carlson Show": {
+     "sentiment": "bearish",
+     "stance": "mention_only",
+     "confidence": "low",
+     "date": "2026-12-22",
+     "show": "Joseph Carlson Show",
+     "speaker": "Joseph Carlson",
+     "target": "",
+     "why": "He grouped Salesforce with Intuit as software firms that seem unable to win against pressure from Claude."
     }
    },
    "held": false,
    "price": {
-    "last": 154.22,
+    "last": 154.16,
     "day_pct": -0.3,
     "d5_pct": -1.6,
-    "m1_pct": -16.8,
+    "m1_pct": -16.9,
     "hi_1m": 200.34,
     "lo_1m": 152.77,
     "off_high_pct": -23.0,
     "range_pos": 0.03,
-    "vol_ratio": 0.0
+    "vol_ratio": 0.6
    },
    "news": [
     {
@@ -1557,7 +1768,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -1572,15 +1783,15 @@
    },
    "held": true,
    "price": {
-    "last": 251.97,
-    "day_pct": -0.6,
-    "d5_pct": 7.2,
-    "m1_pct": 20.6,
+    "last": 256.84,
+    "day_pct": 1.3,
+    "d5_pct": 9.3,
+    "m1_pct": 22.9,
     "hi_1m": 278.23,
     "lo_1m": 194.85,
-    "off_high_pct": -9.4,
-    "range_pos": 0.69,
-    "vol_ratio": 0.0
+    "off_high_pct": -7.7,
+    "range_pos": 0.74,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -1611,7 +1822,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1626,25 +1837,30 @@
    },
    "held": false,
    "price": {
-    "last": 79.82,
-    "day_pct": 0.9,
-    "d5_pct": 4.1,
-    "m1_pct": 0.1,
+    "last": 79.5,
+    "day_pct": 0.5,
+    "d5_pct": 3.7,
+    "m1_pct": -0.3,
     "hi_1m": 87.3,
     "lo_1m": 75.33,
-    "off_high_pct": -8.6,
-    "range_pos": 0.38,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.9,
+    "range_pos": 0.35,
+    "vol_ratio": 0.3
    },
    "news": [
     {
-     "when": "Dec 22",
-     "headline": "CVS Pharmacy Opens 24-Hour Store in Beverly Hills",
+     "when": "Dec 23",
+     "headline": "CVS Health Reports Significant Operational Efficiency Gains from AI Integration",
      "source": "fiscal.ai"
     },
     {
-     "when": "Dec 20",
-     "headline": "CVS Health Celebrates Passage of Legislation Expanding Pharmacist-Provided Care",
+     "when": "Dec 23",
+     "headline": "CVS Health Issues Public Health Update on Respiratory Virus Season",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 22",
+     "headline": "CVS Pharmacy Opens 24-Hour Store in Beverly Hills",
      "source": "fiscal.ai"
     }
    ]
@@ -1660,7 +1876,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1675,15 +1891,15 @@
    },
    "held": false,
    "price": {
-    "last": 75.18,
-    "day_pct": -0.1,
-    "d5_pct": 1.8,
-    "m1_pct": -7.8,
+    "last": 75.31,
+    "day_pct": 0.1,
+    "d5_pct": 2.0,
+    "m1_pct": -7.6,
     "hi_1m": 88.22,
     "lo_1m": 71.58,
-    "off_high_pct": -14.8,
+    "off_high_pct": -14.6,
     "range_pos": 0.22,
-    "vol_ratio": 0.0
+    "vol_ratio": 0.4
    },
    "news": []
   },
@@ -1698,7 +1914,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1713,15 +1929,15 @@
    },
    "held": false,
    "price": {
-    "last": 87.41,
-    "day_pct": -1.0,
-    "d5_pct": 7.0,
-    "m1_pct": 0.4,
+    "last": 88.28,
+    "day_pct": -0.0,
+    "d5_pct": 8.1,
+    "m1_pct": 1.4,
     "hi_1m": 93.29,
     "lo_1m": 79.32,
-    "off_high_pct": -6.3,
-    "range_pos": 0.58,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.4,
+    "range_pos": 0.64,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -1736,7 +1952,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1751,15 +1967,15 @@
    },
    "held": false,
    "price": {
-    "last": 244.71,
-    "day_pct": 0.5,
-    "d5_pct": 7.3,
-    "m1_pct": 5.3,
+    "last": 241.29,
+    "day_pct": -1.0,
+    "d5_pct": 5.8,
+    "m1_pct": 3.8,
     "hi_1m": 249.97,
     "lo_1m": 225.23,
-    "off_high_pct": -2.1,
-    "range_pos": 0.79,
-    "vol_ratio": 0.0
+    "off_high_pct": -3.5,
+    "range_pos": 0.65,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -1790,7 +2006,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1805,15 +2021,15 @@
    },
    "held": false,
    "price": {
-    "last": 42.55,
-    "day_pct": -0.5,
-    "d5_pct": 7.9,
-    "m1_pct": 3.9,
+    "last": 42.77,
+    "day_pct": 0.1,
+    "d5_pct": 8.5,
+    "m1_pct": 4.4,
     "hi_1m": 45.67,
     "lo_1m": 39.3,
-    "off_high_pct": -6.8,
-    "range_pos": 0.51,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.3,
+    "range_pos": 0.54,
+    "vol_ratio": 0.4
    },
    "news": []
   },
@@ -1828,7 +2044,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1843,15 +2059,15 @@
    },
    "held": false,
    "price": {
-    "last": 21.11,
-    "day_pct": 0.5,
-    "d5_pct": -0.8,
-    "m1_pct": 0.3,
+    "last": 20.82,
+    "day_pct": -0.9,
+    "d5_pct": -2.1,
+    "m1_pct": -1.0,
     "hi_1m": 23.6,
     "lo_1m": 19.86,
-    "off_high_pct": -10.6,
-    "range_pos": 0.34,
-    "vol_ratio": 0.0
+    "off_high_pct": -11.8,
+    "range_pos": 0.26,
+    "vol_ratio": 0.2
    },
    "news": []
   },
@@ -1866,7 +2082,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1881,15 +2097,15 @@
    },
    "held": false,
    "price": {
-    "last": 46.61,
-    "day_pct": 0.0,
-    "d5_pct": 3.6,
-    "m1_pct": -8.2,
+    "last": 46.77,
+    "day_pct": 0.4,
+    "d5_pct": 3.9,
+    "m1_pct": -7.8,
     "hi_1m": 52.46,
     "lo_1m": 44.44,
-    "off_high_pct": -11.2,
-    "range_pos": 0.27,
-    "vol_ratio": 0.0
+    "off_high_pct": -10.8,
+    "range_pos": 0.29,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -1900,42 +2116,48 @@
    ]
   },
   {
-   "symbol": "GOOGL",
+   "symbol": "IMAX",
    "bullish_voices": [
-    "Table Four + HaShor HaZoem (The Angry Bull)"
+    "The Compound and Friends"
    ],
    "bearish_voices": [],
    "meets_bar": false,
    "contested": false,
    "strong_single": false,
    "strong_voices": [],
-   "sector": "Communication",
-   "sector_room_usd": 1972,
+   "sector": "Unknown",
+   "sector_room_usd": 3001,
    "views": {
-    "Table Four + HaShor HaZoem (The Angry Bull)": {
+    "The Compound and Friends": {
      "sentiment": "bullish",
-     "stance": "hold",
-     "confidence": "high",
+     "stance": "mention_only",
+     "confidence": "low",
      "date": "2026-12-22",
-     "show": "HaShor HaZoem (The Angry Bull)",
-     "speaker": "Gili",
+     "show": "The Compound and Friends",
+     "speaker": "Michael Batnick",
      "target": "",
-     "why": "He sees the search decline as temporary: Gemini and YouTube will eventually earn more than classic search. Its 13.5% Anthropic stake also adds major value, and it gains even if AI rivals fail."
+     "why": "Batnick highlights that IMAX took a huge share of domestic box office for a major release."
     }
    },
    "held": false,
    "price": {
-    "last": 288.13,
-    "day_pct": -0.6,
-    "d5_pct": 8.4,
-    "m1_pct": 2.1,
-    "hi_1m": 301.64,
-    "lo_1m": 259.17,
-    "off_high_pct": -4.5,
-    "range_pos": 0.68,
-    "vol_ratio": 0.0
+    "last": 49.91,
+    "day_pct": 1.2,
+    "d5_pct": 1.1,
+    "m1_pct": 7.0,
+    "hi_1m": 51.84,
+    "lo_1m": 45.48,
+    "off_high_pct": -3.7,
+    "range_pos": 0.7,
+    "vol_ratio": 0.8
    },
-   "news": []
+   "news": [
+    {
+     "when": "Dec 21",
+     "headline": "IMAX Reports $88 Million in Weekend Global Box Office Sales",
+     "source": "fiscal.ai"
+    }
+   ]
   },
   {
    "symbol": "IYRI",
@@ -1948,7 +2170,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Masters in Business": {
      "sentiment": "bullish",
@@ -1963,15 +2185,15 @@
    },
    "held": false,
    "price": {
-    "last": 47.21,
-    "day_pct": 0.5,
-    "d5_pct": 2.3,
-    "m1_pct": 2.8,
-    "hi_1m": 47.38,
+    "last": 47.42,
+    "day_pct": 0.9,
+    "d5_pct": 2.8,
+    "m1_pct": 3.3,
+    "hi_1m": 47.42,
     "lo_1m": 46.14,
-    "off_high_pct": -0.4,
-    "range_pos": 0.86,
-    "vol_ratio": 0.1
+    "off_high_pct": 0.0,
+    "range_pos": 1.0,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -1986,7 +2208,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2001,15 +2223,15 @@
    },
    "held": false,
    "price": {
-    "last": 33.0,
-    "day_pct": 0.6,
-    "d5_pct": 2.1,
-    "m1_pct": -6.8,
+    "last": 33.12,
+    "day_pct": 0.9,
+    "d5_pct": 2.5,
+    "m1_pct": -6.5,
     "hi_1m": 36.24,
     "lo_1m": 31.68,
-    "off_high_pct": -8.9,
-    "range_pos": 0.29,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.6,
+    "range_pos": 0.32,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -2024,7 +2246,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2039,15 +2261,15 @@
    },
    "held": false,
    "price": {
-    "last": 136.0,
-    "day_pct": -1.7,
-    "d5_pct": -3.4,
-    "m1_pct": -6.2,
+    "last": 139.5,
+    "day_pct": 0.8,
+    "d5_pct": -0.9,
+    "m1_pct": -3.8,
     "hi_1m": 156.69,
     "lo_1m": 122.39,
-    "off_high_pct": -13.2,
-    "range_pos": 0.4,
-    "vol_ratio": 0.0
+    "off_high_pct": -11.0,
+    "range_pos": 0.5,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -2073,7 +2295,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 2494,
+   "sector_room_usd": 2504,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2088,20 +2310,69 @@
    },
    "held": false,
    "price": {
-    "last": 217.38,
-    "day_pct": 0.3,
-    "d5_pct": 0.9,
-    "m1_pct": -3.9,
+    "last": 217.16,
+    "day_pct": 0.2,
+    "d5_pct": 0.8,
+    "m1_pct": -4.0,
     "hi_1m": 243.44,
     "lo_1m": 212.49,
-    "off_high_pct": -10.7,
-    "range_pos": 0.16,
-    "vol_ratio": 0.0
+    "off_high_pct": -10.8,
+    "range_pos": 0.15,
+    "vol_ratio": 0.3
    },
    "news": [
     {
      "when": "Dec 22",
      "headline": "Innovative Eyewear Launches Lucyd Armor Smart Safety Glasses on Lowes.com",
+     "source": "fiscal.ai"
+    }
+   ]
+  },
+  {
+   "symbol": "LSCC",
+   "bullish_voices": [
+    "The Compound and Friends"
+   ],
+   "bearish_voices": [],
+   "meets_bar": false,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3001,
+   "views": {
+    "The Compound and Friends": {
+     "sentiment": "bullish",
+     "stance": "mention_only",
+     "confidence": "low",
+     "date": "2026-12-22",
+     "show": "The Compound and Friends",
+     "speaker": "Michael Batnick",
+     "target": "",
+     "why": "Batnick says the market is paying up for growth at about 75x forward earnings, and investors have been handsomely rewarded."
+    }
+   },
+   "held": false,
+   "price": {
+    "last": 182.62,
+    "day_pct": -2.7,
+    "d5_pct": 7.1,
+    "m1_pct": 61.7,
+    "hi_1m": 190.72,
+    "lo_1m": 89.98,
+    "off_high_pct": -4.2,
+    "range_pos": 0.92,
+    "vol_ratio": 0.5
+   },
+   "news": [
+    {
+     "when": "Dec 21",
+     "headline": "Lattice Semiconductor Insider Executes Share Sale",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 21",
+     "headline": "Stifel Adjusts Price Target on Lattice Semiconductor to $210 From $175",
      "source": "fiscal.ai"
     }
    ]
@@ -2117,7 +2388,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 2494,
+   "sector_room_usd": 2504,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2132,17 +2403,61 @@
    },
    "held": false,
    "price": {
-    "last": 91.81,
-    "day_pct": 0.1,
-    "d5_pct": 1.4,
-    "m1_pct": -12.2,
+    "last": 94.09,
+    "day_pct": 2.6,
+    "d5_pct": 4.0,
+    "m1_pct": -10.0,
     "hi_1m": 108.8,
     "lo_1m": 87.85,
-    "off_high_pct": -15.6,
-    "range_pos": 0.19,
-    "vol_ratio": 0.0
+    "off_high_pct": -13.5,
+    "range_pos": 0.3,
+    "vol_ratio": 0.6
    },
    "news": []
+  },
+  {
+   "symbol": "MA",
+   "bullish_voices": [
+    "Joseph Carlson Show"
+   ],
+   "bearish_voices": [],
+   "meets_bar": false,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [],
+   "sector": "Financials",
+   "sector_room_usd": 2496,
+   "views": {
+    "Joseph Carlson Show": {
+     "sentiment": "bullish",
+     "stance": "mention_only",
+     "confidence": "medium",
+     "date": "2026-12-22",
+     "show": "Joseph Carlson Show",
+     "speaker": "Joseph Carlson",
+     "target": "",
+     "why": "He considers it a clean story with little debate, an incredibly strong company with only minor market-share risk from Pix and government transactions."
+    }
+   },
+   "held": false,
+   "price": {
+    "last": 673.09,
+    "day_pct": 0.5,
+    "d5_pct": 4.7,
+    "m1_pct": 6.0,
+    "hi_1m": 682.11,
+    "lo_1m": 632.8,
+    "off_high_pct": -1.3,
+    "range_pos": 0.82,
+    "vol_ratio": 0.2
+   },
+   "news": [
+    {
+     "when": "Dec 22",
+     "headline": "Mastercard SpendingPulse Reports 5.7% Growth in U.S. Holiday Retail Sales",
+     "source": "fiscal.ai"
+    }
+   ]
   },
   {
    "symbol": "MET",
@@ -2155,7 +2470,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2170,17 +2485,71 @@
    },
    "held": false,
    "price": {
-    "last": 90.36,
-    "day_pct": -0.1,
-    "d5_pct": 6.0,
-    "m1_pct": -5.6,
+    "last": 91.08,
+    "day_pct": 0.8,
+    "d5_pct": 5.9,
+    "m1_pct": -7.7,
     "hi_1m": 102.68,
     "lo_1m": 85.03,
-    "off_high_pct": -12.0,
-    "range_pos": 0.3,
-    "vol_ratio": 0.8
+    "off_high_pct": -11.3,
+    "range_pos": 0.34,
+    "vol_ratio": 0.3
    },
    "news": []
+  },
+  {
+   "symbol": "META",
+   "bullish_voices": [
+    "Joseph Carlson Show"
+   ],
+   "bearish_voices": [],
+   "meets_bar": false,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [],
+   "sector": "Communication",
+   "sector_room_usd": 1983,
+   "views": {
+    "Joseph Carlson Show": {
+     "sentiment": "bullish",
+     "stance": "mention_only",
+     "confidence": "medium",
+     "date": "2026-12-22",
+     "show": "Joseph Carlson Show",
+     "speaker": "Joseph Carlson",
+     "target": "",
+     "why": "He sees a clean story whose only real bear case is heavy CapEx spending."
+    }
+   },
+   "held": true,
+   "price": {
+    "last": 729.63,
+    "day_pct": -0.3,
+    "d5_pct": 7.7,
+    "m1_pct": 22.0,
+    "hi_1m": 736.69,
+    "lo_1m": 567.8,
+    "off_high_pct": -1.0,
+    "range_pos": 0.96,
+    "vol_ratio": 0.4
+   },
+   "news": [
+    {
+     "when": "Dec 23",
+     "headline": "UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 23",
+     "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 22",
+     "headline": "KeyBanc Adjusts Meta Platforms Price Target to $880",
+     "source": "fiscal.ai"
+    }
+   ]
   },
   {
    "symbol": "MLPI",
@@ -2193,7 +2562,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Masters in Business": {
      "sentiment": "bullish",
@@ -2208,15 +2577,15 @@
    },
    "held": false,
    "price": {
-    "last": 52.12,
-    "day_pct": -0.5,
-    "d5_pct": 4.8,
-    "m1_pct": 6.2,
+    "last": 52.52,
+    "day_pct": 0.2,
+    "d5_pct": 5.6,
+    "m1_pct": 7.0,
     "hi_1m": 52.78,
     "lo_1m": 48.49,
-    "off_high_pct": -1.2,
-    "range_pos": 0.85,
-    "vol_ratio": 0.1
+    "off_high_pct": -0.5,
+    "range_pos": 0.94,
+    "vol_ratio": 0.4
    },
    "news": []
   },
@@ -2231,7 +2600,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -2246,7 +2615,7 @@
    },
    "held": false,
    "price": {
-    "last": 248.52,
+    "last": 248.49,
     "day_pct": -0.3,
     "d5_pct": 12.5,
     "m1_pct": 17.3,
@@ -2254,7 +2623,7 @@
     "lo_1m": 208.81,
     "off_high_pct": -12.0,
     "range_pos": 0.54,
-    "vol_ratio": 0.0
+    "vol_ratio": 0.6
    },
    "news": [
     {
@@ -2270,6 +2639,44 @@
    ]
   },
   {
+   "symbol": "NFLX",
+   "bullish_voices": [
+    "Joseph Carlson Show"
+   ],
+   "bearish_voices": [],
+   "meets_bar": false,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [],
+   "sector": "Communication",
+   "sector_room_usd": 1983,
+   "views": {
+    "Joseph Carlson Show": {
+     "sentiment": "bullish",
+     "stance": "looks_attractive",
+     "confidence": "medium",
+     "date": "2026-12-22",
+     "show": "Joseph Carlson Show",
+     "speaker": "Joseph Carlson",
+     "target": "",
+     "why": "Despite rising YouTube competition, he believes demand for professionally produced content endures and Netflix will retain paying subscribers. At about a 17x P/E and 4.4% FCF yield it is the cheapest in roughly a decade."
+    }
+   },
+   "held": true,
+   "price": {
+    "last": 64.48,
+    "day_pct": 2.0,
+    "d5_pct": 8.2,
+    "m1_pct": 11.0,
+    "hi_1m": 64.91,
+    "lo_1m": 57.02,
+    "off_high_pct": -0.6,
+    "range_pos": 0.95,
+    "vol_ratio": 0.6
+   },
+   "news": []
+  },
+  {
    "symbol": "NUE",
    "bullish_voices": [
     "Micha Stocks"
@@ -2280,7 +2687,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2295,17 +2702,22 @@
    },
    "held": false,
    "price": {
-    "last": 272.96,
-    "day_pct": 1.3,
-    "d5_pct": 12.0,
-    "m1_pct": 9.9,
-    "hi_1m": 274.23,
+    "last": 273.41,
+    "day_pct": 1.5,
+    "d5_pct": 12.2,
+    "m1_pct": 10.1,
+    "hi_1m": 275.43,
     "lo_1m": 236.99,
-    "off_high_pct": -0.5,
-    "range_pos": 0.97,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.7,
+    "range_pos": 0.95,
+    "vol_ratio": 0.3
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Nucor Corporation Officer Files Form 144 for Proposed Stock Sale",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 22",
      "headline": "Nucor Corporation Insider Executes Stock Sale",
@@ -2324,7 +2736,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2339,17 +2751,22 @@
    },
    "held": false,
    "price": {
-    "last": 89.46,
-    "day_pct": 0.5,
-    "d5_pct": 2.1,
-    "m1_pct": 5.0,
+    "last": 89.27,
+    "day_pct": 0.2,
+    "d5_pct": 4.9,
+    "m1_pct": 2.2,
     "hi_1m": 95.99,
     "lo_1m": 83.3,
-    "off_high_pct": -6.8,
-    "range_pos": 0.49,
+    "off_high_pct": -7.0,
+    "range_pos": 0.47,
     "vol_ratio": 0.8
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Omnicom's Adobe Practice Publishes Article on AI in Insurance Marketing",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 22",
      "headline": "Omnicom Adobe Practice Releases Adobe MAX 2026 Event Wrap-Up Report",
@@ -2368,7 +2785,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2383,15 +2800,15 @@
    },
    "held": false,
    "price": {
-    "last": 116.9,
-    "day_pct": -1.0,
-    "d5_pct": 4.0,
-    "m1_pct": 2.7,
+    "last": 118.42,
+    "day_pct": 0.3,
+    "d5_pct": 5.3,
+    "m1_pct": 4.1,
     "hi_1m": 126.0,
     "lo_1m": 92.31,
-    "off_high_pct": -7.2,
-    "range_pos": 0.73,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.0,
+    "range_pos": 0.78,
+    "vol_ratio": 0.2
    },
    "news": [
     {
@@ -2422,7 +2839,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "The Compound and Friends": {
      "sentiment": "bullish",
@@ -2437,17 +2854,22 @@
    },
    "held": false,
    "price": {
-    "last": 491.46,
-    "day_pct": -0.3,
-    "d5_pct": 8.0,
-    "m1_pct": 39.0,
+    "last": 496.68,
+    "day_pct": 0.8,
+    "d5_pct": 9.1,
+    "m1_pct": 40.5,
     "hi_1m": 503.24,
     "lo_1m": 337.74,
-    "off_high_pct": -2.3,
-    "range_pos": 0.93,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.3,
+    "range_pos": 0.96,
+    "vol_ratio": 0.3
    },
    "news": [
+    {
+     "when": "Dec 23",
+     "headline": "Palo Alto Networks Announces Agreement to Acquire Terra Security",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 23",
      "headline": "Palo Alto Networks to Acquire Terra Security",
@@ -2471,7 +2893,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2486,15 +2908,15 @@
    },
    "held": false,
    "price": {
-    "last": 105.63,
-    "day_pct": 0.5,
-    "d5_pct": 2.5,
-    "m1_pct": 0.2,
+    "last": 106.17,
+    "day_pct": 1.0,
+    "d5_pct": 3.1,
+    "m1_pct": 0.7,
     "hi_1m": 115.4,
     "lo_1m": 101.32,
-    "off_high_pct": -8.5,
-    "range_pos": 0.31,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.0,
+    "range_pos": 0.34,
+    "vol_ratio": 0.4
    },
    "news": []
   },
@@ -2509,7 +2931,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2524,15 +2946,15 @@
    },
    "held": false,
    "price": {
-    "last": 204.79,
-    "day_pct": -0.5,
-    "d5_pct": 12.0,
-    "m1_pct": 28.5,
+    "last": 207.72,
+    "day_pct": 1.0,
+    "d5_pct": 13.6,
+    "m1_pct": 30.3,
     "hi_1m": 210.76,
     "lo_1m": 151.56,
-    "off_high_pct": -2.8,
-    "range_pos": 0.9,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.4,
+    "range_pos": 0.95,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -2563,7 +2985,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2578,15 +3000,15 @@
    },
    "held": false,
    "price": {
-    "last": 37.96,
-    "day_pct": 0.4,
-    "d5_pct": 5.3,
-    "m1_pct": 7.0,
-    "hi_1m": 37.84,
+    "last": 38.16,
+    "day_pct": 0.9,
+    "d5_pct": 5.8,
+    "m1_pct": 7.6,
+    "hi_1m": 38.27,
     "lo_1m": 34.72,
-    "off_high_pct": 0.3,
-    "range_pos": 1.04,
-    "vol_ratio": 0.1
+    "off_high_pct": -0.3,
+    "range_pos": 0.97,
+    "vol_ratio": 0.5
    },
    "news": []
   },
@@ -2601,7 +3023,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -2616,15 +3038,15 @@
    },
    "held": false,
    "price": {
-    "last": 46.55,
-    "day_pct": -0.6,
-    "d5_pct": 4.3,
-    "m1_pct": 36.7,
+    "last": 47.56,
+    "day_pct": 1.6,
+    "d5_pct": 6.6,
+    "m1_pct": 39.6,
     "hi_1m": 49.65,
     "lo_1m": 34.19,
-    "off_high_pct": -6.3,
-    "range_pos": 0.8,
-    "vol_ratio": 0.0
+    "off_high_pct": -4.2,
+    "range_pos": 0.86,
+    "vol_ratio": 0.8
    },
    "news": []
   },
@@ -2639,7 +3061,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "RealEstate",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -2654,15 +3076,15 @@
    },
    "held": false,
    "price": {
-    "last": 22.35,
-    "day_pct": 0.9,
-    "d5_pct": 3.0,
-    "m1_pct": 7.3,
+    "last": 22.32,
+    "day_pct": 0.7,
+    "d5_pct": 2.9,
+    "m1_pct": 7.2,
     "hi_1m": 22.43,
     "lo_1m": 20.64,
-    "off_high_pct": -0.3,
-    "range_pos": 0.96,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.4,
+    "range_pos": 0.94,
+    "vol_ratio": 0.5
    },
    "news": []
   },
@@ -2677,7 +3099,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2692,15 +3114,15 @@
    },
    "held": false,
    "price": {
-    "last": 48.88,
-    "day_pct": 0.4,
-    "d5_pct": 4.9,
-    "m1_pct": -3.4,
+    "last": 48.61,
+    "day_pct": -0.2,
+    "d5_pct": 4.3,
+    "m1_pct": -3.9,
     "hi_1m": 53.84,
     "lo_1m": 45.84,
-    "off_high_pct": -9.2,
-    "range_pos": 0.38,
-    "vol_ratio": 0.0
+    "off_high_pct": -9.7,
+    "range_pos": 0.35,
+    "vol_ratio": 0.4
    },
    "news": []
   },
@@ -2715,7 +3137,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2730,15 +3152,15 @@
    },
    "held": false,
    "price": {
-    "last": 37.52,
-    "day_pct": 0.3,
-    "d5_pct": 0.3,
-    "m1_pct": -5.3,
+    "last": 37.7,
+    "day_pct": 0.5,
+    "d5_pct": 1.2,
+    "m1_pct": -6.6,
     "hi_1m": 42.76,
     "lo_1m": 36.77,
-    "off_high_pct": -12.3,
-    "range_pos": 0.13,
-    "vol_ratio": 1.2
+    "off_high_pct": -11.8,
+    "range_pos": 0.16,
+    "vol_ratio": 0.2
    },
    "news": []
   },
@@ -2753,7 +3175,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2768,15 +3190,15 @@
    },
    "held": false,
    "price": {
-    "last": 139.06,
-    "day_pct": -1.2,
-    "d5_pct": 1.7,
-    "m1_pct": -0.9,
+    "last": 142.0,
+    "day_pct": 0.9,
+    "d5_pct": 3.9,
+    "m1_pct": 1.2,
     "hi_1m": 149.04,
     "lo_1m": 118.19,
-    "off_high_pct": -6.7,
-    "range_pos": 0.68,
-    "vol_ratio": 0.1
+    "off_high_pct": -4.7,
+    "range_pos": 0.77,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -2791,7 +3213,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "RealEstate",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -2806,17 +3228,23 @@
    },
    "held": false,
    "price": {
-    "last": 221.56,
-    "day_pct": 0.9,
-    "d5_pct": 0.7,
-    "m1_pct": -1.2,
+    "last": 222.15,
+    "day_pct": 0.3,
+    "d5_pct": 1.5,
+    "m1_pct": -2.2,
     "hi_1m": 236.27,
     "lo_1m": 216.1,
-    "off_high_pct": -6.2,
-    "range_pos": 0.27,
-    "vol_ratio": 0.6
+    "off_high_pct": -6.0,
+    "range_pos": 0.3,
+    "vol_ratio": 0.2
    },
-   "news": []
+   "news": [
+    {
+     "when": "Dec 23",
+     "headline": "SP Group A/S Continues Share Buy-back Programme",
+     "source": "fiscal.ai"
+    }
+   ]
   },
   {
    "symbol": "T",
@@ -2829,7 +3257,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Communication",
-   "sector_room_usd": 1972,
+   "sector_room_usd": 1983,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2844,15 +3272,15 @@
    },
    "held": false,
    "price": {
-    "last": 24.07,
-    "day_pct": 0.5,
-    "d5_pct": 7.5,
-    "m1_pct": 7.9,
-    "hi_1m": 24.1,
+    "last": 24.16,
+    "day_pct": 0.9,
+    "d5_pct": 7.9,
+    "m1_pct": 8.2,
+    "hi_1m": 24.27,
     "lo_1m": 21.77,
-    "off_high_pct": -0.1,
-    "range_pos": 0.99,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.5,
+    "range_pos": 0.96,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -2878,7 +3306,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2893,15 +3321,15 @@
    },
    "held": false,
    "price": {
-    "last": 72.16,
-    "day_pct": 0.6,
-    "d5_pct": 3.8,
-    "m1_pct": -3.1,
+    "last": 71.77,
+    "day_pct": 0.0,
+    "d5_pct": 2.6,
+    "m1_pct": -5.7,
     "hi_1m": 80.08,
     "lo_1m": 68.49,
-    "off_high_pct": -9.9,
-    "range_pos": 0.32,
-    "vol_ratio": 0.9
+    "off_high_pct": -10.4,
+    "range_pos": 0.28,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -2932,7 +3360,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Industrials",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2947,15 +3375,15 @@
    },
    "held": false,
    "price": {
-    "last": 105.41,
-    "day_pct": 0.4,
-    "d5_pct": 0.6,
-    "m1_pct": -3.1,
+    "last": 106.88,
+    "day_pct": 1.8,
+    "d5_pct": 2.0,
+    "m1_pct": -1.7,
     "hi_1m": 113.88,
     "lo_1m": 98.81,
-    "off_high_pct": -7.4,
-    "range_pos": 0.44,
-    "vol_ratio": 0.1
+    "off_high_pct": -6.1,
+    "range_pos": 0.54,
+    "vol_ratio": 0.7
    },
    "news": [
     {
@@ -2976,7 +3404,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -2991,15 +3419,15 @@
    },
    "held": false,
    "price": {
-    "last": 75.61,
-    "day_pct": 1.1,
-    "d5_pct": 7.5,
-    "m1_pct": -0.4,
+    "last": 76.51,
+    "day_pct": 1.2,
+    "d5_pct": 7.2,
+    "m1_pct": -2.8,
     "hi_1m": 83.46,
     "lo_1m": 69.42,
-    "off_high_pct": -9.4,
-    "range_pos": 0.44,
-    "vol_ratio": 0.7
+    "off_high_pct": -8.3,
+    "range_pos": 0.5,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -3014,7 +3442,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Chip Stock Investor": {
      "sentiment": "bullish",
@@ -3029,17 +3457,61 @@
    },
    "held": false,
    "price": {
-    "last": 178.76,
-    "day_pct": -1.6,
-    "d5_pct": -1.3,
-    "m1_pct": -4.0,
+    "last": 184.97,
+    "day_pct": 1.8,
+    "d5_pct": 2.1,
+    "m1_pct": -0.7,
     "hi_1m": 211.88,
     "lo_1m": 160.24,
-    "off_high_pct": -15.6,
-    "range_pos": 0.36,
-    "vol_ratio": 0.0
+    "off_high_pct": -12.7,
+    "range_pos": 0.48,
+    "vol_ratio": 0.3
    },
    "news": []
+  },
+  {
+   "symbol": "VSNT",
+   "bullish_voices": [
+    "The Compound and Friends"
+   ],
+   "bearish_voices": [],
+   "meets_bar": false,
+   "contested": false,
+   "strong_single": false,
+   "strong_voices": [],
+   "sector": "Unknown",
+   "sector_room_usd": 3001,
+   "views": {
+    "The Compound and Friends": {
+     "sentiment": "bullish",
+     "stance": "mention_only",
+     "confidence": "medium",
+     "date": "2026-12-22",
+     "show": "The Compound and Friends",
+     "speaker": "Josh Brown",
+     "target": "",
+     "why": "Josh notes Len Blavatnik is taking a controlling voting stake, bought from Brian Roberts, in the roughly $4B parent of CNBC. He sees this as the start of something, with real firepower behind the business; he did not buy the stock himself."
+    }
+   },
+   "held": false,
+   "price": {
+    "last": 40.96,
+    "day_pct": -1.3,
+    "d5_pct": 12.1,
+    "m1_pct": 20.3,
+    "hi_1m": 42.65,
+    "lo_1m": 34.24,
+    "off_high_pct": -4.0,
+    "range_pos": 0.8,
+    "vol_ratio": 1.1
+   },
+   "news": [
+    {
+     "when": "Dec 22",
+     "headline": "AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.",
+     "source": "fiscal.ai"
+    }
+   ]
   },
   {
    "symbol": "VST",
@@ -3052,7 +3524,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Utilities",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -3067,30 +3539,30 @@
    },
    "held": false,
    "price": {
-    "last": 148.34,
-    "day_pct": 0.0,
-    "d5_pct": 13.9,
-    "m1_pct": 19.8,
-    "hi_1m": 150.0,
+    "last": 149.14,
+    "day_pct": 0.6,
+    "d5_pct": 14.5,
+    "m1_pct": 20.5,
+    "hi_1m": 151.7,
     "lo_1m": 115.58,
-    "off_high_pct": -1.1,
-    "range_pos": 0.95,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.7,
+    "range_pos": 0.93,
+    "vol_ratio": 0.5
    },
    "news": [
     {
      "when": "Dec 23",
+     "headline": "KeyBanc Downgrades Vistra Corp. to Hold",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 23",
+     "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 23",
      "headline": "Wall Street Analysts Update Ratings and Price Targets for Vistra Corp.",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 21",
-     "headline": "Hydreight Technologies Launches VSDHOne Platform in Partnership with Victory Square Technologies",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 21",
-     "headline": "Vistra, Amazon, and X-energy Announce Advanced Nuclear Development Project",
      "source": "fiscal.ai"
     }
    ]
@@ -3108,7 +3580,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 2983,
+   "sector_room_usd": 3001,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bearish",
@@ -3133,15 +3605,15 @@
    },
    "held": false,
    "price": {
-    "last": 79.15,
-    "day_pct": -0.6,
-    "d5_pct": -0.3,
-    "m1_pct": -5.0,
+    "last": 79.31,
+    "day_pct": -0.4,
+    "d5_pct": -0.1,
+    "m1_pct": -4.8,
     "hi_1m": 89.61,
-    "lo_1m": 78.88,
-    "off_high_pct": -11.7,
-    "range_pos": 0.03,
-    "vol_ratio": 0.0
+    "lo_1m": 78.38,
+    "off_high_pct": -11.5,
+    "range_pos": 0.08,
+    "vol_ratio": 0.5
    },
    "news": [
     {
@@ -3162,7 +3634,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": -207,
+   "sector_room_usd": -234,
    "views": {
     "Micha Stocks": {
      "sentiment": "bearish",
@@ -3177,15 +3649,15 @@
    },
    "held": true,
    "price": {
-    "last": 439.53,
-    "day_pct": -1.0,
-    "d5_pct": 1.8,
-    "m1_pct": -4.4,
+    "last": 448.62,
+    "day_pct": 1.1,
+    "d5_pct": 3.9,
+    "m1_pct": -2.4,
     "hi_1m": 473.66,
     "lo_1m": 393.88,
-    "off_high_pct": -7.2,
-    "range_pos": 0.57,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.3,
+    "range_pos": 0.69,
+    "vol_ratio": 0.3
    },
    "news": []
   }
