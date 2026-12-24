@@ -1,0 +1,15 @@
+date: 2026-12-24
+tickets:
+  - id: 20261224-0935-01
+    action: sell
+    symbol: AAPL
+    shares: all
+    source: discretionary
+    reason: "Exit bar, time rule: held since Day 0 (about 14 trading days), down 3.8% (-$19) and 3.3% over the month, 4.7% below its high, with no new bullish call (only one older mention from The Compound and Friends) and no catalyst. It has gone nowhere while the market rose, so rotate the money into a name with fresh evidence (AMZN)."
+  - id: 20261224-0935-02
+    action: buy
+    symbol: AMZN
+    usd: 500
+    source: signal
+    reason: "Three independent voices in the last week: Joseph Carlson (Dec 22, AWS is picking up speed), Micha Stocks (Dec 21, broke its descending highs, building power for years ahead) and The Compound and Friends (Dec 18, AWS heading to $1T revenue and very profitable); Rosenblatt raised its price target Dec 23. All are mention-only, so a normal $500, not more. It is at its high, so I keep it small. Wrong if it falls about 8% from entry or AWS growth slows."
+    sanity: "About $275 after +8.8% in a month, near its high, so not cheap; priced for AWS growth. Worst case about a 15% pullback in a tech sell-off. It adds a consumer and cloud name outside the tech funds."

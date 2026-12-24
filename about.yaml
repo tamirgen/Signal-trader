@@ -19,3 +19,4 @@ AVGO:  {kind: Company, text: "Broadcom. Designs chips for networking and data ce
 TSLA:  {kind: Company, text: "Tesla. Makes electric cars and energy storage, and is developing self-driving software and robotaxis. A volatile stock."}
 GOOGL: {kind: Company, text: "Alphabet (Google). Owns Google Search, YouTube, Google Cloud and the Gemini AI models, plus a large stake in the AI company Anthropic."}
 UBER:  {kind: Company, text: "Uber. Ride-hailing and food delivery platform, partnering on self-driving rides. Profitable and generating strong free cash flow."}
+AMZN:  {kind: Company, text: "Amazon. Online retail and Prime, plus Amazon Web Services (AWS), the largest cloud-computing business, which earns most of the profit."}
