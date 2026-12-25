@@ -27416,5 +27416,869 @@
     "speakers": "Micha"
    }
   ]
+ },
+ {
+  "id": "table-four-2026-12-25-6e52",
+  "podcast": "Table Four",
+  "source": "Podcasts",
+  "date": "2026-12-25",
+  "title": "פרק 87: המשבר הפוליטי בבלגיה, בוסקאליס עוברת ללוקסמבורג, בדיקת דם לגילוי סרטן, תרבות ישראלית",
+  "url": "https://podcasters.spotify.com/pod/show/table49/episodes/87-e3uvav6",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798209441278,
+  "summary": "Gili Biman and Yehonatan Adiri open with signals. Apollo data shows the six largest hyperscalers spent heavily on AI infrastructure in 2026, accounting for about 65% of US real GDP growth. They also cover Sergey Brin's push to accelerate Google's AI effort, Figure's 400-robot learning facility, Argentina's disinflation alongside a recession, and escalating US–China critical-mineral export controls. Adiri is bearish on Belgium after its government fell over the budget, citing roughly 112% debt/GDP and sub-1% growth, but says he is 'long long long' the Netherlands over the long term despite Boskalis moving its board to Luxembourg over litigation risk. The episode also discusses the FDA-approved Grail Galleri multi-cancer blood test and its false-positive economics, and the strength of Israeli local content.",
+  "themes": [
+   {
+    "theme": "Hyperscaler AI capex as a GDP driver",
+    "market_impact": "About $600B of 2026 AI infrastructure spend from Amazon, Alphabet, Microsoft, Meta, Oracle and CoreWeave drove roughly 65% of US real GDP growth. This supports AI infrastructure and power demand but raises questions about returns."
+   },
+   {
+    "theme": "US–China critical minerals and export-control escalation",
+    "market_impact": "The US Export Controls Modernization Act and China's threatened 0.1% mineral-content rule risk supply-chain blockades in magnets, tungsten and rare earths. This is a risk for manufacturers and supportive of non-China mineral supply."
+   },
+   {
+    "theme": "European fiscal and political fragility",
+    "market_impact": "Belgium's government collapse, about 112% debt/GDP and growth under 1% signal fiscal stress. Dutch judicial activism and tax uncertainty are pushing corporate headquarters (Boskalis, Unilever) out of the Netherlands."
+   },
+   {
+    "theme": "Google/Alphabet AI urgency under Sergey Brin",
+    "market_impact": "Brin is reasserting control to speed up Gemini amid departures of top AI researchers. The hosts see it as a positive, if disruptive, reset for Alphabet's AI competitiveness."
+   },
+   {
+    "theme": "Multi-cancer early detection economics",
+    "market_impact": "Grail's Galleri test is FDA-approved but has low positive predictive value and misses many cancers. That limits public reimbursement, and the hosts see future value in targeting specific high-risk populations."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027-01-10",
+    "event": "Expiry of China's paused/deferred critical-mineral export restrictions",
+    "related_assets": "Rare earths, tungsten, magnets, global manufacturing supply chains"
+   },
+   {
+    "date": "2027",
+    "event": "PLA 'readiness year' for Taiwan unification",
+    "related_assets": "Taiwan, semiconductors, China risk"
+   },
+   {
+    "date": "2027",
+    "event": "Possible Belgian early elections with no agreed 2027 budget",
+    "related_assets": "Belgian sovereign debt, Eurozone"
+   },
+   {
+    "date": "2027",
+    "event": "Final year of Milei's term heading into Argentine elections amid official recession",
+    "related_assets": "Argentina"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Figure AI",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Figure's 400-robot fleet-learning loop with over-the-air updates is a breakthrough toward general-purpose robotics. Adiri sees Figure as the West's best chance to compete with China's Unitree.",
+    "quote": "בעיניי הסיכוי הגדול ביותר של המערבי להתחרות במרחב הזה, זו החברה הזו.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Hyperscaler AI infrastructure capex",
+    "sentiment": "neutral",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "2026",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "AMZN, GOOGL, MSFT, META, ORCL, CRWV",
+    "catalyst_date": "",
+    "reasoning": "Citing Apollo data, Adiri reports that Amazon, Alphabet, Microsoft, Meta, Oracle and CoreWeave spent about $600B on AI infrastructure in 2026. He says this was about 65% of US real GDP growth and will drive power demand.",
+    "quote": "השקעות האלה היו אחראיות ל65 אחוז מצמיחת התמג הריאלי של ארצות הברית",
+    "timestamp": ""
+   },
+   {
+    "asset": "Alphabet (Google) under Sergey Brin's AI push",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "GOOGL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Adiri backs Brin's push to centralize top AI engineers and speed up Gemini. He argues Google could otherwise lose its footing in search and video despite still-strong results.",
+    "quote": "אני בתים סרגיי, 100 ממאה בסיפור הזה",
+    "timestamp": ""
+   },
+   {
+    "asset": "Google Gemini",
+    "sentiment": "bearish",
+    "speaker": "Gili Biman",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "GOOGL",
+    "catalyst_date": "",
+    "reasoning": "Biman sees Gemini as lagging Anthropic's Claude and in need of a shake-up.",
+    "quote": "מספיק לראות את ההבדל בין קלוד לג'מיני. להבין שמישהו צריך בעיטה בתחת באזור של ג'מיני.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Nebius",
+    "sentiment": "neutral",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NBIS",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Israel's Accountant General signed a contract worth nearly 2.5B shekels with Nebius to build an Israeli supercomputer in Azerbaijan.",
+    "quote": "החשבת הכללית חתמה חוזה של כמעט 2 וחצי 1000000000 שקל להקמה נביוס שחקנית ענן היא זו שתייצר",
+    "timestamp": ""
+   },
+   {
+    "asset": "Argentina economy",
+    "sentiment": "mixed",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "through next election",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "ARGT",
+    "catalyst_date": "Argentine elections at end of Milei's term",
+    "reasoning": "Milei cut inflation from about 300% to roughly 30% and opened the country to energy investment. However, Argentina is in official recession, and he has not yet built the next growth stage, which risks his re-election.",
+    "quote": "אבל הוא לא מצליח עדיין לייצר את השלב הבא. ושם מנהיגים רדיקליים נופלים.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Critical minerals supply chain (China export controls)",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2027-01-10",
+    "reasoning": "China is threatening export controls on products with as little as 0.1% Chinese minerals, given its 70-90% control of magnets and tungsten. Adiri says China won't back down, so this is now a supply-chain blockade rather than a tariff war.",
+    "quote": "זה כבר לא מלחמת מכסים, זה כבר אירוע של חסימות הדדיות של תשתית שרשרת האספקה.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Belgium",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "high",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "EWK",
+    "catalyst_date": "Possible early elections / 2027 budget",
+    "reasoning": "Belgium has about 112% debt/GDP heading toward 120%, growth around 0.5%, and roughly 50% tax rates. Adiri also cites chronic government paralysis and says there is no way to close the deficit without growth.",
+    "quote": "אתה רב על איך סוגרים את הגרעון כשאתה לא צומח. אין, אין איך לצאת מכזה דבר.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Netherlands",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "EWN",
+    "catalyst_date": "",
+    "reasoning": "Adiri acknowledges current judicial activism, tax uncertainty and corporate HQ departures. He still expects the Netherlands to recover quickly given high productivity, top ports, Schiphol and deep Protestant work ethic.",
+    "quote": "אני לונג לונג לונג על הולנד בטווח הארוך.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Boskalis",
+    "sentiment": "neutral",
+    "speaker": "Gili Biman",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Boskalis is moving its board and management to Luxembourg to escape Dutch mass-litigation risk; Biman notes it is not a company in crisis. He adds that employees and taxable income stay in the Netherlands.",
+    "quote": "הבעיה היא לא הים. הבעיה היא עורכי הדין.",
+    "timestamp": ""
+   },
+   {
+    "asset": "ASML",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ASML",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Adiri calls ASML the most important chip-industry company after TSMC and says there is no AI without it. He notes its executives are warning about the Dutch business climate.",
+    "quote": "זאת החברה הכי חשובה בעולם השבבים חוץ מתי אס אמ סי אין שבבים אין איי איי בלי איי אס אמ אל",
+    "timestamp": ""
+   },
+   {
+    "asset": "Israel economy",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "EIS",
+    "catalyst_date": "",
+    "reasoning": "Adiri cites about 6% growth in 2026, or 4%+ excluding Nvidia-related accounting effects, a growing pie and a reasonable debt/GDP ratio. He contrasts this with Belgium.",
+    "quote": "עוד פעם, מחדד כמה ישראל במצב מדהים. צמיחה של 6 אחוז ב2026",
+    "timestamp": ""
+   },
+   {
+    "asset": "Poland",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "EPOL",
+    "catalyst_date": "",
+    "reasoning": "Adiri highlights rising GDP per capita, high foreign investment and a geopolitical dividend from US/NATO bases. He credits politics that are honest with voters.",
+    "quote": "ההזדמנות הכלכלית גבוהה, ההשקעות הזרות גבוהות. היא מקבלת דיבידנד גיאופוליטים מאמריקאים",
+    "timestamp": ""
+   },
+   {
+    "asset": "Grail (Galleri multi-cancer test)",
+    "sentiment": "mixed",
+    "speaker": "Gili Biman",
+    "confidence": "medium",
+    "horizon": "",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "GRAL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The FDA-approved $799 test impresses Biman technologically. But it found only 5 of 14 cancers and about 29% of its positive results were false, so he thinks it buys little peace of mind for healthy people.",
+    "quote": "אתה הרגע שילמת 4500 שקל על חצי אחוז ודאות יותר.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Grail / multi-cancer early detection",
+    "sentiment": "mixed",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "GRAL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Low positive predictive value makes public reimbursement hard to justify. The 'holy grail' would be identifying the subpopulations where the test has very high positive predictive value and few false negatives.",
+    "quote": "ההולי גרייל הגדול יהיה אם אתה תצליח לייצר בדיקה כזו כשהיא אתה יודע להגיד בדיוק באיזה קבוצות אוכלוסייה",
+    "timestamp": ""
+   },
+   {
+    "asset": "Isomorphic Labs",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Adiri sees AI-driven diagnostics and drug discovery, such as Alphabet's Isomorphic now led by Demis Hassabis, as where the big story lies.",
+    "quote": "לדעתי שם טמון הסיפור הגדול.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-25T05:00:00+00:00",
+  "retrieved_at": "2026-12-25T14:37:21+00:00",
+  "transcript_sha256": "3398372c7e549df97dc5927425ab2d4c2634df6d33e618955c171a554005872d",
+  "theme_ideas": [
+   {
+    "theme": "critical_minerals_copper",
+    "event": "US–China critical-mineral export controls are escalating: China is threatening rules covering products with as little as 0.1% Chinese mineral content, and a pause on its restrictions expires around Jan 10, 2027.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "China tightens rare earth, magnet and tungsten exports -> Western manufacturers scramble for non-China supply -> pricing power and policy support for non-China miners and processors",
+    "invalidation": "China extends the pause or a US–China deal removes the controls; rare earth prices fall after January 2027",
+    "picks": [
+     "REMX",
+     "MP"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "Hyperscalers spent about $600B on AI infrastructure in 2026, roughly 65% of US real GDP growth, which is driving electricity demand.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Massive hyperscaler capex -> data center build-out -> demand for power generation, cooling and grid equipment",
+    "invalidation": "Hyperscalers guide 2027 capex down on ROI concerns, or data center power demand forecasts are cut",
+    "picks": [
+     "GRID",
+     "VRT"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "Hyperscaler AI infrastructure spending of about $600B continues to fuel chip and equipment demand, with ASML described as indispensable to AI.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "AI capex boom -> sustained GPU, accelerator and lithography demand -> revenue growth for chipmakers and equipment makers",
+    "invalidation": "Capex cuts or a digestion phase announced by the major hyperscalers",
+    "picks": [
+     "SMH",
+     "ASML"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "defense_aerospace",
+    "event": "2027 is flagged as the PLA's 'readiness year' for Taiwan unification, which raises China–Taiwan tension risk.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Heightened Taiwan risk -> allied defense budget increases and munitions demand -> defense contractor orders",
+    "invalidation": "Clear US–China détente or a reduction in Pacific military posture",
+    "picks": [
+     "ITA",
+     "LMT"
+    ],
+    "speakers": "Gili Biman, Yehonatan Adiri"
+   }
+  ]
+ },
+ {
+  "id": "micha-stocks-2026-12-24-ae1e",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-24",
+  "title": "הראלי של סנטה התחיל. מייקל ברי קונה ברודקום בשבוע שהשבבים נפלו. מה הוא רואה? 👀",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/ep-e3uvoiv",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798209491666,
+  "summary": "Micha Stocks recaps the holiday-shortened Christmas week of 2026. Santa Claus rally day one finished green with the S&P 500 beating the Nasdaq, while semiconductors lagged on tighter China chip-export rules. Cadence and Synopsys fell after OpenAI reported designing a chip. Michael Burry reportedly opened a Broadcom position, and Micha sees AVGO's downtrend as over. Bitcoin rose after an Anthropic paper on AI cryptography defense, but Micha says the chart still shows a downtrend until about $54k is reclaimed. A hot PCE print implies more Fed hikes, home sales are at their lowest since 2022, and cybersecurity is flagged as a key 2027 theme.",
+  "themes": [
+   {
+    "theme": "Santa Claus rally and year-end window dressing",
+    "market_impact": "Indices green in a shortened week; the last week of the year is expected to be light on news, with positioning for 2027."
+   },
+   {
+    "theme": "US-China chip export restrictions and trade truce",
+    "market_impact": "Closing export loopholes weighed on semiconductors. The six-month truce extension pulled rare-earth stocks back after a run-up."
+   },
+   {
+    "theme": "AI disrupting chip-design software",
+    "market_impact": "OpenAI's chip-design claim pressured Cadence and Synopsys."
+   },
+   {
+    "theme": "Hot inflation and weak housing",
+    "market_impact": "Hotter-than-expected PCE implies continued Fed hikes; home sales at their lowest since 2022 trouble the market."
+   },
+   {
+    "theme": "Cybersecurity as a 2027 theme",
+    "market_impact": "Cyber ETFs are at all-time highs amid M&A and rising cyberattacks."
+   },
+   {
+    "theme": "Physical AI / robotics",
+    "market_impact": "FedEx and Figure robot deployments hint that 2027 could be the year of physical AI."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Last week of 2026",
+    "event": "Year-end window dressing; markets closed on Christmas and New Year's",
+    "related_assets": "US indices"
+   },
+   {
+    "date": "Next six months",
+    "event": "Durability of the extended US-China trade truce",
+    "related_assets": "Semiconductors, rare-earth miners (MP Materials, Critical Metals)"
+   },
+   {
+    "date": "2027",
+    "event": "Michael Burry's thesis that Broadcom will do very well in 2027",
+    "related_assets": "AVGO"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Broadcom",
+    "sentiment": "bullish",
+    "speaker": "Michael Burry",
+    "confidence": "high",
+    "horizon": "2027",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "2027",
+    "reasoning": "Burry reportedly opened a position, saying the company is cheaply priced and will succeed greatly in 2027.",
+    "quote": "והוא פותח פוזיציה בברודקום, AVGO, כולל החברה מתומחרת בזול והיא הולכת להצליח מאוד ב2027",
+    "timestamp": "05:43"
+   },
+   {
+    "asset": "Broadcom",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AVGO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Technically, the downtrend has ended and the stock is starting to move up, though he raises a possible pullback toward 369.",
+    "quote": "אין ספק שהמגמה יורדת הסתיימה והיא מתחילה לנוע כלפי מעלה",
+    "timestamp": "05:43"
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "",
+    "reasoning": "Despite the weekly rise on Anthropic's AI-cryptography paper, BTC at ~49,200 is in a broadening formation consolidating within a general downtrend. He wants it to reclaim ~54k before saying the direction has changed.",
+    "quote": "הוא עדיין כל מה שהוא עושה זה עושה קונסולידציה במסגרת מגמת ירידה כללית",
+    "timestamp": "10:55"
+   },
+   {
+    "asset": "Robinhood",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "HOOD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Among bitcoin-linked stocks, Robinhood has the clearest chart pattern for traders.",
+    "quote": "אני חושב שרובין הוד יש לה תבנית הרבה יותר ברורה למסחר למי שרוצה לסחור",
+    "timestamp": "10:55"
+   },
+   {
+    "asset": "Cybersecurity",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CIBR, HACK",
+    "catalyst_date": "",
+    "reasoning": "Rising cyberattacks, M&A such as Palo Alto buying another Israeli company, and cyber ETFs at all-time highs make it a key 2027 theme.",
+    "quote": "בקיצור סייבר סייבר סייבר, אין ספק שזו 1 התמות, גם זו המעניינת ל2027",
+    "timestamp": "12:52"
+   },
+   {
+    "asset": "Amazon",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "AMZN",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Led the mega-caps this week, breaking descending highs lines, though he is unsure whether 2027 will be Amazon's year.",
+    "quote": "מי שמובילה בירקרות ירקרקותא זו אמזון שפורצת את קווי השיאים היורדים",
+    "timestamp": "07:03"
+   },
+   {
+    "asset": "Cadence Design Systems",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CDNS",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Fell after OpenAI reportedly designed a more efficient chip, raising disruption and competition risk.",
+    "quote": "מה שאומר שאולי קיידנס וסינופסיס עומדות בפני דיסטראפשן או תחרות",
+    "timestamp": "10:05"
+   },
+   {
+    "asset": "Synopsys",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SNPS",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Fell after OpenAI reportedly designed a more efficient chip, raising disruption and competition risk.",
+    "quote": "מה שאומר שאולי קיידנס וסינופסיס עומדות בפני דיסטראפשן או תחרות",
+    "timestamp": "10:05"
+   },
+   {
+    "asset": "Semiconductors",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "SMH, SOXX",
+    "catalyst_date": "",
+    "reasoning": "Chips fell this week as the US House closed loopholes on chip exports to China, and US-China trade war risk looms into early 2027.",
+    "quote": "זה הוריד את השבבים השבוע",
+    "timestamp": "08:59"
+   },
+   {
+    "asset": "Rare-earth metal stocks",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "MP, CRML",
+    "catalyst_date": "Six-month US-China truce extension",
+    "reasoning": "MP Materials and Critical Metals rallied, then fell after Trump extended the trade truce by six months. Whether the truce survives is unclear.",
+    "quote": "במהלך השבוע או במהלך סוף השבוע בימים האחרונים של המסחר הם כבר ירדו",
+    "timestamp": "08:59"
+   },
+   {
+    "asset": "US inflation / Fed rates",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "PCE came in hotter than expected, implying the Fed will keep raising rates.",
+    "quote": "הוא הגיע חם מהצפוי, הוא אומר שהפד ימשיך לעלות ריבית",
+    "timestamp": "10:05"
+   },
+   {
+    "asset": "US housing market",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "XHB, ITB",
+    "catalyst_date": "",
+    "reasoning": "Home sales are at their lowest since 2022, which is troubling the market.",
+    "quote": "מכירות בתים בשפל, שפל שלא היה מאז 2022 וזה מטריד את השוק",
+    "timestamp": "10:05"
+   },
+   {
+    "asset": "SpaceX",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Catching both the booster and the ship makes spacecraft fully reusable, changing the space industry.",
+    "quote": "וזה משנה לחלוטין את המצב של להפוך חלליות למוצר",
+    "timestamp": "04:36"
+   },
+   {
+    "asset": "Physical AI / robotics",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "BOTZ",
+    "catalyst_date": "",
+    "reasoning": "FedEx and Figure robot deployments suggest robotics may be the next AI wave, though he sees little new efficiency or innovation yet.",
+    "quote": "יהיה מעניין מאוד לראות האם 2027 תהיה שנת הפיזיקה לאיי",
+    "timestamp": "02:46"
+   }
+  ],
+  "published_at": "2026-12-25T03:30:01+00:00",
+  "retrieved_at": "2026-12-25T14:38:11+00:00",
+  "transcript_sha256": "02a8ff5beeae72fd8a46495f0bd865a98b1efd7ffd862d5ba681e81aa9019b2c",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "Cyberattacks are rising, AI-enabled hacking threats are growing, and sector M&A continues (Palo Alto buying another Israeli firm), with cyber ETFs at all-time highs going into 2027.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "More frequent and AI-enabled attacks -> enterprises and governments lift security budgets -> consolidation and revenue growth for leading cyber platforms",
+    "invalidation": "Cyber ETFs break down from highs on budget cuts, slowing ARR growth or M&A digestion problems at Palo Alto.",
+    "picks": [
+     "CIBR",
+     "PANW"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "banks_rates_up",
+    "event": "A hotter-than-expected PCE inflation print implies the Fed will keep raising rates.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Hot PCE -> more Fed hikes and higher-for-longer rates -> wider net interest margins for large banks",
+    "invalidation": "Inflation cools quickly and the Fed signals cuts, or rising rates trigger credit deterioration and loan losses.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "rates_down_housing",
+    "event": "Home sales are at their lowest since 2022 while hot PCE points to further Fed hikes.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Hot inflation -> more Fed hikes and higher mortgage rates -> weaker home sales, pressure on homebuilders and long bonds",
+    "invalidation": "Inflation data softens, mortgage rates fall and home sales rebound.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "The US House closed loopholes on chip exports to China, and US-China trade-war risk looms into early 2027.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Tighter export rules -> lost China revenue for US chipmakers and equipment vendors -> sector underperformance",
+    "invalidation": "Export rules are watered down or the extended trade truce holds, and semis quickly recover their losses.",
+    "picks": [],
+    "speakers": "Micha"
+   }
+  ]
+ },
+ {
+  "id": "masters-in-business-2026-12-25-73f6",
+  "podcast": "Masters in Business",
+  "source": "Masters in Business",
+  "date": "2026-12-25",
+  "title": "Compounding and the Long Game: Masters in Business with Charles Ellis",
+  "url": "https://omny.fm/shows/masters-in-business/compounding-and-the-long-game-masters-in-business-with-charles-ellis",
+  "transcript_source": "feed transcript",
+  "savedAt": 1798209512156,
+  "summary": "Barry Ritholtz interviews Charles Ellis about his career, behavioral finance, and his books Rethinking Investing and Great American Investments. Ellis argues that roughly 90% of active mutual funds trail their benchmarks over 20 years, so low-cost index funds are the right choice for nearly all investors. He says long-horizon investors should hold close to 100% equities and largely skip bonds, because home equity, Social Security and future earnings already act as stable assets. He also notes that the excess return from alternatives (private equity, hedge funds, venture capital) has shrunk from about 200-250bp to about 50bp, and he praises public investments like NIH, the interstate highways and the GI Bill.",
+  "themes": [
+   {
+    "theme": "Indexing over active management",
+    "market_impact": "Continued fee compression and flows from active to passive low-cost index funds; Ellis says ~90% of active funds trail benchmarks over 20 years."
+   },
+   {
+    "theme": "Long-horizon equity allocation",
+    "market_impact": "Argues young and middle-aged savers should be near 100% equities, reducing the role of bonds outside short-horizon needs."
+   },
+   {
+    "theme": "Diminishing returns in alternatives",
+    "market_impact": "Excess returns from private equity, hedge funds and VC have compressed to ~50bp while adding illiquidity, fees and manager risk."
+   },
+   {
+    "theme": "Behavioral overconfidence",
+    "market_impact": "Investor overconfidence and performance chasing sustain demand for high-fee active products despite underperformance."
+   },
+   {
+    "theme": "Public investment in basic research",
+    "market_impact": "Ellis warns cuts to research funding (NIH etc.) harm long-run US innovation and growth."
+   }
+  ],
+  "catalysts": [],
+  "mentions": [
+   {
+    "asset": "Low-cost broad-market index funds",
+    "sentiment": "bullish",
+    "speaker": "Charles Ellis",
+    "confidence": "high",
+    "horizon": "long (30-60 years)",
+    "claim_type": "opinion",
+    "stance": "recommends_buy",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "VTI, VOO, SPY",
+    "catalyst_date": "",
+    "reasoning": "Index funds deliver the market return for about 5bp, while most active managers trail benchmarks after fees and winners don't persist.",
+    "quote": "What kind of common stocks? Index funds, low cost, guaranteed results. Leave it alone.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Actively managed mutual funds",
+    "sentiment": "bearish",
+    "speaker": "Charles Ellis",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "recommends_sell",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Roughly 90% of active funds fall short of their chosen benchmark over 20 years. Fees of 50+bp relative to underperformance amount to an 'infinitely large' fee.",
+    "quote": "Roughly 90% of actively managed mutual funds over a course of 20 years will fall short of their chosen bogey.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Equities (common stocks) for long-horizon investors",
+    "sentiment": "bullish",
+    "speaker": "Charles Ellis",
+    "confidence": "high",
+    "horizon": "long (50+ years)",
+    "claim_type": "opinion",
+    "stance": "recommends_buy",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "With decades until the money is spent, compounding of higher equity returns dominates and short-term volatility is irrelevant.",
+    "quote": "It doesn't make any sense to do anything except common stocks if you're going to be investing for that long a time period.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Bonds for long-horizon household portfolios",
+    "sentiment": "bearish",
+    "speaker": "Charles Ellis",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Home equity, Social Security and future earnings already serve as stable assets, so bonds only make sense for money needed within about five years.",
+    "quote": "But why would you own bonds when you're not going to be drawing on them for 30, 40, 50, 60 years?",
+    "timestamp": ""
+   },
+   {
+    "asset": "Alternative investments (private equity, hedge funds, venture capital)",
+    "sentiment": "bearish",
+    "speaker": "Charles Ellis",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Excess return has fallen from about 200-250bp to about 50bp, while investors give up liquidity and take manager-selection risk. Only the very best selectors still add value.",
+    "quote": "The amount of incremental return you could look forward to has gone from maybe 200, 250 basis points down to maybe 50 basis points.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-25T10:00:00+00:00",
+  "retrieved_at": "2026-12-25T14:38:32+00:00",
+  "transcript_sha256": "7574b1edc363334237d6447a859b64867974bcf00fd744c64008bd5b88dc26b1",
+  "theme_ideas": []
  }
 ]
