@@ -28280,5 +28280,271 @@
   "retrieved_at": "2026-12-25T14:38:32+00:00",
   "transcript_sha256": "7574b1edc363334237d6447a859b64867974bcf00fd744c64008bd5b88dc26b1",
   "theme_ideas": []
+ },
+ {
+  "id": "micha-stocks-2026-12-25-6750",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-25",
+  "title": "⚠️ הכסף הגדול כבר עבר למקום אחר - 1,400 תעודות סל נולדו השנה. מה שמגיע ב-2027 עוד יותר מפתיע",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/--1-400---------2027-e3ut93t",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798308086322,
+  "summary": "Micha reviews the 2026 US ETF boom: $2.16 trillion of inflows, a 44% jump over 2025's record, and about 1,400 new ETFs launched. He says cost-driven flows pushed Vanguard's VOO past SPY. He advocates an 85/15 or 60/40 split, with a broad, low-cost core like the S&P 500 plus a small speculative 'spicy' sleeve. He warns that triple-leveraged ETFs like SOXL are trading tools rather than long-term holdings, noting that over the past six months SOXX fell 32% while SOXL fell 85%. Looking to 2027, he expects ETFs on prediction markets (around May), sports teams, private companies and real assets, and predicts the shift to ETFs will keep growing even as it distorts the market.",
+  "themes": [
+   {
+    "theme": "Record ETF inflows and the shift from traditional money managers to low-cost index ETFs",
+    "market_impact": "Continued flows into low-fee S&P 500/Nasdaq ETFs; fee pressure on traditional asset managers and family offices; possible distortion of stock demand."
+   },
+   {
+    "theme": "Core-plus-satellite portfolio construction (85/15, 60/40)",
+    "market_impact": "Most capital goes to broad index ETFs, with a minority in thematic, active and leveraged ETFs."
+   },
+   {
+    "theme": "Leveraged ETF trading volume and decay risk",
+    "market_impact": "Huge trading volume in leveraged products like SOXL without lasting asset retention; heavy losses for long-term holders."
+   },
+   {
+    "theme": "New ETF wrappers in 2027: prediction markets, sports teams, private companies, real assets",
+    "market_impact": "Broadens retail access to new asset classes but adds risk."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "~May 2027",
+    "event": "Expected launch of prediction-market ETFs (timing delayed and uncertain)",
+    "related_assets": "Prediction-market ETFs"
+   },
+   {
+    "date": "2027",
+    "event": "Filed and expected ETFs for sports teams, private companies and real assets",
+    "related_assets": "Sports franchise ETFs, private company ETFs, real-asset ETFs"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Vanguard S&P 500 ETF (VOO)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "VOO",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Its very low fees let investors capture S&P 500 returns cheaply, and it overtook SPY on inflows as investors chased fee savings.",
+    "quote": "וו אנד צ'יל אומר תקנו אס אנד פי 500. ותרגעו",
+    "timestamp": "3:01"
+   },
+   {
+    "asset": "SPDR S&P 500 ETF (SPY)",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SPY",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "SPY lost its top spot to VOO as investors moved money to lower annual fees.",
+    "quote": "ואנשים העבירו בצורה אבסורדית מספייל לוו.",
+    "timestamp": "3:01"
+   },
+   {
+    "asset": "Broad index core holdings (S&P 500 / Nasdaq)",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "VOO,SPY,QQQ",
+    "catalyst_date": "",
+    "reasoning": "He believes the core of a portfolio should be long-term, broad, less volatile ETFs, with only a small speculative sleeve.",
+    "quote": "הבסיס הליבה צריך להיות השקעות ארוכות טווח",
+    "timestamp": "6:43"
+   },
+   {
+    "asset": "Direxion Daily Semiconductor Bull 3X (SOXL)",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "high",
+    "horizon": "long-term holding",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SOXL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "As a 3x leveraged product it suffers severe decay: SOXL fell 85% over six months while SOXX fell 32%. It is only a short-term trading tool and should not be held long term.",
+    "quote": "סוקסל זו תעודה למסחר.",
+    "timestamp": "10:54"
+   },
+   {
+    "asset": "iShares Semiconductor ETF (SOXX)",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "SOXX",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Cited as SOXL's underlying base, which fell 32% over the last six months.",
+    "quote": "סוקס ירד ב32%, סוקסל ירד ב85%.",
+    "timestamp": "10:54"
+   },
+   {
+    "asset": "Leveraged ETFs (long-term holding)",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Money flows in and out of leveraged ETFs, partly at a loss. They are meant as a 'spice' for trading, not a place to keep capital.",
+    "quote": "נכנס כסף יוצא כסף, נכנס כסף יוצא כסף ולא משאירים שם כסף.",
+    "timestamp": "10:54"
+   },
+   {
+    "asset": "DRAM memory ETF",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "DRAM",
+    "catalyst_date": "",
+    "reasoning": "He cites it as the fastest-growing ETF since its April launch: $10,000 reached $26,600 at its peak before correcting with chips. It shows how the right theme attracts money.",
+    "quote": "10000 דולר הפכו בפיק שלה ל 26600 מאז זה כמובן ירד ותיקן",
+    "timestamp": "7:58"
+   },
+   {
+    "asset": "Income ETFs (JEPQ, JEPI)",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "JEPQ,JEPI",
+    "catalyst_date": "",
+    "reasoning": "Wealthier investors moved into income-producing ETFs, which showed inflows. He says income matters mainly for large accounts.",
+    "quote": "GEPQ, GEPI, הראו אינפלו.",
+    "timestamp": "7:58"
+   },
+   {
+    "asset": "ETF industry / ETF adoption",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "high",
+    "horizon": "2027 and beyond",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2027",
+    "reasoning": "Record inflows and new product types (prediction markets, sports teams, private companies, real assets) will keep driving money into ETFs, though this distorts stock demand.",
+    "quote": "והתנועה לכיוון תעודות סל רק תלך ותגבר.",
+    "timestamp": "17:11"
+   },
+   {
+    "asset": "Traditional asset managers / financial advisers",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Cheap ETFs make high-fee active managers and family offices less necessary, so money is leaving them.",
+    "quote": "הכסף יוצא מאותם אנשים ועובר לתעודת הסל וזה מטריף אותם",
+    "timestamp": "1:41"
+   },
+   {
+    "asset": "Prediction-market ETFs",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "~May 2027",
+    "reasoning": "He expects ETFs to let investors trade prediction markets instead of using Kalshi or Polymarket accounts, but the structure and timing are unclear.",
+    "quote": "כרגע התאריך הוא סביב מאי",
+    "timestamp": "13:22"
+   },
+   {
+    "asset": "Sports team, private company and real-asset ETFs",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "2027",
+    "reasoning": "New ETFs should open access to NBA teams, pre-IPO private companies and real assets like the Empire State Building. He calls this interesting but risky, and their structures are unclear.",
+    "quote": "לא בטוח שנרצה, אבל נוכל להשקיע.",
+    "timestamp": "14:44"
+   }
+  ],
+  "published_at": "2026-12-26T03:30:00+00:00",
+  "retrieved_at": "2026-12-26T18:01:26+00:00",
+  "transcript_sha256": "2c7520343cc6e7bd6cfcbce2d4f38cd0c577c935dbc8ba82623771056d716533",
+  "theme_ideas": [
+   {
+    "theme": "broad_us_equities",
+    "event": "Record ETF inflows ($2.16T in 2026, up 44% on 2025) are flowing mainly into low-cost broad index funds, and the shift is expected to keep growing in 2027.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Ongoing shift from active managers to cheap index ETFs -> steady price-insensitive buying of large index constituents -> structural support for broad US equity indices",
+    "invalidation": "ETF inflows slow sharply or turn to net outflows in 2027, or a risk-off move overwhelms passive buying (e.g., the continued slide in semiconductors spreads to the broad market).",
+    "picks": [
+     "QQQ",
+     "IWM"
+    ],
+    "speakers": "Micha"
+   }
+  ]
  }
 ]
