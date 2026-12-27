@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27 13:03 ET",
+ "generated": "2026-12-27 13:27 ET",
  "sources": [
   {
    "name": "All-In",
@@ -89,7 +89,7 @@
    "date": "2026-12-26",
    "link": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/2027-5-e3v3pil",
    "transcript_source": "Deepgram speech-to-text (he)",
-   "transcript_chars": 9847,
+   "transcript_chars": 9834,
    "status": "error: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request"
   }
  ],
