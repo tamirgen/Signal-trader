@@ -65,3 +65,6 @@ Owner: hold more tech if signals are really good, diversify as a rule of thumb, 
 
 ## 2026-12-28: transcript reading stays on Opus (Sonnet tested and not adopted)
 Owner: keep everything on Opus; a couple of euros is not worth missing anything. Test (model_compare.py, 5 episodes, 33 shared tickers): Sonnet had the same sentiment on 31, the same stance on 27, the same confidence on 22 (always lower), and missed 7 tickers Opus found (mostly low-confidence mentions). It read MELI as "hold" where Opus read "bought", which decides a strong-single-source flag. The per-source `model:` option in sources.yaml stays, but every source uses Opus. Small sample.
+
+## 2026-12-28: MELI bought at the full $500 on the owner's call
+One voice only (Table Four + The Angry Bull share a host), so it is below the usual 2-voice bar; the owner chose the full $500 over the $250 starter. Within the code limits and the $500 normal size. Sonnet read the same call as 'hold', Opus as 'bought'.
