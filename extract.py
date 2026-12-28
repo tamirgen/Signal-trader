@@ -70,14 +70,14 @@ These signals drive automated paper trades, so precision matters more than cover
 - One mention per distinct view; merge repetitions of the same view."""
 
 
-def extract(podcast: str, title: str, date: str, description: str, transcript: str, client=None) -> dict:
+def extract(podcast: str, title: str, date: str, description: str, transcript: str, client=None, model: str | None = None) -> dict:
     """Returns {"summary", "themes", "catalysts", "mentions"} as plain dicts. Raises on refusal/failure."""
     import anthropic
     client = client or anthropic.Anthropic()
     user = (f"Podcast/source: {podcast}\nEpisode title: {title}\nDate: {date}\n"
             f"Episode description: {description or '(none)'}\n\n<transcript>\n{transcript}\n</transcript>")
     resp = client.beta.messages.parse(
-        model=os.environ.get("SIGNAL_MODEL", MODEL),
+        model=os.environ.get("SIGNAL_MODEL") or model or MODEL,
         max_tokens=16000,
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",                      # if the model declines, the API retries on a fallback model

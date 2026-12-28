@@ -305,7 +305,7 @@ def run(dry: bool) -> dict:
         log["errors"].append("ANTHROPIC_API_KEY is not set: new episodes were found but not processed.")
         dry = True
 
-    cur_min = {"chars": st.get("min_transcript_chars", 0)}      # a source may set its own (short daily shows)
+    cur_min = {"chars": st.get("min_transcript_chars", 0), "model": st.get("model")}      # a source may set its own (short daily shows)
 
     def process(podcast, source, item, get_text, s_state):
         date = item["published"].astimezone(TZ_ET).date().isoformat()
@@ -331,7 +331,7 @@ def run(dry: bool) -> dict:
                 ep["status"] = "found (dry run, not extracted)"
                 return ep
             from extract import extract
-            data = extract(podcast, item["title"], date, item.get("description", ""), text)
+            data = extract(podcast, item["title"], date, item.get("description", ""), text, model=cur_min["model"])
             e = build_episode(podcast, source, date, item["title"], item.get("link"), how, data)
             e.update(provenance(item, text))
             e["id"] = episode_id(podcast, date, item["guid"])
@@ -348,6 +348,7 @@ def run(dry: bool) -> dict:
 
     for src in cfg["sources"]:
         cur_min["chars"] = src.get("min_transcript_chars", st.get("min_transcript_chars", 0))
+        cur_min["model"] = src.get("model", st.get("model"))
         s_state = state.setdefault(src["name"], {})
         entry = {"name": src["name"], "type": src["type"]}
         try:

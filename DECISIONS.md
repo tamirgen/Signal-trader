@@ -62,3 +62,6 @@ Owner asked to replace our trade reason (in the opened position) with a short pl
 
 ## 2026-12-19 (later): sector cap made a soft guideline
 Owner: hold more tech if signals are really good, diversify as a rule of thumb, never at the cost of profit. Change: `max_sector_pct` raised to a 60% hard backstop (ceiling 0.60); new `sector_guideline_pct: 0.30` is only flagged in the briefing. Cash floor and no-extra-broad-tech-fund remain manager guidance. Risk: concentration; accepted by owner for a paper test.
+
+## 2026-12-28: transcript reading moves to Sonnet, except the Hebrew shows
+Why: the Anthropic credit ran out and Opus is the dearest model. Test (model_compare.py, 5 episodes, 33 shared tickers): same sentiment on 31, same stance on 27, same confidence on 22, Sonnet always lower on confidence and it found fewer low-value tickers (Opus-only 7, Sonnet-only 2). Hebrew shows (Table Four, The Angry Bull, Micha Stocks) stay on Opus because they drive strong-single-source flags (for example MELI "bought" on Opus, "hold" on Sonnet). `settings.model` and a per-source `model` in sources.yaml. Small sample; re-check after two weeks. Owner approved the switch.
