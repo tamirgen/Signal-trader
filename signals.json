@@ -28546,5 +28546,421 @@
     "speakers": "Micha"
    }
   ]
+ },
+ {
+  "id": "micha-stocks-2026-12-26-b1d1",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-26",
+  "title": "⏰ הכנה ל 2027: 5 דברים לעשות לפני סוף השנה",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/2027-5-e3v3pil",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798468688949,
+  "summary": "Micha Stocks lays out a five-item year-end checklist before 2027: review your best and worst trades of the year (optionally with AI tools), audit the portfolio and put stops on unwanted 'legacy junk' positions, and use Israeli tax-loss offsetting before year end. He also suggests rebalancing between ETFs and individual stocks, and securing accounts with strong passwords and two-factor authentication. He says he gradually raised his own allocation to S&P 500 and Nasdaq index ETFs this year so part of his portfolio is passive. He also notes that volatility is expected in 2027. There are no specific stock calls; the content is mostly educational and procedural.",
+  "themes": [
+   {
+    "theme": "Year-end tax-loss harvesting / Israeli tax offset",
+    "market_impact": "Possible year-end selling pressure in losing positions, with quick repurchases since Israel lacks a US-style wash-sale restriction."
+   },
+   {
+    "theme": "Shift toward passive index ETFs",
+    "market_impact": "Supports inflows into broad S&P 500 and Nasdaq index ETFs as retail investors allocate a calmer core portfolio."
+   },
+   {
+    "theme": "Rising cyber threats to brokerage accounts",
+    "market_impact": "Operational risk for retail traders; no direct asset view."
+   },
+   {
+    "theme": "Expected volatility in 2027",
+    "market_impact": "Speaker anticipates a more volatile market environment next year."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027-01-01",
+    "event": "US market holiday (no trading) — final deadline window for year-end portfolio and tax actions before",
+    "related_assets": "US equities"
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Year-end deadline for Israeli tax-loss offsetting (check the cutoff date with your broker)",
+    "related_assets": "Individual stocks held by Israeli investors"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "S&P 500 and Nasdaq index ETFs",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "bought",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY, VOO, QQQ",
+    "catalyst_date": "",
+    "reasoning": "He gradually increased his ETF allocation during the year to keep a passive, low-maintenance core. This lets him use wider stops and trade only part of his capital, which he finds less stressful.",
+    "quote": "הגדלתי את הנתח שיש לי לתעודת סל",
+    "timestamp": "8:34"
+   },
+   {
+    "asset": "US equity market volatility in 2027",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He mentions in passing, while promoting his community, that volatility is expected in 2027.",
+    "quote": "בעיקר לאור כל ה נקרא לזה התנודתיות שצפויה",
+    "timestamp": "7:54"
+   }
+  ],
+  "published_at": "2026-12-27T03:30:00+00:00",
+  "retrieved_at": "2026-12-28T14:38:08+00:00",
+  "transcript_sha256": "1e058a9b0c8cd66c213ca478468ad2e6f94d8579e0e1ab4cfa8a5b2510c27930",
+  "theme_ideas": []
+ },
+ {
+  "id": "micha-stocks-2026-12-27-d393",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-27",
+  "title": "⚠️ בלי 5 הכללים האלה, 2027 תיראה לכם בדיוק כמו 2026",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/5----2027-----2026-e3v3qe1",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798468712775,
+  "summary": "Micha Stocks lays out five process rules for trading in 2027. They are a watchlist capped at 50 non-overlapping stocks, filtering stocks by personal risk tolerance (ATR/volatility), written trading rules checked with AI, defined entries and exits with stop losses (not buying 'cheap' stocks in downtrends), and a weekly routine. He uses CrowdStrike vs Palo Alto to show that correlated names waste watchlist slots, and Visa vs Cipher to contrast low and high volatility. He cites Rubrik as an example of a clean 150-day moving average setup. The content is educational, with no explicit buy or sell calls.",
+  "themes": [
+   {
+    "theme": "Watchlist discipline: limit to 50 stocks and avoid highly correlated names (e.g., multiple cyber or neocloud stocks)",
+    "market_impact": "Process-focused; no direct market impact"
+   },
+   {
+    "theme": "Risk tolerance and volatility (ATR) as a stock-selection filter",
+    "market_impact": "Favors lower-volatility names for risk-averse traders; high-beta names like crypto miners carry larger swings both ways"
+   },
+   {
+    "theme": "Trend-following: buy stocks in uptrends (e.g., above the 150-day MA), not 'cheap' stocks in downtrends; retail traders don't need to 'build positions'",
+    "market_impact": "Behavioral guidance; no direct market impact"
+   }
+  ],
+  "catalysts": [],
+  "mentions": [
+   {
+    "asset": "CrowdStrike",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "past year",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CRWD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He used it as an example that CrowdStrike and Palo Alto move almost identically, so holding both on a watchlist wastes a slot. He cited a roughly 117% gain over the year.",
+    "quote": "שהן בעצם נעות אותו דבר. זאת אומרת שלהחזיק את שתיהן ברשימת המעקב בגדול זה בזבוז שורה",
+    "timestamp": "3:14"
+   },
+   {
+    "asset": "Palo Alto Networks",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "past year",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "PANW",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He said it moves in line with CrowdStrike and noted it returned about 167% versus CrowdStrike's 117%. It served as an example of redundant watchlist names.",
+    "quote": "מי שקנה את פאלו אלטו היה עושה 167",
+    "timestamp": "3:14"
+   },
+   {
+    "asset": "Visa",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2026 YTD",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "V",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He presented it as a low-volatility example: up 27% YTD in 2026, about double the indices, with an average daily move of about 1.72%. He also noted it could still fall in 2027.",
+    "quote": "ויזה בשנת 2026 ... עלתה ב27%",
+    "timestamp": "6:19"
+   },
+   {
+    "asset": "Cipher Mining",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "CIFR",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He used it as a high-volatility example: about 12% average daily moves and down 54% in 2026. He said it could still rise 200% in 2027 and some traders may see a trend change, but it may not suit everyone's risk tolerance.",
+    "quote": "זה שאני מראה צייפר לא אומר שהיא ב2027 לא יכולה לעלות במאתיים אחוז",
+    "timestamp": "6:19"
+   },
+   {
+    "asset": "Rubrik",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "recent weeks",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "RBRK",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He cited it as a clear setup that held above its 150-day moving average, touched it, and rallied from 98 to 142. He used it to illustrate the value of defined trading rules.",
+    "quote": "הייתה מעל ממוצע 150, נגעה בממוצע ועלתה מ98 ל142",
+    "timestamp": "8:57"
+   }
+  ],
+  "published_at": "2026-12-28T03:30:00+00:00",
+  "retrieved_at": "2026-12-28T14:38:32+00:00",
+  "transcript_sha256": "7f83924436732755df91f9e0085db514fed036f63f3aed07345cca8940e5e01d",
+  "theme_ideas": []
+ },
+ {
+  "id": "patrick-boyle-2026-12-28-167f",
+  "podcast": "Patrick Boyle",
+  "source": "Podcasts",
+  "date": "2026-12-28",
+  "title": "Everything Is a Slot Machine Now",
+  "url": "https://podcasters.spotify.com/pod/show/patrickboyle/episodes/Everything-Is-a-Slot-Machine-Now-e3v6a1o",
+  "transcript_source": "feed transcript",
+  "savedAt": 1798468744647,
+  "summary": "Patrick Boyle examines the 'gamblification' of consumer products and finance, from card-ripping apps, loot boxes and Labubu blind boxes to Robinhood's gamified trading, leveraged ETFs, sports betting and prediction markets like Kalshi and Polymarket. He cites research showing that sports betting money comes mostly out of investment accounts (about $0.99 less net investing per $1 deposited), that low-financial-literacy investors trade and use leverage far more, and that most Polymarket users lose money. He is skeptical of Robinhood letting AI bots trade unsupervised, citing studies where LLMs took excessive risk. He contrasts all this with long-run stock investing and UK Premium Bonds, a lottery-style savings product where the saver cannot lose principal.",
+  "themes": [
+   {
+    "theme": "Gamification of retail investing and trading apps",
+    "market_impact": "Heavier trading volumes and poorer returns for retail users; regulatory and reputational risk for brokers like Robinhood."
+   },
+   {
+    "theme": "Sports betting crowding out investing",
+    "market_impact": "Research suggests each dollar deposited into sportsbooks reduces net brokerage inflows by about $0.99, plus weaker household credit outcomes in legalized states."
+   },
+   {
+    "theme": "Prediction markets as disguised sports betting",
+    "market_impact": "Zero-sum transfers minus fees; growing legal and lobbying pushback from casinos and the American Gaming Association against CFTC-regulated sports contracts."
+   },
+   {
+    "theme": "Proliferation of leveraged and complex ETFs",
+    "market_impact": "About $100bn in leveraged ETFs with hedge-fund-like fees, increasingly held by inexperienced retail investors."
+   },
+   {
+    "theme": "AI agents trading for retail customers",
+    "market_impact": "Studies show LLMs take too much risk; Robinhood disclaims responsibility, which raises potential loss and regulatory risk."
+   },
+   {
+    "theme": "Loot box and blind box regulation",
+    "market_impact": "Pending lawsuits against Valve and emerging rules in China and Singapore could constrain gacha-style revenue models."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "pending",
+    "event": "New York Attorney General lawsuit against Valve alleging loot boxes are illegal gambling; Valve's motion to dismiss filed in May",
+    "related_assets": "Valve (private), video game loot box revenue"
+   },
+   {
+    "date": "pending",
+    "event": "Separate federal class action over loot boxes filed in Washington state in March",
+    "related_assets": "Valve (private)"
+   },
+   {
+    "date": "ongoing",
+    "event": "American Gaming Association campaign, advised by Chris Christie, against sports prediction markets",
+    "related_assets": "Kalshi, Polymarket, sportsbooks"
+   },
+   {
+    "date": "ongoing",
+    "event": "Singapore drafting rules covering blind boxes and trading card packs",
+    "related_assets": "Pop Mart, trading card ripping apps"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Robinhood",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "HOOD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He criticizes Robinhood's gamified design, its push into sports contracts, and its rollout of unsupervised AI trading bots for which it disclaims responsibility. He finds its defense hard to square with data showing low-literacy investors borrowing to trade.",
+    "quote": "Robinhood's is a bit harder to square, with a chart showing that almost one in five of the investors who know the least are borrowing money to trade.",
+    "timestamp": "00:22:00"
+   },
+   {
+    "asset": "Prediction markets (Kalshi, Polymarket)",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Prediction markets are zero-sum minus fees and are mostly sports betting in disguise; 69% of Polymarket users lost money while the top 1% took most of the gains.",
+    "quote": "A prediction market just moves money from the losers to the winners minus fees.",
+    "timestamp": "00:25:22"
+   },
+   {
+    "asset": "Leveraged ETFs",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Leveraged ETFs carry fees closer to hedge funds than index funds and have drifted far from passive investing, while attracting those who understand them least.",
+    "quote": "If you need a diagram just to figure out whether you want the share price to go up or down, you've probably wandered a fair distance from passive investing.",
+    "timestamp": "00:18:52"
+   },
+   {
+    "asset": "Stock market (long-term equity investing)",
+    "sentiment": "bullish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Unlike gambling or prediction markets, stocks are positive-sum over time because companies generate profits and pay dividends.",
+    "quote": "The stock market can make everyone richer over time because companies make profits and pay dividends.",
+    "timestamp": "00:26:15"
+   },
+   {
+    "asset": "UK Premium Bonds",
+    "sentiment": "bullish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He sees them as a constructive use of the lottery impulse because savers cannot lose principal. He notes that average-luck savers earn less than the 4.35% prize rate and that inflation erodes real value.",
+    "quote": "it's nice to hear someone use that line and actually have a decent argument.",
+    "timestamp": "00:32:47"
+   },
+   {
+    "asset": "Cryptocurrency trading",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He frames crypto as a compulsive, round-the-clock speculative product, noting much of Robinhood's 2021 crypto revenue came from Dogecoin, a joke token.",
+    "quote": "most of that came from trading Dogecoin, a crypto token that was started as a joke.",
+    "timestamp": "00:16:11"
+   },
+   {
+    "asset": "AI trading agents/bots",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "medium",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Experiments show LLMs went bust more often with flexible bet sizes and took excessive risk even with tomorrow's newspaper, so he expects real-world results to be worse.",
+    "quote": "In real life, of course, nobody gets to see tomorrow's newspaper and that includes the bots. So your results likely won't be as good.",
+    "timestamp": "00:30:38"
+   },
+   {
+    "asset": "US sportsbooks / legal sports betting",
+    "sentiment": "neutral",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "unspecified",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "DKNG,FLUT",
+    "catalyst_date": "",
+    "reasoning": "He reports that handle grew to at least $160bn and sportsbooks kept about $17bn in 2025. Up to 90% of revenue comes from fewer than 10% of users, and betting money comes out of investment accounts.",
+    "quote": "as much as 90% of the sportsbooks revenue comes from fewer than 10% of their users.",
+    "timestamp": "00:24:32"
+   },
+   {
+    "asset": "UK National Lottery",
+    "sentiment": "bearish",
+    "speaker": "Patrick Boyle",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Citing the FT, ticket sales fell to a record-low £1.7bn quarter, blamed on a lack of giant jackpots and competition from free-entry prize draws like Omaze.",
+    "quote": "ticket sales at Britain's National Lottery fell to 1.7 billion pounds between July and September, the lowest quarterly figure ever.",
+    "timestamp": "00:30:50"
+   }
+  ],
+  "published_at": "2026-12-28T13:49:00+00:00",
+  "retrieved_at": "2026-12-28T14:39:04+00:00",
+  "transcript_sha256": "7f71199336fcf81abe5d194a4b7708636769681527d2372fa7d7d612458d2b66",
+  "theme_ideas": []
  }
 ]
