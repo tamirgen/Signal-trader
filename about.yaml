@@ -20,3 +20,4 @@ TSLA:  {kind: Company, text: "Tesla. Makes electric cars and energy storage, and
 GOOGL: {kind: Company, text: "Alphabet (Google). Owns Google Search, YouTube, Google Cloud and the Gemini AI models, plus a large stake in the AI company Anthropic."}
 UBER:  {kind: Company, text: "Uber. Ride-hailing and food delivery platform, partnering on self-driving rides. Profitable and generating strong free cash flow."}
 AMZN:  {kind: Company, text: "Amazon. Online retail and Prime, plus Amazon Web Services (AWS), the largest cloud-computing business, which earns most of the profit."}
+MELI:  {kind: Company, text: "MercadoLibre. The largest online marketplace and payments company in Latin America, often called its Amazon plus PayPal. Mercado Pago also lends to shoppers and merchants."}
