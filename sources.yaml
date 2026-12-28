@@ -15,9 +15,9 @@ settings:
   max_episodes_per_source: 2  # per run, to cap API spend
   min_transcript_chars: 15000  # shorter = a clip or short, not a full episode
   max_transcript_chars: 600000
-  # Which model reads the transcripts. Sonnet is cheaper and, in the 2026-12-28 test (5 episodes), matched Opus on sentiment for
-  # 31 of 33 shared tickers but rates confidence lower. The Hebrew shows keep Opus (they feed the strong-single-source calls).
-  model: claude-sonnet-5-5
+  # Which model reads the transcripts. Owner, 2026-12-28: everything stays on Opus; a couple of euros is not worth missing
+  # a signal. (A Sonnet test is in DECISIONS.md; a source can still set its own `model:`.)
+  model: claude-opus-5-5
 
 sources:
   # YouTube blocks caption requests from GitHub's servers, so All-In comes from its podcast feed.
@@ -36,7 +36,7 @@ sources:
     match: [Adiri]
     feed_url: ""
     language: he
-    model: claude-opus-5-5        # a Hebrew show: transcribed as Hebrew (as English it came out as 435 characters of nonsense)
+    # a Hebrew show: transcribed as Hebrew (as English it came out as 435 characters of nonsense)
 
   # Micha Stocks (YouTube @micha.stocks, Hebrew, a market video almost every day, 10-28 minutes). YouTube blocks captions from
   # GitHub's servers, so it comes from its podcast feed, which carries the same daily videos as audio (the live "opening" streams
@@ -48,7 +48,6 @@ sources:
     match: []
     feed_url: "https://app.kajabi.com/podcasts/2147619382/feed"
     language: he
-    model: claude-opus-5-5
     min_transcript_chars: 5000   # daily videos are short (about 10-15 minutes); the 15,000 default would skip most of them
 
   # ---- added 2026-12-05 after reviewing ChatGPT's channel list (see DECISIONS.md). All come from podcast feeds, because YouTube
@@ -89,7 +88,6 @@ sources:
     match: []
     feed_url: "https://anchor.fm/s/1192f5e94/podcast/rss"      # weekly, 65-83 minutes, Hebrew (Gili Biman and Roy Zilberstein)
     language: he
-    model: claude-opus-5-5
     # (all 6 episodes from 2026-10-28 to 2026-12-01 were backfilled on 2026-12-06; normal 4-day lookback from here)
 
   # Not added (checked 2026-12-05): Daniel Pronk and Parkev Tatevosian (their feeds re-date hundreds of old 2022-2025 episodes to the

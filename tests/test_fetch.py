@@ -183,12 +183,11 @@ class PerSourceMinimum(unittest.TestCase):
 
 
 class SourceModelTest(unittest.TestCase):
-    def test_hebrew_shows_keep_opus_and_the_rest_use_the_default(self):
+    def test_every_source_reads_with_opus(self):
         import yaml
         from pathlib import Path
         cfg = yaml.safe_load((Path(__file__).resolve().parents[1] / "sources.yaml").read_text())
         default = cfg["settings"]["model"]
-        self.assertTrue(default.startswith("claude-sonnet"))
+        self.assertTrue(default.startswith("claude-opus"))
         for s in cfg["sources"]:
-            model = s.get("model", default)
-            self.assertEqual(model.startswith("claude-opus"), s.get("language") == "he", s["name"])
+            self.assertTrue(s.get("model", default).startswith("claude-opus"), s["name"])
