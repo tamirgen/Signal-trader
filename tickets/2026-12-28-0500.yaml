@@ -1,0 +1,9 @@
+date: 2026-12-28
+tickets:
+  - id: 20261228-0500-01
+    action: buy
+    symbol: MELI
+    usd: 500
+    source: signal
+    reason: "Owner decision (2026-12-28): buy MELI at the full $500, not a half-size starter. Source: Table Four and The Angry Bull (one voice, shared host), Dec 22, high confidence, said they bought it: margin pressure is deliberate to build an Amazon-like leader, Mercado Pago gains a data edge on borrowers, and the stock sits far below its peak. Only one voice, so this goes beyond the usual bar by the owner's call. Wrong if it falls about 8% from entry or the margin squeeze stops paying off."
+    sanity: "About $1,530 a share, up 5.5% in a month and 2% below its high, so not a dip entry; valued on growth, not current profit. Worst case a 20% drop, since it is a volatile emerging-market stock; the position is kept at $500."
