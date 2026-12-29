@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-29T14:53:40.297799+00:00",
+ "updated_at": "2026-12-29T19:59:50.471327+00:00",
  "market_open": true,
  "today": "2026-12-29",
  "account": {
-  "equity": 10013.699999999997,
+  "equity": 9963.089999999997,
   "last_equity": 10019.74133594877,
-  "cash": 3229.6163229999975,
-  "buying_power": 3229.6163229999975,
-  "long_mv": 6783.96,
+  "cash": 3229.737720999997,
+  "buying_power": 3229.737720999997,
+  "long_mv": 6733.35,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 101217.27
+  "raw_equity": 101166.66
  },
  "positions": [
   {
@@ -18,130 +18,130 @@
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 120.229,
-   "value": 626.637107,
-   "pnl": 126.647107,
-   "day_pct": 0.01007
+   "last": 120.37,
+   "value": 627.372003,
+   "pnl": 127.382003,
+   "day_pct": 0.01126
   },
   {
    "symbol": "CRWD",
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 263.5,
-   "value": 619.288169,
-   "pnl": 119.298169,
-   "day_pct": 0.01628
+   "last": 262.22,
+   "value": 616.279862,
+   "pnl": 116.289862,
+   "day_pct": 0.01134
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 677.71,
-   "value": 529.996907,
-   "pnl": 30.006907,
-   "day_pct": -0.00141
-  },
-  {
-   "symbol": "NFLX",
-   "side": "long",
-   "qty": 8.002400768,
-   "avg_entry": 62.48,
-   "last": 64.35,
-   "value": 514.954489,
-   "pnl": 14.964489,
-   "day_pct": -0.00387
-  },
-  {
-   "symbol": "AVGO",
-   "side": "long",
-   "qty": 1.264184433,
-   "avg_entry": 395.504,
-   "last": 403.16,
-   "value": 509.668596,
-   "pnl": 9.678596,
-   "day_pct": -0.00238
+   "last": 673.8237,
+   "value": 526.957662,
+   "pnl": 26.967662,
+   "day_pct": -0.00714
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 589.42,
-   "value": 507.422881,
-   "pnl": 7.432881,
-   "day_pct": 0.00039
+   "last": 590.71,
+   "value": 508.533423,
+   "pnl": 8.543423,
+   "day_pct": 0.00258
   },
   {
-   "symbol": "SMH",
+   "symbol": "NFLX",
    "side": "long",
-   "qty": 1.122160876,
-   "avg_entry": 445.56,
-   "last": 447.48,
-   "value": 502.144549,
-   "pnl": 2.154549,
-   "day_pct": -0.00974
+   "qty": 8.002400768,
+   "avg_entry": 62.48,
+   "last": 63.135,
+   "value": 505.231572,
+   "pnl": 5.241572,
+   "day_pct": -0.02268
   },
   {
-   "symbol": "META",
+   "symbol": "AVGO",
    "side": "long",
-   "qty": 0.687840659,
-   "avg_entry": 726.898,
-   "last": 725.475,
-   "value": 499.011202,
-   "pnl": -0.978797,
-   "day_pct": -0.00499
+   "qty": 1.264184433,
+   "avg_entry": 395.504,
+   "last": 398.38,
+   "value": 503.625794,
+   "pnl": 3.635794,
+   "day_pct": -0.0142
   },
   {
    "symbol": "AMZN",
    "side": "long",
    "qty": 1.821231614,
    "avg_entry": 274.534,
-   "last": 273.93,
-   "value": 498.889976,
-   "pnl": -1.100024,
-   "day_pct": -0.0004
+   "last": 273.39,
+   "value": 497.906511,
+   "pnl": -2.083489,
+   "day_pct": -0.00237
+  },
+  {
+   "symbol": "SMH",
+   "side": "long",
+   "qty": 1.122160876,
+   "avg_entry": 445.56,
+   "last": 443.31,
+   "value": 497.465138,
+   "pnl": -2.524862,
+   "day_pct": -0.01897
+  },
+  {
+   "symbol": "META",
+   "side": "long",
+   "qty": 0.687840659,
+   "avg_entry": 726.898,
+   "last": 721.625,
+   "value": 496.363016,
+   "pnl": -3.626983,
+   "day_pct": -0.01027
   },
   {
    "symbol": "GOOGL",
    "side": "long",
    "qty": 1.730117096,
    "avg_entry": 288.992,
-   "last": 287.92,
-   "value": 498.135314,
-   "pnl": -1.854686,
-   "day_pct": -0.00772
+   "last": 285.28,
+   "value": 493.567805,
+   "pnl": -6.422195,
+   "day_pct": -0.01682
   },
   {
    "symbol": "MELI",
    "side": "long",
    "qty": 0.329394139,
    "avg_entry": 1517.908,
-   "last": 1499.57,
-   "value": 493.949569,
-   "pnl": -6.04043,
-   "day_pct": -0.01057
-  },
-  {
-   "symbol": "UBER",
-   "side": "long",
-   "qty": 8.176451349,
-   "avg_entry": 61.15,
-   "last": 60.3113,
-   "value": 493.13241,
-   "pnl": -6.85759,
-   "day_pct": -0.00902
+   "last": 1496.4,
+   "value": 492.90539,
+   "pnl": -7.084609,
+   "day_pct": -0.01266
   },
   {
    "symbol": "TSLA",
    "side": "long",
    "qty": 1.264529737,
    "avg_entry": 395.396,
-   "last": 388.17,
-   "value": 490.852508,
-   "pnl": -9.137492,
-   "day_pct": 0.00606
+   "last": 383.525,
+   "value": 484.978767,
+   "pnl": -15.011233,
+   "day_pct": -0.00597
+  },
+  {
+   "symbol": "UBER",
+   "side": "long",
+   "qty": 8.176451349,
+   "avg_entry": 61.15,
+   "last": 58.97,
+   "value": 482.165336,
+   "pnl": -17.824664,
+   "day_pct": -0.03105
   }
  ],
  "halt": null,
@@ -156,7 +156,7 @@
   "max_positions": 20,
   "max_sector_pct": 0.6
  },
- "spy": 737.745,
+ "spy": 735.72,
  "window": {
   "state": "running",
   "day": 25,
@@ -177,19 +177,19 @@
  },
  "summary": {
   "budget": 10000.0,
-  "nav": 10013.699999999997,
-  "equity": 10013.699999999997,
-  "cash": 3229.6163229999975,
-  "put_to_work": 6784.083677,
+  "nav": 9963.089999999997,
+  "equity": 9963.089999999997,
+  "cash": 3229.737720999997,
+  "put_to_work": 6733.352279,
   "capital": 6770.199105000001,
   "baseline_equity": 10000.0,
-  "active_pnl": 13.69999999999709,
-  "active_ret": 0.00202357416488375,
-  "passive_value": 6807.287802344237,
-  "passive_pnl": 37.08869734423661,
-  "passive_ret": 0.005478228449270489,
-  "diff": -23.388697344239517,
-  "diff_ret": -0.0034546542843867387,
+  "active_pnl": -36.91000000000349,
+  "active_ret": -0.005451833753714026,
+  "passive_value": 6788.602812544582,
+  "passive_pnl": 18.403707544581266,
+  "passive_ret": 0.0027183406660801985,
+  "diff": -55.31370754458476,
+  "diff_ret": -0.008170174419794224,
   "avg_net_exposure": null,
   "matched_ret": null,
   "matched_pnl": null,
@@ -312,10 +312,10 @@
   },
   {
    "date": "2026-12-29",
-   "ours": 13.71,
-   "spy": 37.09,
-   "ours_pct": 0.0020250509586127443,
-   "spy_pct": 0.00547842013529881
+   "ours": -36.99,
+   "spy": 18.31,
+   "ours_pct": -0.00546364952290922,
+   "spy_pct": 0.002704499128533869
   }
  ]
 }
