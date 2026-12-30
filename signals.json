@@ -30691,5 +30691,252 @@
     "speakers": "Gili"
    }
   ]
+ },
+ {
+  "id": "micha-stocks-2026-12-29-077e",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-29",
+  "title": "צלב המוות ב-סנפ 500: מה קרה בפעם הקודמת? ⚠️",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/--500-e3vc78k",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798641537920,
+  "summary": "Micha notes that the S&P 500 has just formed a death cross, with the 50-day moving average falling below the 200-day. He reads it as a sign of weakness rather than a signal of collapse, since past death crosses often came near bottoms. He describes cybersecurity stocks and ETFs as the hot trend of 2026 and 2027, boosted by news that Google was hacked. However, he warns that the cyber ETFs now look overextended, citing Micron as a lesson in how stretched stocks can end badly. Other items: Moderna jumped after winning an appeal, IonQ rose on S&P 400 inclusion, Lululemon keeps underperforming, Bitcoin had a weak year, the dollar is strong, and Fed minutes are due.",
+  "themes": [
+   {
+    "theme": "S&P 500 death cross",
+    "market_impact": "Signals a weakening trend, but historically not necessarily a crash; prior death crosses coincided with bottoms."
+   },
+   {
+    "theme": "Cybersecurity momentum after Google hack",
+    "market_impact": "Cyber stocks and ETFs all green, but technically stretched with risk of a sharp reversal."
+   },
+   {
+    "theme": "Low-volume year-end trading",
+    "market_impact": "Muted Santa rally, slight index declines, rising dollar and VIX."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2026-12-30",
+    "event": "Release of Fed meeting minutes",
+    "related_assets": "Bonds, US indices, dollar"
+   },
+   {
+    "date": "June 4 (as stated)",
+    "event": "IonQ joins the S&P MidCap 400",
+    "related_assets": "IONQ"
+   },
+   {
+    "date": "End of 2026",
+    "event": "Year-end close and Santa rally window",
+    "related_assets": "S&P 500, Nasdaq"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "S&P 500",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "",
+    "reasoning": "The death cross is an indication of weakness and a downtrend, but historically it often coincided with bottoms, so it does not necessarily mean a collapse.",
+    "quote": "אינדיקציה לשלילה, אינדיקציה שאנחנו בירידה, אבל לא אינדיקציה שצריך ככה איכשהו לקרוס",
+    "timestamp": "04:55"
+   },
+   {
+    "asset": "Cybersecurity stocks and ETFs",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CIBR, HACK, S, OKTA, RBRK, FTNT",
+    "catalyst_date": "",
+    "reasoning": "Cyber is the strong trend of 2026 and 2027, boosted by the Google hack, but the ETFs are very stretched relative to the 150-day average and could reverse badly, as Micron did.",
+    "quote": "כרגע בעיניי תעודות הסל מוגזמות ומתוחות",
+    "timestamp": "05:49"
+   },
+   {
+    "asset": "Micron",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "MU",
+    "catalyst_date": "",
+    "reasoning": "Cited as a cautionary example of a stretched stock that fell sharply once its extension ended.",
+    "quote": "אני רק רוצה להסב את תשומת ליבכם למייקרון. היינו בסרט הזה",
+    "timestamp": "05:49"
+   },
+   {
+    "asset": "Google",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "GOOGL",
+    "catalyst_date": "",
+    "reasoning": "Hackers stole code from two Google models, and he attributes much of the communication sector's decline to Google.",
+    "quote": "communication הרבה בגלל גוגל כמובן",
+    "timestamp": "00:00"
+   },
+   {
+    "asset": "Moderna",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "MRNA",
+    "catalyst_date": "",
+    "reasoning": "Moderna won an appeal and the stock jumped sharply; he finds it interesting to watch in 2027.",
+    "quote": "ומודרניה יהיה מאוד מעניין לראות מה יהיה איתה ב2027",
+    "timestamp": "06:50"
+   },
+   {
+    "asset": "IonQ",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "IONQ",
+    "catalyst_date": "S&P 400 inclusion",
+    "reasoning": "The stock rose 8% on its upcoming S&P 400 inclusion, which adds volume, not on fundamental news.",
+    "quote": "זה יוסיף עוד ווליום למנייה וזה העלה את המניה ב8%",
+    "timestamp": "06:50"
+   },
+   {
+    "asset": "Taiwan Semiconductor",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "TSM",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Reports that TSMC is likely to raise prices, while most chip stocks closed red.",
+    "quote": "טייוואן סמי כנראה הולכת להעלות מחירים. TSM זה הטיקר",
+    "timestamp": ""
+   },
+   {
+    "asset": "Lululemon",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "LULU",
+    "catalyst_date": "",
+    "reasoning": "Notes the stock continues to underperform.",
+    "quote": "לולולמון ממשיכה לעשות תת תפקוד",
+    "timestamp": "06:50"
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "",
+    "reasoning": "Bitcoin is back around 48 (as transcribed) and has not had a good year.",
+    "quote": "לא שנה טובה של הביטקוין",
+    "timestamp": "01:12"
+   },
+   {
+    "asset": "US Dollar",
+    "sentiment": "bullish",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "UUP",
+    "catalyst_date": "",
+    "reasoning": "The dollar is rising and already at a fairly high level.",
+    "quote": "דולר עולה ויקס עולה",
+    "timestamp": "01:12"
+   }
+  ],
+  "published_at": "2026-12-30T03:30:00+00:00",
+  "retrieved_at": "2026-12-30T14:38:57+00:00",
+  "transcript_sha256": "b548e394f9bdfa3de06dd2af94ae410268fec8ddbb1de4d094dac37979f261e0",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "Hackers stole code from two Google AI models, reinforcing cybersecurity as a leading trend into 2027.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "High-profile breach of a hyperscaler's AI models -> enterprises and governments raise security budgets, especially for AI-era threats -> demand and sentiment lift for cyber vendors and ETFs",
+    "invalidation": "Cyber ETFs reverse sharply from their stretched levels above the 150-day average, as Micron did, or security vendors report no pickup in deal flow or guidance after the breach.",
+    "picks": [
+     "CIBR",
+     "CRWD"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "TSMC is reported to be likely to raise prices on its chip manufacturing.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Tight leading-edge foundry capacity from AI demand -> TSMC raises wafer prices -> higher margins at TSMC and a sign of sustained AI chip demand",
+    "invalidation": "The price hike fails to materialize or is reversed, or customers cut orders in response, or chip stocks keep falling despite the news.",
+    "picks": [
+     "SMH",
+     "TSM"
+    ],
+    "speakers": "Micha"
+   }
+  ]
  }
 ]
