@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-30T14:37+00:00",
+ "generated": "2026-12-30T20:12+00:00",
  "today": "2026-12-30",
  "min_voices": 2,
  "sector_cap_pct": 30,
  "sectors": {
   "Technology": {
-   "usd": 2822,
-   "pct": 28.2
+   "usd": 2788,
+   "pct": 28.1
   },
   "ConsumerDiscretionary": {
-   "usd": 1959,
-   "pct": 19.6
+   "usd": 1936,
+   "pct": 19.5
   },
   "Communication": {
-   "usd": 1480,
+   "usd": 1467,
    "pct": 14.8
   },
   "Financials": {
@@ -23,26 +23,26 @@
  },
  "context": {
   "SPY": {
-   "last": 736.12,
-   "day_pct": -0.0,
-   "d5_pct": 1.0,
-   "m1_pct": 0.5,
+   "last": 728.06,
+   "day_pct": -1.1,
+   "d5_pct": -0.1,
+   "m1_pct": -0.6,
    "hi_1m": 741.24,
    "lo_1m": 687.78,
-   "off_high_pct": -0.7,
-   "range_pos": 0.9,
-   "vol_ratio": 0.0
+   "off_high_pct": -1.8,
+   "range_pos": 0.75,
+   "vol_ratio": 0.5
   },
   "QQQ": {
-   "last": 675.29,
-   "day_pct": 0.1,
-   "d5_pct": 0.9,
-   "m1_pct": 2.6,
+   "last": 667.25,
+   "day_pct": -1.1,
+   "d5_pct": -0.3,
+   "m1_pct": 1.4,
    "hi_1m": 683.45,
    "lo_1m": 626.36,
-   "off_high_pct": -1.2,
-   "range_pos": 0.86,
-   "vol_ratio": 0.0
+   "off_high_pct": -2.4,
+   "range_pos": 0.72,
+   "vol_ratio": 0.5
   }
  },
  "positions": [
@@ -50,20 +50,25 @@
    "symbol": "AMZN",
    "sector": "ConsumerDiscretionary",
    "avg_entry": 274.534,
-   "value": 498.534836,
-   "pnl": -1.455164,
+   "value": 493.535555,
+   "pnl": -6.454445,
    "price": {
-    "last": 273.81,
-    "day_pct": -0.1,
-    "d5_pct": 0.4,
-    "m1_pct": 6.1,
+    "last": 270.91,
+    "day_pct": -1.1,
+    "d5_pct": -0.7,
+    "m1_pct": 5.0,
     "hi_1m": 275.55,
     "lo_1m": 245.57,
-    "off_high_pct": -0.6,
-    "range_pos": 0.94,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.7,
+    "range_pos": 0.85,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 30",
+     "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 30",
      "headline": "States Reportedly Considering Fines for Amazon and Walmart Over Low-Wage Workers on Medicaid",
@@ -72,11 +77,6 @@
     {
      "when": "Dec 28",
      "headline": "Amazon Reports Progress in Combating Fake Reviews",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 28",
-     "headline": "Amazon Integrates AI Shopping Assistants on Platform",
      "source": "fiscal.ai"
     }
    ],
@@ -90,18 +90,18 @@
    "symbol": "AVGO",
    "sector": "Technology",
    "avg_entry": 395.504,
-   "value": 504.087222,
-   "pnl": 4.097222,
+   "value": 496.255599,
+   "pnl": -3.734401,
    "price": {
-    "last": 399.01,
-    "day_pct": 0.2,
-    "d5_pct": 2.6,
-    "m1_pct": 23.0,
+    "last": 392.41,
+    "day_pct": -1.4,
+    "d5_pct": 0.9,
+    "m1_pct": 20.9,
     "hi_1m": 405.62,
     "lo_1m": 300.93,
-    "off_high_pct": -1.6,
-    "range_pos": 0.94,
-    "vol_ratio": 0.0
+    "off_high_pct": -3.3,
+    "range_pos": 0.87,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -123,18 +123,18 @@
    "symbol": "BRK.B",
    "sector": "Financials",
    "avg_entry": 580.786,
-   "value": 509.239349,
-   "pnl": 9.249349,
+   "value": 509.183391,
+   "pnl": 9.193391,
    "price": {
-    "last": 591.55,
+    "last": 591.47,
     "day_pct": 0.1,
     "d5_pct": 1.3,
     "m1_pct": 3.0,
-    "hi_1m": 591.68,
+    "hi_1m": 592.72,
     "lo_1m": 549.6,
-    "off_high_pct": -0.0,
-    "range_pos": 1.0,
-    "vol_ratio": 0.0
+    "off_high_pct": -0.2,
+    "range_pos": 0.97,
+    "vol_ratio": 0.4
    },
    "news": [],
    "voices": []
@@ -143,18 +143,18 @@
    "symbol": "CIBR",
    "sector": "Technology",
    "avg_entry": 95.93,
-   "value": 646.291671,
-   "pnl": 146.301671,
+   "value": 643.633536,
+   "pnl": 143.643536,
    "price": {
-    "last": 124.03,
-    "day_pct": 2.8,
-    "d5_pct": 6.1,
-    "m1_pct": 22.5,
-    "hi_1m": 124.44,
+    "last": 123.55,
+    "day_pct": 2.4,
+    "d5_pct": 5.6,
+    "m1_pct": 22.0,
+    "hi_1m": 126.23,
     "lo_1m": 99.03,
-    "off_high_pct": -0.3,
-    "range_pos": 0.98,
-    "vol_ratio": 0.1
+    "off_high_pct": -2.1,
+    "range_pos": 0.9,
+    "vol_ratio": 1.1
    },
    "news": [],
    "voices": [
@@ -165,18 +165,18 @@
    "symbol": "CRWD",
    "sector": "Technology",
    "avg_entry": 212.74,
-   "value": 646.738969,
-   "pnl": 146.748969,
+   "value": 636.914261,
+   "pnl": 136.924261,
    "price": {
-    "last": 275.77,
-    "day_pct": 4.8,
-    "d5_pct": 8.8,
-    "m1_pct": 17.2,
-    "hi_1m": 278.23,
+    "last": 271.25,
+    "day_pct": 3.1,
+    "d5_pct": 7.0,
+    "m1_pct": 15.3,
+    "hi_1m": 280.57,
     "lo_1m": 222.34,
-    "off_high_pct": -0.9,
-    "range_pos": 0.96,
-    "vol_ratio": 0.1
+    "off_high_pct": -3.3,
+    "range_pos": 0.84,
+    "vol_ratio": 0.7
    },
    "news": [
     {
@@ -203,18 +203,18 @@
    "symbol": "GOOGL",
    "sector": "Communication",
    "avg_entry": 288.992,
-   "value": 490.263281,
-   "pnl": -9.726719,
+   "value": 486.266711,
+   "pnl": -13.723289,
    "price": {
-    "last": 283.5,
-    "day_pct": -0.7,
-    "d5_pct": -2.2,
-    "m1_pct": -3.9,
+    "last": 280.94,
+    "day_pct": -1.6,
+    "d5_pct": -3.1,
+    "m1_pct": -4.7,
     "hi_1m": 301.64,
     "lo_1m": 259.17,
-    "off_high_pct": -6.0,
-    "range_pos": 0.57,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.9,
+    "range_pos": 0.51,
+    "vol_ratio": 0.6
    },
    "news": [],
    "voices": [
@@ -226,18 +226,18 @@
    "symbol": "MELI",
    "sector": "ConsumerDiscretionary",
    "avg_entry": 1517.908,
-   "value": 488.557387,
-   "pnl": -11.432612,
+   "value": 481.396358,
+   "pnl": -18.593641,
    "price": {
-    "last": 1483.17,
-    "day_pct": -0.7,
-    "d5_pct": -1.8,
-    "m1_pct": -3.8,
+    "last": 1461.42,
+    "day_pct": -2.2,
+    "d5_pct": -3.2,
+    "m1_pct": -5.2,
     "hi_1m": 1559.0,
     "lo_1m": 1366.94,
-    "off_high_pct": -4.9,
-    "range_pos": 0.61,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.3,
+    "range_pos": 0.49,
+    "vol_ratio": 0.3
    },
    "news": [],
    "voices": [
@@ -249,33 +249,33 @@
    "symbol": "META",
    "sector": "Communication",
    "avg_entry": 726.898,
-   "value": 490.843094,
-   "pnl": -9.146905,
+   "value": 482.375776,
+   "pnl": -17.614223,
    "price": {
-    "last": 714.65,
-    "day_pct": -1.0,
-    "d5_pct": -2.4,
-    "m1_pct": 13.0,
+    "last": 701.21,
+    "day_pct": -2.9,
+    "d5_pct": -4.2,
+    "m1_pct": 10.9,
     "hi_1m": 744.51,
     "lo_1m": 622.56,
-    "off_high_pct": -4.0,
-    "range_pos": 0.76,
-    "vol_ratio": 0.1
+    "off_high_pct": -5.8,
+    "range_pos": 0.64,
+    "vol_ratio": 0.7
    },
    "news": [
     {
      "when": "Dec 30",
+     "headline": "New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 30",
+     "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 30",
      "headline": "Meta Platforms to Pay Italian Data Privacy Fine After Dropping Legal Challenge",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 29",
-     "headline": "Meta CEO to Testify Before U.S. House Panel on AI",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 29",
-     "headline": "Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion",
      "source": "fiscal.ai"
     }
    ],
@@ -287,18 +287,18 @@
    "symbol": "NFLX",
    "sector": "Communication",
    "avg_entry": 62.48,
-   "value": 499.309796,
-   "pnl": -0.680204,
+   "value": 498.749628,
+   "pnl": -1.240372,
    "price": {
-    "last": 62.39,
-    "day_pct": -1.0,
-    "d5_pct": -1.3,
-    "m1_pct": 1.4,
+    "last": 62.33,
+    "day_pct": -1.1,
+    "d5_pct": -1.4,
+    "m1_pct": 1.3,
     "hi_1m": 65.75,
     "lo_1m": 57.94,
-    "off_high_pct": -5.1,
-    "range_pos": 0.57,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.2,
+    "range_pos": 0.56,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -325,18 +325,18 @@
    "symbol": "QQQ",
    "sector": "Technology",
    "avg_entry": 639.34,
-   "value": 527.901038,
-   "pnl": 27.911038,
+   "value": 521.894964,
+   "pnl": 21.904964,
    "price": {
-    "last": 675.29,
-    "day_pct": 0.1,
-    "d5_pct": 0.9,
-    "m1_pct": 2.6,
+    "last": 667.25,
+    "day_pct": -1.1,
+    "d5_pct": -0.3,
+    "m1_pct": 1.4,
     "hi_1m": 683.45,
     "lo_1m": 626.36,
-    "off_high_pct": -1.2,
-    "range_pos": 0.86,
-    "vol_ratio": 0.0
+    "off_high_pct": -2.4,
+    "range_pos": 0.72,
+    "vol_ratio": 0.5
    },
    "news": [],
    "voices": []
@@ -345,18 +345,18 @@
    "symbol": "SMH",
    "sector": "Technology",
    "avg_entry": 445.56,
-   "value": 497.12849,
-   "pnl": -2.86151,
+   "value": 489.071375,
+   "pnl": -10.918625,
    "price": {
-    "last": 443.41,
-    "day_pct": -0.2,
-    "d5_pct": -0.1,
-    "m1_pct": -1.1,
+    "last": 435.74,
+    "day_pct": -1.9,
+    "d5_pct": -1.8,
+    "m1_pct": -2.8,
     "hi_1m": 473.66,
     "lo_1m": 409.47,
-    "off_high_pct": -6.4,
-    "range_pos": 0.53,
-    "vol_ratio": 0.0
+    "off_high_pct": -8.0,
+    "range_pos": 0.41,
+    "vol_ratio": 0.4
    },
    "news": [],
    "voices": []
@@ -365,20 +365,25 @@
    "symbol": "TSLA",
    "sector": "ConsumerDiscretionary",
    "avg_entry": 395.396,
-   "value": 492.388912,
-   "pnl": -7.601088,
+   "value": 486.142135,
+   "pnl": -13.847865,
    "price": {
-    "last": 388.88,
-    "day_pct": 1.2,
-    "d5_pct": -0.8,
-    "m1_pct": -5.9,
+    "last": 384.48,
+    "day_pct": 0.1,
+    "d5_pct": -2.0,
+    "m1_pct": -7.0,
     "hi_1m": 430.41,
     "lo_1m": 343.66,
-    "off_high_pct": -9.6,
-    "range_pos": 0.52,
-    "vol_ratio": 0.0
+    "off_high_pct": -10.7,
+    "range_pos": 0.47,
+    "vol_ratio": 0.4
    },
    "news": [
+    {
+     "when": "Dec 30",
+     "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 29",
      "headline": "NHTSA Opens Engineering Analysis into Tesla Door Handles",
@@ -387,11 +392,6 @@
     {
      "when": "Dec 29",
      "headline": "Judge Closes Tesla-Musk SEC Settlement Fund",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 28",
-     "headline": "Tesla to Develop 12-Seater Electric Van for Boring Company Tunnel",
      "source": "fiscal.ai"
     }
    ],
@@ -403,20 +403,25 @@
    "symbol": "UBER",
    "sector": "ConsumerDiscretionary",
    "avg_entry": 61.15,
-   "value": 479.957694,
-   "pnl": -20.032306,
+   "value": 474.929177,
+   "pnl": -25.060823,
    "price": {
-    "last": 58.76,
-    "day_pct": -0.2,
-    "d5_pct": -3.5,
-    "m1_pct": -10.7,
+    "last": 58.08,
+    "day_pct": -1.4,
+    "d5_pct": -4.7,
+    "m1_pct": -11.8,
     "hi_1m": 67.08,
     "lo_1m": 56.14,
-    "off_high_pct": -12.4,
-    "range_pos": 0.24,
-    "vol_ratio": 0.0
+    "off_high_pct": -13.4,
+    "range_pos": 0.18,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 30",
+     "headline": "Darden Restaurants Expands Food Delivery Partnership with Uber",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 30",
      "headline": "Rosenblatt Adjusts Price Target on Uber Technologies to $90 From $95",
@@ -425,11 +430,6 @@
     {
      "when": "Dec 29",
      "headline": "Kingdom Holding Company Divests Stake in Uber Technologies, Inc.",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 28",
-     "headline": "Upcoming Bellwether Trial Set for Uber Passenger Sexual Assault Litigation",
      "source": "fiscal.ai"
     }
    ],
@@ -452,7 +452,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 1041,
+   "sector_room_usd": 1043,
    "views": {
     "All-In": {
      "sentiment": "bullish",
@@ -487,17 +487,22 @@
    },
    "held": true,
    "price": {
-    "last": 273.81,
-    "day_pct": -0.1,
-    "d5_pct": 0.4,
-    "m1_pct": 6.1,
+    "last": 270.91,
+    "day_pct": -1.1,
+    "d5_pct": -0.7,
+    "m1_pct": 5.0,
     "hi_1m": 275.55,
     "lo_1m": 245.57,
-    "off_high_pct": -0.6,
-    "range_pos": 0.94,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.7,
+    "range_pos": 0.85,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 30",
+     "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 30",
      "headline": "States Reportedly Considering Fines for Amazon and Walmart Over Low-Wage Workers on Medicaid",
@@ -506,11 +511,6 @@
     {
      "when": "Dec 28",
      "headline": "Amazon Reports Progress in Combating Fake Reviews",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 28",
-     "headline": "Amazon Integrates AI Shopping Assistants on Platform",
      "source": "fiscal.ai"
     }
    ]
@@ -527,7 +527,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Communication",
-   "sector_room_usd": 1520,
+   "sector_room_usd": 1512,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -552,15 +552,15 @@
    },
    "held": true,
    "price": {
-    "last": 283.5,
-    "day_pct": -0.7,
-    "d5_pct": -2.2,
-    "m1_pct": -3.9,
+    "last": 280.94,
+    "day_pct": -1.6,
+    "d5_pct": -3.1,
+    "m1_pct": -4.7,
     "hi_1m": 301.64,
     "lo_1m": 259.17,
-    "off_high_pct": -6.0,
-    "range_pos": 0.57,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.9,
+    "range_pos": 0.51,
+    "vol_ratio": 0.6
    },
    "news": []
   },
@@ -576,7 +576,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 1041,
+   "sector_room_usd": 1043,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -601,15 +601,15 @@
    },
    "held": true,
    "price": {
-    "last": 1483.17,
-    "day_pct": -0.7,
-    "d5_pct": -1.8,
-    "m1_pct": -3.8,
+    "last": 1461.42,
+    "day_pct": -2.2,
+    "d5_pct": -3.2,
+    "m1_pct": -5.2,
     "hi_1m": 1559.0,
     "lo_1m": 1366.94,
-    "off_high_pct": -4.9,
-    "range_pos": 0.61,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.3,
+    "range_pos": 0.49,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -626,7 +626,7 @@
     "Micha Stocks"
    ],
    "sector": "Unknown",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -641,15 +641,15 @@
    },
    "held": false,
    "price": {
-    "last": 55.65,
-    "day_pct": -1.4,
-    "d5_pct": 6.4,
-    "m1_pct": 15.9,
+    "last": 53.41,
+    "day_pct": -5.4,
+    "d5_pct": 2.1,
+    "m1_pct": 11.2,
     "hi_1m": 60.25,
     "lo_1m": 39.52,
-    "off_high_pct": -7.6,
-    "range_pos": 0.78,
-    "vol_ratio": 0.0
+    "off_high_pct": -11.4,
+    "range_pos": 0.67,
+    "vol_ratio": 0.5
    },
    "news": []
   },
@@ -666,7 +666,7 @@
     "Joseph Carlson Show"
    ],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -681,15 +681,15 @@
    },
    "held": false,
    "price": {
-    "last": 171.37,
-    "day_pct": 0.8,
-    "d5_pct": -0.9,
-    "m1_pct": 12.9,
+    "last": 171.6,
+    "day_pct": 0.9,
+    "d5_pct": -0.8,
+    "m1_pct": 13.1,
     "hi_1m": 181.9,
     "lo_1m": 146.04,
-    "off_high_pct": -5.8,
+    "off_high_pct": -5.7,
     "range_pos": 0.71,
-    "vol_ratio": 0.0
+    "vol_ratio": 0.2
    },
    "news": [
     {
@@ -714,7 +714,7 @@
     "Joseph Carlson Show"
    ],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -739,15 +739,15 @@
    },
    "held": false,
    "price": {
-    "last": 346.3,
-    "day_pct": 1.1,
-    "d5_pct": -0.2,
-    "m1_pct": -5.1,
+    "last": 340.76,
+    "day_pct": -0.6,
+    "d5_pct": -1.8,
+    "m1_pct": -6.7,
     "hi_1m": 381.64,
     "lo_1m": 317.32,
-    "off_high_pct": -9.3,
-    "range_pos": 0.45,
-    "vol_ratio": 0.0
+    "off_high_pct": -10.7,
+    "range_pos": 0.36,
+    "vol_ratio": 0.3
    },
    "news": [
     {
@@ -774,7 +774,7 @@
     "Micha Stocks"
    ],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "All-In": {
      "sentiment": "bullish",
@@ -819,15 +819,15 @@
    },
    "held": false,
    "price": {
-    "last": 138.25,
-    "day_pct": -1.3,
-    "d5_pct": 2.5,
-    "m1_pct": -9.3,
+    "last": 135.95,
+    "day_pct": -3.0,
+    "d5_pct": 0.8,
+    "m1_pct": -10.8,
     "hi_1m": 159.97,
     "lo_1m": 118.27,
-    "off_high_pct": -13.6,
-    "range_pos": 0.48,
-    "vol_ratio": 0.0
+    "off_high_pct": -15.0,
+    "range_pos": 0.42,
+    "vol_ratio": 0.5
    },
    "news": [
     {
@@ -860,7 +860,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "All-In": {
      "sentiment": "bullish",
@@ -885,15 +885,15 @@
    },
    "held": false,
    "price": {
-    "last": 342.44,
-    "day_pct": -0.3,
-    "d5_pct": 0.2,
-    "m1_pct": -2.9,
+    "last": 338.78,
+    "day_pct": -1.3,
+    "d5_pct": -0.8,
+    "m1_pct": -3.9,
     "hi_1m": 354.63,
     "lo_1m": 323.25,
-    "off_high_pct": -3.4,
-    "range_pos": 0.61,
-    "vol_ratio": 0.0
+    "off_high_pct": -4.5,
+    "range_pos": 0.49,
+    "vol_ratio": 0.5
    },
    "news": [
     {
@@ -924,7 +924,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Industrials",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -939,15 +939,15 @@
    },
    "held": false,
    "price": {
-    "last": 177.71,
-    "day_pct": 0.4,
-    "d5_pct": 2.9,
-    "m1_pct": 2.6,
+    "last": 177.25,
+    "day_pct": 0.2,
+    "d5_pct": 2.7,
+    "m1_pct": 2.3,
     "hi_1m": 179.86,
     "lo_1m": 165.93,
-    "off_high_pct": -1.2,
-    "range_pos": 0.85,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.4,
+    "range_pos": 0.81,
+    "vol_ratio": 0.3
    },
    "news": []
   },
@@ -962,7 +962,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -977,15 +977,15 @@
    },
    "held": false,
    "price": {
-    "last": 1378.09,
-    "day_pct": 0.1,
-    "d5_pct": 2.1,
-    "m1_pct": 4.6,
+    "last": 1365.17,
+    "day_pct": -0.8,
+    "d5_pct": 1.1,
+    "m1_pct": 3.7,
     "hi_1m": 1440.98,
     "lo_1m": 1246.03,
-    "off_high_pct": -4.4,
-    "range_pos": 0.68,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.3,
+    "range_pos": 0.61,
+    "vol_ratio": 0.2
    },
    "news": [
     {
@@ -1011,7 +1011,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1026,15 +1026,15 @@
    },
    "held": true,
    "price": {
-    "last": 399.01,
-    "day_pct": 0.2,
-    "d5_pct": 2.6,
-    "m1_pct": 23.0,
+    "last": 392.41,
+    "day_pct": -1.4,
+    "d5_pct": 0.9,
+    "m1_pct": 20.9,
     "hi_1m": 405.62,
     "lo_1m": 300.93,
-    "off_high_pct": -1.6,
-    "range_pos": 0.94,
-    "vol_ratio": 0.0
+    "off_high_pct": -3.3,
+    "range_pos": 0.87,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -1060,7 +1060,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 1041,
+   "sector_room_usd": 1043,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -1075,15 +1075,15 @@
    },
    "held": false,
    "price": {
-    "last": 148.82,
-    "day_pct": -0.2,
-    "d5_pct": -2.6,
-    "m1_pct": -0.7,
+    "last": 146.36,
+    "day_pct": -1.9,
+    "d5_pct": -4.2,
+    "m1_pct": -2.4,
     "hi_1m": 158.9,
     "lo_1m": 144.72,
-    "off_high_pct": -6.3,
-    "range_pos": 0.29,
-    "vol_ratio": 0.0
+    "off_high_pct": -7.9,
+    "range_pos": 0.12,
+    "vol_ratio": 0.5
    },
    "news": [
     {
@@ -1104,7 +1104,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -1119,15 +1119,15 @@
    },
    "held": false,
    "price": {
-    "last": 198.39,
-    "day_pct": 0.2,
-    "d5_pct": 0.9,
-    "m1_pct": 7.3,
+    "last": 196.64,
+    "day_pct": -0.7,
+    "d5_pct": -0.0,
+    "m1_pct": 6.4,
     "hi_1m": 199.88,
     "lo_1m": 174.26,
-    "off_high_pct": -0.7,
-    "range_pos": 0.94,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.6,
+    "range_pos": 0.87,
+    "vol_ratio": 0.1
    },
    "news": [
     {
@@ -1148,7 +1148,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -1163,15 +1163,15 @@
    },
    "held": true,
    "price": {
-    "last": 124.03,
-    "day_pct": 2.8,
-    "d5_pct": 6.1,
-    "m1_pct": 22.5,
-    "hi_1m": 124.44,
+    "last": 123.55,
+    "day_pct": 2.4,
+    "d5_pct": 5.6,
+    "m1_pct": 22.0,
+    "hi_1m": 126.23,
     "lo_1m": 99.03,
-    "off_high_pct": -0.3,
-    "range_pos": 0.98,
-    "vol_ratio": 0.1
+    "off_high_pct": -2.1,
+    "range_pos": 0.9,
+    "vol_ratio": 1.1
    },
    "news": []
   },
@@ -1186,7 +1186,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -1201,15 +1201,15 @@
    },
    "held": false,
    "price": {
-    "last": 173.53,
-    "day_pct": -0.5,
-    "d5_pct": -0.7,
-    "m1_pct": 3.2,
+    "last": 171.46,
+    "day_pct": -1.7,
+    "d5_pct": -1.9,
+    "m1_pct": 2.0,
     "hi_1m": 181.66,
     "lo_1m": 163.5,
-    "off_high_pct": -4.5,
-    "range_pos": 0.55,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.6,
+    "range_pos": 0.44,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -1230,7 +1230,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Communication",
-   "sector_room_usd": 1520,
+   "sector_room_usd": 1512,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1245,15 +1245,15 @@
    },
    "held": false,
    "price": {
-    "last": 135.88,
-    "day_pct": 0.3,
-    "d5_pct": 2.8,
-    "m1_pct": 5.7,
+    "last": 134.65,
+    "day_pct": -0.6,
+    "d5_pct": 1.9,
+    "m1_pct": 4.7,
     "hi_1m": 136.6,
     "lo_1m": 123.61,
-    "off_high_pct": -0.5,
-    "range_pos": 0.94,
-    "vol_ratio": 0.0
+    "off_high_pct": -1.4,
+    "range_pos": 0.85,
+    "vol_ratio": 0.2
    },
    "news": [
     {
@@ -1284,7 +1284,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -1299,15 +1299,15 @@
    },
    "held": false,
    "price": {
-    "last": 10.98,
-    "day_pct": 1.1,
-    "d5_pct": 0.5,
-    "m1_pct": 34.0,
-    "hi_1m": 11.43,
+    "last": 10.89,
+    "day_pct": 0.2,
+    "d5_pct": -0.3,
+    "m1_pct": 32.9,
+    "hi_1m": 11.62,
     "lo_1m": 7.62,
-    "off_high_pct": -3.9,
-    "range_pos": 0.88,
-    "vol_ratio": 0.0
+    "off_high_pct": -6.2,
+    "range_pos": 0.82,
+    "vol_ratio": 1.0
    },
    "news": []
   },
@@ -1322,7 +1322,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Communication",
-   "sector_room_usd": 1520,
+   "sector_room_usd": 1512,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -1337,30 +1337,30 @@
    },
    "held": true,
    "price": {
-    "last": 714.65,
-    "day_pct": -1.0,
-    "d5_pct": -2.4,
-    "m1_pct": 13.0,
+    "last": 701.21,
+    "day_pct": -2.9,
+    "d5_pct": -4.2,
+    "m1_pct": 10.9,
     "hi_1m": 744.51,
     "lo_1m": 622.56,
-    "off_high_pct": -4.0,
-    "range_pos": 0.76,
-    "vol_ratio": 0.1
+    "off_high_pct": -5.8,
+    "range_pos": 0.64,
+    "vol_ratio": 0.7
    },
    "news": [
     {
      "when": "Dec 30",
+     "headline": "New Details Emerge Regarding Meta's 'Project Vellum' AI Training Initiative",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 30",
+     "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+     "source": "fiscal.ai"
+    },
+    {
+     "when": "Dec 30",
      "headline": "Meta Platforms to Pay Italian Data Privacy Fine After Dropping Legal Challenge",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 29",
-     "headline": "Meta CEO to Testify Before U.S. House Panel on AI",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 29",
-     "headline": "Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion",
      "source": "fiscal.ai"
     }
    ]
@@ -1376,7 +1376,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Materials",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1391,15 +1391,15 @@
    },
    "held": false,
    "price": {
-    "last": 41.75,
-    "day_pct": -2.4,
-    "d5_pct": 2.2,
-    "m1_pct": 12.5,
+    "last": 42.05,
+    "day_pct": -1.7,
+    "d5_pct": 3.0,
+    "m1_pct": 13.3,
     "hi_1m": 45.38,
     "lo_1m": 31.65,
-    "off_high_pct": -8.0,
-    "range_pos": 0.74,
-    "vol_ratio": 0.0
+    "off_high_pct": -7.3,
+    "range_pos": 0.76,
+    "vol_ratio": 0.7
    },
    "news": []
   },
@@ -1414,7 +1414,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Communication",
-   "sector_room_usd": 1520,
+   "sector_room_usd": 1512,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -1429,15 +1429,15 @@
    },
    "held": true,
    "price": {
-    "last": 62.39,
-    "day_pct": -1.0,
-    "d5_pct": -1.3,
-    "m1_pct": 1.4,
+    "last": 62.33,
+    "day_pct": -1.1,
+    "d5_pct": -1.4,
+    "m1_pct": 1.3,
     "hi_1m": 65.75,
     "lo_1m": 57.94,
-    "off_high_pct": -5.1,
-    "range_pos": 0.57,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.2,
+    "range_pos": 0.56,
+    "vol_ratio": 0.4
    },
    "news": [
     {
@@ -1468,7 +1468,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -1483,15 +1483,15 @@
    },
    "held": false,
    "price": {
-    "last": 527.68,
-    "day_pct": 3.9,
-    "d5_pct": 7.0,
-    "m1_pct": 30.7,
-    "hi_1m": 529.5,
+    "last": 519.87,
+    "day_pct": 2.4,
+    "d5_pct": 5.5,
+    "m1_pct": 28.8,
+    "hi_1m": 535.64,
     "lo_1m": 386.47,
-    "off_high_pct": -0.3,
-    "range_pos": 0.99,
-    "vol_ratio": 0.0
+    "off_high_pct": -2.9,
+    "range_pos": 0.89,
+    "vol_ratio": 0.5
    },
    "news": [
     {
@@ -1517,7 +1517,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Unknown",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Micha Stocks": {
      "sentiment": "bullish",
@@ -1532,15 +1532,15 @@
    },
    "held": false,
    "price": {
-    "last": 159.12,
-    "day_pct": 6.5,
-    "d5_pct": 13.3,
-    "m1_pct": 36.2,
-    "hi_1m": 159.19,
+    "last": 162.42,
+    "day_pct": 8.7,
+    "d5_pct": 15.7,
+    "m1_pct": 39.0,
+    "hi_1m": 167.09,
     "lo_1m": 97.12,
-    "off_high_pct": -0.0,
-    "range_pos": 1.0,
-    "vol_ratio": 0.0
+    "off_high_pct": -2.8,
+    "range_pos": 0.93,
+    "vol_ratio": 1.2
    },
    "news": []
   },
@@ -1555,7 +1555,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "RealEstate",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -1570,15 +1570,15 @@
    },
    "held": false,
    "price": {
-    "last": 22.25,
-    "day_pct": 0.1,
-    "d5_pct": 0.4,
-    "m1_pct": 5.7,
+    "last": 22.06,
+    "day_pct": -0.8,
+    "d5_pct": -0.5,
+    "m1_pct": 4.8,
     "hi_1m": 22.84,
     "lo_1m": 20.69,
-    "off_high_pct": -2.6,
-    "range_pos": 0.73,
-    "vol_ratio": 0.0
+    "off_high_pct": -3.4,
+    "range_pos": 0.64,
+    "vol_ratio": 0.5
    },
    "news": []
   },
@@ -1593,7 +1593,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "RealEstate",
-   "sector_room_usd": 3000,
+   "sector_room_usd": 2979,
    "views": {
     "Table Four + HaShor HaZoem (The Angry Bull)": {
      "sentiment": "bullish",
@@ -1608,15 +1608,15 @@
    },
    "held": false,
    "price": {
-    "last": 225.38,
-    "day_pct": 0.1,
-    "d5_pct": 1.7,
-    "m1_pct": -3.4,
+    "last": 222.85,
+    "day_pct": -1.0,
+    "d5_pct": 0.6,
+    "m1_pct": -4.5,
     "hi_1m": 234.51,
     "lo_1m": 216.1,
-    "off_high_pct": -3.9,
-    "range_pos": 0.5,
-    "vol_ratio": 0.0
+    "off_high_pct": -5.0,
+    "range_pos": 0.37,
+    "vol_ratio": 0.6
    },
    "news": [
     {
@@ -1642,7 +1642,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 1041,
+   "sector_room_usd": 1043,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bullish",
@@ -1657,17 +1657,22 @@
    },
    "held": true,
    "price": {
-    "last": 58.76,
-    "day_pct": -0.2,
-    "d5_pct": -3.5,
-    "m1_pct": -10.7,
+    "last": 58.08,
+    "day_pct": -1.4,
+    "d5_pct": -4.7,
+    "m1_pct": -11.8,
     "hi_1m": 67.08,
     "lo_1m": 56.14,
-    "off_high_pct": -12.4,
-    "range_pos": 0.24,
-    "vol_ratio": 0.0
+    "off_high_pct": -13.4,
+    "range_pos": 0.18,
+    "vol_ratio": 0.5
    },
    "news": [
+    {
+     "when": "Dec 30",
+     "headline": "Darden Restaurants Expands Food Delivery Partnership with Uber",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 30",
      "headline": "Rosenblatt Adjusts Price Target on Uber Technologies to $90 From $95",
@@ -1676,11 +1681,6 @@
     {
      "when": "Dec 29",
      "headline": "Kingdom Holding Company Divests Stake in Uber Technologies, Inc.",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 28",
-     "headline": "Upcoming Bellwether Trial Set for Uber Passenger Sexual Assault Litigation",
      "source": "fiscal.ai"
     }
    ]
@@ -1696,7 +1696,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "Technology",
-   "sector_room_usd": 178,
+   "sector_room_usd": 191,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bearish",
@@ -1711,15 +1711,15 @@
    },
    "held": true,
    "price": {
-    "last": 275.77,
-    "day_pct": 4.8,
-    "d5_pct": 8.8,
-    "m1_pct": 17.2,
-    "hi_1m": 278.23,
+    "last": 271.25,
+    "day_pct": 3.1,
+    "d5_pct": 7.0,
+    "m1_pct": 15.3,
+    "hi_1m": 280.57,
     "lo_1m": 222.34,
-    "off_high_pct": -0.9,
-    "range_pos": 0.96,
-    "vol_ratio": 0.1
+    "off_high_pct": -3.3,
+    "range_pos": 0.84,
+    "vol_ratio": 0.7
    },
    "news": [
     {
@@ -1750,7 +1750,7 @@
    "strong_single": false,
    "strong_voices": [],
    "sector": "ConsumerDiscretionary",
-   "sector_room_usd": 1041,
+   "sector_room_usd": 1043,
    "views": {
     "Joseph Carlson Show": {
      "sentiment": "bearish",
@@ -1765,17 +1765,22 @@
    },
    "held": true,
    "price": {
-    "last": 388.88,
-    "day_pct": 1.2,
-    "d5_pct": -0.8,
-    "m1_pct": -5.9,
+    "last": 384.48,
+    "day_pct": 0.1,
+    "d5_pct": -2.0,
+    "m1_pct": -7.0,
     "hi_1m": 430.41,
     "lo_1m": 343.66,
-    "off_high_pct": -9.6,
-    "range_pos": 0.52,
-    "vol_ratio": 0.0
+    "off_high_pct": -10.7,
+    "range_pos": 0.47,
+    "vol_ratio": 0.4
    },
    "news": [
+    {
+     "when": "Dec 30",
+     "headline": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
+     "source": "fiscal.ai"
+    },
     {
      "when": "Dec 29",
      "headline": "NHTSA Opens Engineering Analysis into Tesla Door Handles",
@@ -1784,11 +1789,6 @@
     {
      "when": "Dec 29",
      "headline": "Judge Closes Tesla-Musk SEC Settlement Fund",
-     "source": "fiscal.ai"
-    },
-    {
-     "when": "Dec 28",
-     "headline": "Tesla to Develop 12-Seater Electric Van for Boring Company Tunnel",
      "source": "fiscal.ai"
     }
    ]
