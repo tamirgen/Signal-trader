@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-30T21:19:58.664810+00:00",
- "market_open": false,
- "today": "2026-12-30",
+ "updated_at": "2026-12-31T14:36:13.301083+00:00",
+ "market_open": true,
+ "today": "2026-12-31",
  "account": {
-  "equity": 9952.0,
-  "last_equity": 9967.922306274078,
-  "cash": 3229.744133,
-  "buying_power": 3229.744133,
-  "long_mv": 6722.26,
+  "equity": 9927.449999999997,
+  "last_equity": 9953.682379336678,
+  "cash": 3229.739346999997,
+  "buying_power": 3229.739346999997,
+  "long_mv": 6697.71,
   "short_mv": 0.0,
   "budget": 10000.0,
-  "raw_equity": 101155.57
+  "raw_equity": 101131.02
  },
  "positions": [
   {
@@ -18,130 +18,130 @@
    "side": "long",
    "qty": 5.212029604,
    "avg_entry": 95.93,
-   "last": 124.47,
-   "value": 648.741325,
-   "pnl": 148.751325,
-   "day_pct": 0.03175
+   "last": 123.83,
+   "value": 645.405626,
+   "pnl": 145.415626,
+   "day_pct": -0.00378
   },
   {
    "symbol": "CRWD",
    "side": "long",
    "qty": 2.350239729,
    "avg_entry": 212.74,
-   "last": 272.75,
-   "value": 641.027886,
-   "pnl": 141.037886,
-   "day_pct": 0.03656
+   "last": 273.05,
+   "value": 641.732958,
+   "pnl": 141.742958,
+   "day_pct": 0.00349
   },
   {
    "symbol": "QQQ",
    "side": "long",
    "qty": 0.782040854,
    "avg_entry": 639.34,
-   "last": 669.45,
-   "value": 523.53725,
-   "pnl": 23.54725,
-   "day_pct": -0.00781
+   "last": 665.78,
+   "value": 520.66716,
+   "pnl": 20.67716,
+   "day_pct": -0.00575
   },
   {
    "symbol": "BRK.B",
    "side": "long",
    "qty": 0.860885076,
    "avg_entry": 580.786,
-   "last": 591.36,
-   "value": 509.092999,
-   "pnl": 9.102999,
-   "day_pct": 0.00081
+   "last": 588.965,
+   "value": 507.031179,
+   "pnl": 7.041179,
+   "day_pct": -0.00405
   },
   {
    "symbol": "NFLX",
    "side": "long",
    "qty": 8.002400768,
    "avg_entry": 62.48,
-   "last": 62.19,
-   "value": 497.669304,
-   "pnl": -2.320696,
-   "day_pct": -0.01333
+   "last": 62.015,
+   "value": 496.268884,
+   "pnl": -3.721116,
+   "day_pct": -0.00425
   },
   {
    "symbol": "AVGO",
    "side": "long",
    "qty": 1.264184433,
    "avg_entry": 395.504,
-   "last": 393.34,
-   "value": 497.254305,
-   "pnl": -2.735695,
-   "day_pct": -0.01166
+   "last": 389.195,
+   "value": 492.01426,
+   "pnl": -7.97574,
+   "day_pct": -0.01142
   },
   {
    "symbol": "AMZN",
    "side": "long",
    "qty": 1.821231614,
    "avg_entry": 274.534,
-   "last": 271.7815,
-   "value": 494.97706,
-   "pnl": -5.01294,
-   "day_pct": -0.00806
-  },
-  {
-   "symbol": "SMH",
-   "side": "long",
-   "qty": 1.122160876,
-   "avg_entry": 445.56,
-   "last": 436.6753,
-   "value": 490.019937,
-   "pnl": -9.970063,
-   "day_pct": -0.01656
+   "last": 269.63,
+   "value": 491.05868,
+   "pnl": -8.93132,
+   "day_pct": -0.00813
   },
   {
    "symbol": "TSLA",
    "side": "long",
    "qty": 1.264529737,
    "avg_entry": 395.396,
-   "last": 387.3,
-   "value": 489.752367,
-   "pnl": -10.237633,
-   "day_pct": 0.00796
+   "last": 388.28,
+   "value": 490.991606,
+   "pnl": -8.998394,
+   "day_pct": 0.00191
   },
   {
    "symbol": "GOOGL",
    "side": "long",
    "qty": 1.730117096,
    "avg_entry": 288.992,
-   "last": 281.78,
-   "value": 487.512395,
-   "pnl": -12.477605,
-   "day_pct": -0.0132
+   "last": 281.23,
+   "value": 486.560831,
+   "pnl": -13.429169,
+   "day_pct": -0.00291
   },
   {
-   "symbol": "META",
+   "symbol": "SMH",
    "side": "long",
-   "qty": 0.687840659,
-   "avg_entry": 726.898,
-   "last": 704.95,
-   "value": 484.893273,
-   "pnl": -15.096726,
-   "day_pct": -0.02371
+   "qty": 1.122160876,
+   "avg_entry": 445.56,
+   "last": 433.59,
+   "value": 486.557734,
+   "pnl": -13.432266,
+   "day_pct": -0.00812
   },
   {
    "symbol": "MELI",
    "side": "long",
    "qty": 0.329394139,
    "avg_entry": 1517.908,
-   "last": 1465.0,
-   "value": 482.562414,
-   "pnl": -17.427585,
-   "day_pct": -0.0192
+   "last": 1465.785,
+   "value": 482.820988,
+   "pnl": -17.169011,
+   "day_pct": 0.00052
+  },
+  {
+   "symbol": "META",
+   "side": "long",
+   "qty": 0.687840659,
+   "avg_entry": 726.898,
+   "last": 700.92,
+   "value": 482.121275,
+   "pnl": -17.868724,
+   "day_pct": -0.00606
   },
   {
    "symbol": "UBER",
    "side": "long",
    "qty": 8.176451349,
    "avg_entry": 61.15,
-   "last": 58.12,
-   "value": 475.215352,
-   "pnl": -24.774648,
-   "day_pct": -0.01257
+   "last": 58.03,
+   "value": 474.479472,
+   "pnl": -25.510528,
+   "day_pct": -0.00412
   }
  ],
  "halt": null,
@@ -156,12 +156,12 @@
   "max_positions": 20,
   "max_sector_pct": 0.6
  },
- "spy": 729.58,
+ "spy": 726.18,
  "window": {
   "state": "running",
-  "day": 26,
+  "day": 27,
   "days_total": 60,
-  "days_left": 34,
+  "days_left": 33,
   "start": "2026-12-04",
   "end": "2027-02-02"
  },
@@ -177,19 +177,19 @@
  },
  "summary": {
   "budget": 10000.0,
-  "nav": 9952.0,
-  "equity": 9952.0,
-  "cash": 3229.744133,
-  "put_to_work": 6722.255867,
+  "nav": 9927.449999999997,
+  "equity": 9927.449999999997,
+  "cash": 3229.739346999997,
+  "put_to_work": 6697.710653,
   "capital": 6770.199105000001,
   "baseline_equity": 10000.0,
-  "active_pnl": -48.0,
-  "active_ret": -0.007089894884265741,
-  "passive_value": 6731.948078040934,
-  "passive_pnl": -38.25102695906662,
-  "passive_ret": -0.005649911674062445,
-  "diff": -9.748973040933379,
-  "diff_ret": -0.0014399832102032955,
+  "active_pnl": -72.55000000000291,
+  "active_ret": -0.010716080705281253,
+  "passive_value": 6700.575749488425,
+  "passive_pnl": -69.62335551157594,
+  "passive_ret": -0.010283797334727859,
+  "diff": -2.926644488426973,
+  "diff_ret": -0.00043228337055339384,
   "avg_net_exposure": null,
   "matched_ret": null,
   "matched_pnl": null,
@@ -323,6 +323,13 @@
    "spy": -38.25,
    "ours_pct": -0.007089893947003043,
    "spy_pct": -0.00564975923901805
+  },
+  {
+   "date": "2026-12-31",
+   "ours": -72.54,
+   "spy": -69.62,
+   "ours_pct": -0.01071460222740835,
+   "spy_pct": -0.01028330034563233
   }
  ]
 }
