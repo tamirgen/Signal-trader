@@ -31814,5 +31814,102 @@
     "speakers": "Micha"
    }
   ]
+ },
+ {
+  "id": "masters-in-business-2026-12-31-6b73",
+  "podcast": "Masters in Business",
+  "source": "Masters in Business",
+  "date": "2026-12-31",
+  "title": "Wealth Care and Investing for Women: Masters in Business with Sylvia Kwan",
+  "url": "https://omny.fm/shows/masters-in-business/wealth-care-and-investing-for-women-masters-in-business-with-sylvia-kwan",
+  "transcript_source": "feed transcript",
+  "savedAt": 1798751490733,
+  "summary": "Barry Ritholtz interviews Ellevest CEO Sylvia Kwan about investing for women, who she describes as risk-aware rather than risk-averse and focused on goals rather than beating the S&P 500. Kwan explains that Ellevest sold its digital robo business to Betterment so it could focus on private wealth, citing the great wealth transfer flowing first to widows. The firm leans heavily into private markets, much of it income- or distribution-focused, as a vehicle for impact investing. Her main market view is that US investors are under-diversified internationally because of home-country bias, and she expects values-based investing flows to grow over time.",
+  "themes": [
+   {
+    "theme": "Great wealth transfer flowing first to women/widows",
+    "market_impact": "Could shift asset flows toward goals-based, values-aligned and impact strategies over the long term."
+   },
+   {
+    "theme": "Growth and democratization of private markets",
+    "market_impact": "Easier access to private equity, private credit, real assets and venture for high-net-worth investors; education is the key hurdle."
+   },
+   {
+    "theme": "Home-country bias among US investors",
+    "market_impact": "Argues for greater allocation to developed and emerging international equities."
+   },
+   {
+    "theme": "Wealth care vs. wealth management",
+    "market_impact": "Advisors prioritize client well-being over pure return maximization, e.g., paying off low-rate mortgages."
+   },
+   {
+    "theme": "Long-term diversified investing over tactical trading",
+    "market_impact": "Treats short-term factors like elections, rates and the AI trade as noise; no tactical shifts."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "multi-year, ongoing",
+    "event": "Great wealth transfer (~$68-127 trillion) passing to surviving spouses and then the next generation",
+    "related_assets": "Impact/ESG investing, private markets, wealth management firms"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "International equities (developed and emerging markets)",
+    "sentiment": "bullish",
+    "speaker": "Sylvia Kwan",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "VXUS, EFA, EEM",
+    "catalyst_date": "",
+    "reasoning": "Average US investors suffer from home-country bias after a long period of US outperformance and are under-diversified outside the US.",
+    "quote": "I do believe that the average U.S. investor is not diversified enough outside of the U.S.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Private markets (private equity, private debt, real assets, venture)",
+    "sentiment": "bullish",
+    "speaker": "Sylvia Kwan",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "asset class",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "She believes private investments add true diversification and competitive returns alongside impact, with many holdings distributing income regularly.",
+    "quote": "we do lean very heavily into the private markets",
+    "timestamp": ""
+   },
+   {
+    "asset": "Impact / values-based (ESG) investing flows",
+    "sentiment": "bullish",
+    "speaker": "Sylvia Kwan",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "Great wealth transfer",
+    "reasoning": "Widows and next-generation heirs want to invest intentionally, and she expects their inflows to drive a major shift even though industry flows have lagged.",
+    "quote": "I agree that we haven't seen like a huge inflow. I think it will come with time.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2026-12-31T21:00:00+00:00",
+  "retrieved_at": "2026-12-31T21:11:30+00:00",
+  "transcript_sha256": "441a18694dcd952d0d61993fd3e06e53536b3fcd7e631a27264d523af505d611",
+  "theme_ideas": []
  }
 ]
