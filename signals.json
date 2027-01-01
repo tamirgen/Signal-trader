@@ -31911,5 +31911,1435 @@
   "retrieved_at": "2026-12-31T21:11:30+00:00",
   "transcript_sha256": "441a18694dcd952d0d61993fd3e06e53536b3fcd7e631a27264d523af505d611",
   "theme_ideas": []
+ },
+ {
+  "id": "table-four-2027-01-01-7c76",
+  "podcast": "Table Four",
+  "source": "Podcasts",
+  "date": "2027-01-01",
+  "title": "פרק 88: יהלומים לא לנצח, נתונים משוכפלים במחקר, הפושט התאגידי של וול סטריט והקאמבק של קודאק",
+  "url": "https://podcasters.spotify.com/pod/show/table49/episodes/88-e3vh2gb",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798814259543,
+  "summary": "Gili Beiman and Yehonatan Adiri argue that lab-grown diamonds, now in 61% of US engagement rings, have broken the natural-diamond cartel. Anglo American is reportedly looking to sell De Beers for about $750M, and Botswana is bidding to buy it anyway. They discuss Icahn Enterprises' collapse after the Hindenburg report, including a $1.4B debt payment due May 15 against about $900M in cash. They cover the sharp rally in Kodak (+50%) and Xerox (+150%) on a thesis that cyber fears push institutions back to paper and microfilm, record-high cybersecurity stocks, GLP-1 drugs pushing packaged-food companies private, OPEC fragmenting, and the US National Space Security Strategy with its push for HALEU nuclear fuel.",
+  "themes": [
+   {
+    "theme": "Technology disruption of natural diamonds",
+    "market_impact": "Lab-grown stones sell for about 17x less than natural ones and are indistinguishable by eye. De Beers' value has collapsed from roughly $18B to a reported $750M sale price, and diamond-dependent Botswana and Israel's diamond exchange are badly hurt."
+   },
+   {
+    "theme": "AI-driven cyber risk and a return to offline records",
+    "market_impact": "Cybersecurity stocks are at all-time highs, spending is effectively mandated by regulation, and Kodak (microfilm) and Xerox (printers) have rallied speculatively. Adiri expects an 'AI Chernobyl' event."
+   },
+   {
+    "theme": "GLP-1 drugs pressuring packaged food",
+    "market_impact": "Cereal and snack companies are going private (Kellogg pieces bought by Mars and Ferrero), and McDonald's is cited as struggling with falling demand."
+   },
+   {
+    "theme": "Cartel breakdown in oil",
+    "market_impact": "With the UAE leaving OPEC, the hosts see the cartel fragmenting and oil prices falling."
+   },
+   {
+    "theme": "Militarization of space and US nuclear push",
+    "market_impact": "The new US space security strategy calls for a lunar reactor, giving government support to HALEU enriched-uranium production for SMRs and space missions."
+   },
+   {
+    "theme": "Activist and short-seller discipline",
+    "market_impact": "Short reports such as Hindenburg's on Icahn Enterprises and Muddy Waters' on Luckin Coffee can crater stocks 90%+. The hosts see this discipline as healthy for markets overall."
+   },
+   {
+    "theme": "AI exposing research fraud",
+    "market_impact": "AI tools are cheaply detecting duplicated data in published papers, undermining peer review and possibly clinical findings. This has implications for pharma and for AI firms like Anthropic."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "2027-05-15",
+    "event": "Icahn Enterprises must repay a $1.4B loan with about $900M in cash on hand; bankruptcy risk if it cannot.",
+    "related_assets": "IEP"
+   },
+   {
+    "date": "pending",
+    "event": "Anglo American's reported sale of De Beers for about $750M, with Botswana bidding for control.",
+    "related_assets": "De Beers, Anglo American, natural diamonds"
+   },
+   {
+    "date": "coming days",
+    "event": "Trump's national security team deciding whether to strike Iran, with possible Hormuz disruption.",
+    "related_assets": "Oil, shipping"
+   },
+   {
+    "date": "coming months",
+    "event": "Possible developments in Cuba that could let Sherritt International resume cobalt production; private equity firms are bidding for the company.",
+    "related_assets": "Sherritt International, cobalt"
+   },
+   {
+    "date": "unspecified",
+    "event": "Any bank, regulator or insurer mandating paper or microfilm backups as a cyber requirement.",
+    "related_assets": "KODK, XRX"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Natural diamonds / De Beers",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "high",
+    "horizon": "long",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Lab-grown diamonds make natural stones a commoditized product, like aluminum after electrolysis. He rejects the view that this is a cyclical downturn.",
+    "quote": "יש אנשים שמניחים שיש פה אלמנט ציקליקלי, אני לא חושב, אני חושב שזה הסוף.",
+    "timestamp": ""
+   },
+   {
+    "asset": "De Beers / natural diamond cartel",
+    "sentiment": "bearish",
+    "speaker": "Gili Beiman",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "61% of US engagement rings now use lab diamonds, which cost about 17x less. De Beers' value has fallen from $18B to a reported $750M, and he calls Botswana's purchase a 'falling knife'.",
+    "quote": "אני לא יודע יש לך מושג אדירי למה לקנות סכין נופלת שכזו?",
+    "timestamp": ""
+   },
+   {
+    "asset": "Icahn Enterprises",
+    "sentiment": "bearish",
+    "speaker": "Gili Beiman",
+    "confidence": "high",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "IEP",
+    "catalyst_date": "2027-05-15",
+    "reasoning": "Hindenburg exposed a dividend structure funded by new money and share dilution, and the stock is down 94%. A $1.4B loan is due May 15 against about $900M in cash, risking bankruptcy.",
+    "quote": "ואם לא ימצא דרך להחזיר את החוב א הוא יפשוט רגל",
+    "timestamp": ""
+   },
+   {
+    "asset": "Kodak",
+    "sentiment": "mixed",
+    "speaker": "Gili Beiman",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "KODK",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The stock rose 50% in three weeks on speculation that cyber fears will drive demand for microfilm, where Kodak is now the sole producer. He calls it the 'rumor' stage and explicitly disclaims any recommendation.",
+    "quote": "מנית קודאק שהייתה עד היום מעניינת בערך כמו בערך כמו שווארמה בכנס של טבעונים עולה בשלושת השבועות האחרונים ב50%",
+    "timestamp": ""
+   },
+   {
+    "asset": "Xerox",
+    "sentiment": "mixed",
+    "speaker": "Gili Beiman",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "XRX",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The stock jumped 150% in two weeks on the thesis that banks may print account records as a cyber backup and order printers. He presents this as investors' speculation, not his own recommendation.",
+    "quote": "וזירוס עולה ב150% בשבועיים",
+    "timestamp": ""
+   },
+   {
+    "asset": "Paper / printing as a cyber backup (Xerox thesis)",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "XRX",
+    "catalyst_date": "",
+    "reasoning": "Printed records can be forged, so returning to paper won't solve the problem. He finds microfilm more interesting because it is chemically controlled and hard to fake.",
+    "quote": "הנקודה השלישית אני חושב שזה לא יספיק לחזור לנייר",
+    "timestamp": ""
+   },
+   {
+    "asset": "Microfilm (Kodak)",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "KODK",
+    "catalyst_date": "",
+    "reasoning": "Microfilm is hard to forge and its process can be controlled by the company, making it more relevant than paper in an era of AI cyber threats.",
+    "quote": "דווקא מיקרופילם יותר מעניין בהקשר הזה",
+    "timestamp": ""
+   },
+   {
+    "asset": "Cybersecurity stocks",
+    "sentiment": "bullish",
+    "speaker": "Gili Beiman",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "CIBR, HACK",
+    "catalyst_date": "",
+    "reasoning": "Cyber stocks are at all-time highs, and no CEO will cut cyber spending over the next decade given the threat environment.",
+    "quote": "מניות הסייבר הם בשיא של כל הזמנים הסיבה היא ברורה",
+    "timestamp": ""
+   },
+   {
+    "asset": "Cybersecurity spending",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Regulatory requirements keep rising and force software purchases, creating a growing pool of spending. He cautions that current architectures were built to satisfy regulators rather than for the AI era.",
+    "quote": "תקינה שרק הולכת ועולה מהסיבה שחברות הסייבר רווחיות כל כך",
+    "timestamp": ""
+   },
+   {
+    "asset": "Anthropic",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Reports that its desktop app extracts sensitive user data and IP made for a very bad week. He wonders how this will reflect in its valuation.",
+    "quote": "השבוע היה שבוע רע מאוד לאנתרופיקס",
+    "timestamp": ""
+   },
+   {
+    "asset": "Anthropic",
+    "sentiment": "bullish",
+    "speaker": "Gili Beiman",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "private company",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He is convinced nothing can slow the company down.",
+    "quote": "לאנתרופיק לא יקרה כלום.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Packaged food / cereal companies",
+    "sentiment": "bearish",
+    "speaker": "Gili Beiman",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Cereal companies are becoming cash cows with no upside for public markets and are being taken private, like sports teams.",
+    "quote": "אלה מפסיקים להיות עסקים שמעניינים לבורסה מהטעם הפשוט שאין כנראה אפסייד",
+    "timestamp": ""
+   },
+   {
+    "asset": "Food, snack and sugary-drink companies",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "GLP-1 drugs like Ozempic are hurting demand for cereals, snacks and sugary drinks, pushing these companies to go private.",
+    "quote": "חלק גדול ממה שמשפיע הזה זה הGLP זה האוזמפיק שפוגע בביצועים של החברות האלו",
+    "timestamp": ""
+   },
+   {
+    "asset": "McDonald's",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MCD",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He cites McDonald's as struggling to cope with declining demand linked to GLP-1 drugs.",
+    "quote": "ראינו את חברת מקדונלד מתקשה להתמודד עם הדינמיקה של ירידה בביקושים",
+    "timestamp": ""
+   },
+   {
+    "asset": "Oil / OPEC",
+    "sentiment": "bearish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "USO",
+    "catalyst_date": "",
+    "reasoning": "The OPEC cartel is falling apart after the UAE's exit and the Gulf's fragmentation, and he notes the barrel price is falling.",
+    "quote": "אנחנו חיים בעידן של קרטל שמתפרק לנו מול העיניים",
+    "timestamp": ""
+   },
+   {
+    "asset": "HALEU enriched uranium / SMR nuclear",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "LEU",
+    "catalyst_date": "",
+    "reasoning": "The US space strategy's lunar reactor directive is another government push for HALEU production, which is also needed by the small modular reactor industry.",
+    "quote": "הוא בעצם גם עוד דחיפה מהממשל לייצור של מה שנקרא HLEUs",
+    "timestamp": ""
+   },
+   {
+    "asset": "Space / space defense",
+    "sentiment": "bullish",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The weaponization of space is becoming fact, and the US administration acts on its published strategies. SpaceX's cheap payload capacity underpins US dominance of space.",
+    "quote": "שימו לב, סיגנל חשוב, כל מי שמתעסק בחלל, אנחנו מתקרבים שבוע אחרי שבוע להפסקת הניטרליות של החלל",
+    "timestamp": ""
+   },
+   {
+    "asset": "Sherritt International (cobalt)",
+    "sentiment": "mixed",
+    "speaker": "Yehonatan Adiri",
+    "confidence": "low",
+    "horizon": "medium",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "coming months (Cuba developments)",
+    "reasoning": "US sanctions on Cuba pushed the company near insolvency, but two private equity firms are now bidding for it. Events in Cuba could let it resume cobalt production.",
+    "quote": "2º Private אקוויטיים גדולים עכשיו מתחרים על רכישת שארית",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2027-01-01T05:00:00+00:00",
+  "retrieved_at": "2027-01-01T14:37:39+00:00",
+  "transcript_sha256": "73214d648c50c1523a5e1aa3b7c469b850b6f7ac7a1e57bcfacbd7769fa7a41d",
+  "theme_ideas": [
+   {
+    "theme": "cybersecurity",
+    "event": "AI-enabled cyber threats and ever-tighter regulatory requirements are pushing cybersecurity spending up, with the sector at all-time highs.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "AI-enabled attacks and possible 'AI Chernobyl' event -> regulators and boards require more security spending -> recurring revenue growth for security platforms",
+    "invalidation": "Enterprise security budgets flatten or are cut, or large vendors report slowing annual recurring revenue growth despite the threat backdrop.",
+    "picks": [
+     "CIBR",
+     "CRWD"
+    ],
+    "speakers": "Gili Beiman, Yehonatan Adiri"
+   },
+   {
+    "theme": "nuclear_uranium",
+    "event": "The new US National Space Security Strategy calls for a lunar reactor, adding another government push for domestic HALEU enriched-uranium production that SMRs also need.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Space strategy directive for a lunar reactor -> federal support and contracts for HALEU enrichment -> demand for the domestic enricher and the wider nuclear fuel chain",
+    "invalidation": "No funding or contracts follow the strategy, or HALEU programs are delayed or cut in budgets.",
+    "picks": [
+     "URA",
+     "LEU"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "airlines_transport",
+    "event": "OPEC is fragmenting after the UAE's exit, and the hosts note oil prices are falling as cartel discipline breaks down.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "UAE leaves OPEC and Gulf producers fragment -> more supply and weaker prices -> lower jet fuel costs lift airline margins",
+    "invalidation": "A US strike on Iran or a Hormuz disruption sends oil sharply higher, or the remaining OPEC members reimpose output cuts.",
+    "picks": [
+     "JETS",
+     "DAL"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "defense_aerospace",
+    "event": "The US administration's new space security strategy signals the militarization of space, which it is expected to back with action and spending.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Published space security strategy -> budget allocations for space defense systems and satellites -> contracts for defense primes with space exposure",
+    "invalidation": "Space defense budget requests are not increased, or programs are cancelled or delayed.",
+    "picks": [
+     "XAR",
+     "NOC"
+    ],
+    "speakers": "Yehonatan Adiri"
+   },
+   {
+    "theme": "consumer_spending",
+    "event": "GLP-1 drugs are cutting demand for snacks, cereals, sugary drinks and fast food, pushing packaged-food companies to go private.",
+    "effect": "headwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Wider GLP-1 adoption -> lower calorie and snack consumption -> falling volumes at fast-food and snack companies such as McDonald's",
+    "invalidation": "GLP-1 uptake stalls, or fast-food and snack volumes stabilize or grow.",
+    "picks": [],
+    "speakers": "Yehonatan Adiri, Gili Beiman"
+   }
+  ]
+ },
+ {
+  "id": "micha-stocks-2026-12-31-feca",
+  "podcast": "Micha Stocks",
+  "source": "Podcasts",
+  "date": "2026-12-31",
+  "title": "נתתי ל-2026 ציון פחות מבינוני. אלה המספרים שמסבירים למה 📉",
+  "url": "https://podcasters.spotify.com/pod/show/micha-stocks--/episodes/-2026-e3vhfkl",
+  "transcript_source": "Deepgram speech-to-text (he)",
+  "savedAt": 1798814295177,
+  "summary": "Micha gives 2026 a below-average grade for US markets. The S&P 500 rose only 6% and the Nasdaq 100 about 8%, while the equal-weight RSP led at 13% because the megacaps lagged. Bitcoin fell 44%, silver 40% and gold 17%, while oil and energy were the best performers. He blames the volatility on Trump's tariffs, the Iran war and oil spike, and Fed Chair Warsh's rate hikes, along with market skepticism toward hyperscaler AI capex, a chip boom-and-bust, a roughly 20% drop in Nvidia tied to a Jensen Huang scandal, and a late-year cyber-stock rotation driven by AI-agent hacking. For 2027 he expects a very dramatic year. He is cautiously optimistic on double-digit earnings growth but warns of a cyber correction and Fed-driven stress.",
+  "themes": [
+   {
+    "theme": "Equal-weight beat cap-weight as the Magnificent 7 underperformed",
+    "market_impact": "Broad market breadth was healthier than the megacap-heavy indexes; RSP outperformed SPY."
+   },
+   {
+    "theme": "Market skepticism toward hyperscaler AI capex (~$1T)",
+    "market_impact": "The market punished Microsoft, Google, Meta and Oracle despite heavy AI infrastructure spending."
+   },
+   {
+    "theme": "Chip boom and bust",
+    "market_impact": "Semis went from +106% to about +32%; a looming export ban to China adds a headwind."
+   },
+   {
+    "theme": "AI-agent cyberattacks driving a cyber rotation",
+    "market_impact": "Cyber stocks roughly doubled late in the year; the speaker warns of a 2027 correction."
+   },
+   {
+    "theme": "Oil shock, inflation and Fed rate hikes under Warsh",
+    "market_impact": "Energy was the top sector; rate hikes pressured growth stocks and the market."
+   },
+   {
+    "theme": "Gold and bitcoin failed as hedges",
+    "market_impact": "Gold fell 17% and bitcoin 44% despite war and inflation."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Early 2027",
+    "event": "Chip export ban to China takes effect",
+    "related_assets": "Semiconductor stocks, NVDA, MU"
+   },
+   {
+    "date": "Weekend after 2026-12-31",
+    "event": "Possible US/Israeli strike on Iran",
+    "related_assets": "Oil, S&P 500"
+   },
+   {
+    "date": "2027",
+    "event": "New Democratic-controlled Congress; presidential cycle year 3",
+    "related_assets": "US equities"
+   },
+   {
+    "date": "2027",
+    "event": "Fed rate decisions under Warsh",
+    "related_assets": "US equities, bonds"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The stock fell over 20% in 2026 after Jensen's misconduct, and it is now very cheap on P/E. Still, the speaker says it could either stay in the doghouse or rise 200% in 2027, and nobody knows.",
+    "quote": "היום היא כמובן מאוד מאוד זולה במונחי פרייס טו earnings",
+    "timestamp": "12:41"
+   },
+   {
+    "asset": "Cybersecurity stocks",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "OKTA, PANW, FTNT, S, CRWD, NET",
+    "catalyst_date": "2027",
+    "reasoning": "Cyber stocks ran too far, too fast on AI-agent hacking fears. He expects a correction similar to the chip bust and urges viewers to protect themselves.",
+    "quote": "האם יהיה פה תיקון לדעתי ב2027 די דומה למה שהיה בשבבים? כן.",
+    "timestamp": "15:54"
+   },
+   {
+    "asset": "Gold",
+    "sentiment": "bearish",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "short",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "GLD",
+    "catalyst_date": "",
+    "reasoning": "Gold fell 17% and failed as a hedge against both inflation and war, so he questions why anyone needs it now.",
+    "quote": "אז תגידו לי למה צריך זהב עכשיו",
+    "timestamp": "19:19"
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "IBIT",
+    "catalyst_date": "",
+    "reasoning": "Bitcoin fell 44%, partly on fears of quantum hacking. He is unsure whether it can fall or rise further from here.",
+    "quote": "44% מינוס על הביטקוין",
+    "timestamp": "19:19"
+   },
+   {
+    "asset": "Semiconductor stocks",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "SMH, SOXX",
+    "catalyst_date": "Early 2027 chip export ban",
+    "reasoning": "AI demand keeps chip buying huge, but the extreme volatility and the upcoming China export ban weigh on the sector.",
+    "quote": "בסוף זה מתדלק את כל הAI, בסוף הAI קונה כמויות שבבים פסיכיות",
+    "timestamp": "10:33"
+   },
+   {
+    "asset": "Moderna",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "MRNA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "The stock rose 764% in 2026 on a cancer vaccine, but he doubts it can repeat that performance next year.",
+    "quote": "האם היא מסוגלת לשחזר את זה גם שנה הבאה? מסופקני",
+    "timestamp": "14:27"
+   },
+   {
+    "asset": "US equity market 2027",
+    "sentiment": "mixed",
+    "speaker": "Micha",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "2027",
+    "reasoning": "Companies are expected to deliver double-digit earnings growth, but the market is under heavy pressure. Four straight red months and Fed risk point to a very dramatic 2027.",
+    "quote": "2027 תהיה סופר דרמטית",
+    "timestamp": "22:48"
+   },
+   {
+    "asset": "Oracle",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "short",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ORCL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "He reports that Oracle lost nearly 50% of its value in 2026 amid AI-capex skepticism.",
+    "quote": "אורקל מאבדת 50% משוויה כמעט",
+    "timestamp": "14:27"
+   },
+   {
+    "asset": "Magnificent 7 / megacap tech",
+    "sentiment": "neutral",
+    "speaker": "Micha",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "AAPL, MSFT, GOOGL, AMZN, META, NVDA, TSLA",
+    "catalyst_date": "",
+    "reasoning": "Megacaps underperformed in 2026, but he notes past performance does not mean they can't lead in 2027.",
+    "quote": "זה שהם לא תפקדו ב2026 לאו דווקא אומר שהם לא יהיו המבצעות הטובות ביותר ב2027",
+    "timestamp": "19:19"
+   }
+  ],
+  "published_at": "2027-01-01T03:30:01+00:00",
+  "retrieved_at": "2027-01-01T14:38:15+00:00",
+  "transcript_sha256": "4ed15d953d72693666b843b5e76240c980969c22a08be7da76561b920be9ef63",
+  "theme_ideas": [
+   {
+    "theme": "oil_gas_producers",
+    "event": "A US/Israeli strike on Iran may come right after year-end, on top of an ongoing Iran war that already drove an oil spike in 2026.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "short",
+    "causal_chain": "Strike on Iran -> risk to Gulf oil supply and shipping -> higher crude prices -> stronger producer cash flows and energy stocks",
+    "invalidation": "No strike happens or de-escalation follows, and Brent falls back as supply stays unaffected.",
+    "picks": [
+     "XLE",
+     "XOM"
+    ],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "A US chip export ban to China is set to take effect in early 2027, after semis already swung from +106% to about +32% in 2026.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Export ban takes effect -> loss of China revenue for NVDA, MU and equipment makers -> earnings cuts and de-rating on an already volatile sector",
+    "invalidation": "The ban is delayed or watered down, or non-China AI demand fully offsets the lost sales and semis make new highs.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "cybersecurity",
+    "event": "Cyber stocks roughly doubled late in 2026 on fears of AI-agent hacking, and the speaker expects a sharp correction similar to the chip bust.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "medium",
+    "causal_chain": "Parabolic rally on hacking fears -> stretched valuations and crowded positioning -> mean reversion and rotation out of cyber names",
+    "invalidation": "Cyber companies post accelerating bookings and guidance that justify the valuations, or new large AI-driven attacks keep the rally going.",
+    "picks": [],
+    "speakers": "Micha"
+   },
+   {
+    "theme": "banks_rates_up",
+    "event": "Fed Chair Warsh has been hiking rates amid oil-driven inflation, and further hawkish Fed decisions are a key 2027 risk.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Fed hikes or holds higher for longer -> wider net interest margins for banks -> financials outperform rate-sensitive growth stocks",
+    "invalidation": "The Fed pivots to cuts in early 2027, or hikes trigger credit stress and loan losses that hurt banks.",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Micha"
+   }
+  ]
+ },
+ {
+  "id": "chip-stock-investor-2027-01-01-3b31",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2027-01-01",
+  "title": "Is AppLovin Stock Still a Buy? Why the Criteo Deal Matters",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Is-AppLovin-Stock-Still-a-Buy--Why-the-Criteo-Deal-Matters-e3vi6gl",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1798814314636,
+  "summary": "The Chip Stock Investor host examines AppLovin's roughly $1.5B all-cash bid for Criteo. Criteo has been squeezed by big tech walled gardens and has falling revenue and near-zero operating profit. The deal could add about 20% to AppLovin's quarterly revenue, though little profit at first. The host prefers spending AppLovin's $3.2B cash on this deal over buybacks, calls APP 'far and away the best value in advertising technology', and flags EU regulatory approval as the key risk, with closing expected mid-2027.",
+  "themes": [
+   {
+    "theme": "AppLovin expansion into e-commerce and Europe via M&A",
+    "market_impact": "Seen as positive for APP's next leg of growth if Axon 2 AI can lift Criteo's customer base; the market reacted with a rally."
+   },
+   {
+    "theme": "Big tech walled gardens squeezing independent ad tech",
+    "market_impact": "Negative for standalone DSP/SSP players like Criteo; favors platforms that own inventory or ad exchanges."
+   },
+   {
+    "theme": "Capital allocation: acquisitions vs. buybacks",
+    "market_impact": "The host prefers accretive acquisitions over buybacks for APP at current levels."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "mid-2027",
+    "event": "Expected close of AppLovin's acquisition of Criteo",
+    "related_assets": "APP, CRTO"
+   },
+   {
+    "date": "pending",
+    "event": "EU regulatory review and approval of the AppLovin-Criteo deal",
+    "related_assets": "APP, CRTO"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "AppLovin",
+    "sentiment": "bullish",
+    "speaker": "Chip Stock Investor host",
+    "confidence": "high",
+    "horizon": "next few years",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "APP",
+    "catalyst_date": "mid-2027 Criteo deal close / EU approval",
+    "reasoning": "AppLovin has strong momentum and exceptional cash conversion. The host argues the Criteo deal, funded from $3.2B cash, could add about 20% to quarterly revenue and speed up the e-commerce push. He prefers this use of cash to buybacks.",
+    "quote": "AppLovin appears to be far and away the best value in advertising technology right now, given the momentum that they have.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Criteo",
+    "sentiment": "bearish",
+    "speaker": "Chip Stock Investor host",
+    "confidence": "medium",
+    "horizon": "through deal close mid-2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "CRTO",
+    "catalyst_date": "mid-2027 deal close",
+    "reasoning": "Criteo is stuck between DSP and SSP roles while big tech controls both demand and inventory. Its revenue has been declining and operating profit has shrunk to near nil. It is now an acquisition target at about $1.5B.",
+    "quote": "It's not been a great stock for a long time as a result.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Big tech walled gardens (Google, Meta)",
+    "sentiment": "bullish",
+    "speaker": "Chip Stock Investor host",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "GOOGL, META",
+    "catalyst_date": "",
+    "reasoning": "Big tech controls both the demand side and its own ad inventory, which the host calls an unfair structural advantage over smaller ad tech firms.",
+    "quote": "it's an unfair advantage in many ways because these big tech companies not just control the technology, but they can control the actual demand and the supply inventory itself.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Unity",
+    "sentiment": "neutral",
+    "speaker": "Chip Stock Investor host",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "U",
+    "catalyst_date": "",
+    "reasoning": "Mentioned alongside AppLovin as a company that runs an ad exchange and can work with both sides of the market.",
+    "quote": "And now enter these companies like AppLoven and Unity, which we've been talking a lot about in recent months that operate an ad exchange of some sort.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2027-01-01T08:18:40+00:00",
+  "retrieved_at": "2027-01-01T14:38:34+00:00",
+  "transcript_sha256": "02eab569d2f0ac19272e809e5a3a36c77a4b44e3cb49d50be801d93f4660bb18",
+  "theme_ideas": []
+ },
+ {
+  "id": "chip-stock-investor-2027-01-01-1f69",
+  "podcast": "Chip Stock Investor",
+  "source": "Podcasts",
+  "date": "2027-01-01",
+  "title": "Planet Labs Stock Hit Our Price Target — But Is It Cheap Enough?",
+  "url": "https://podcasters.spotify.com/pod/show/chipstockinvestor/episodes/Planet-Labs-Stock-Hit-Our-Price-Target--But-Is-It-Cheap-Enough-e3vi656",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1798814341867,
+  "summary": "Chip Stock Investor hosts Nick and Casey review two beaten-down names at opposite ends of the chip supply chain: base-materials supplier 5N Plus and satellite imagery company Planet Labs. 5N Plus has had three quarters of negative free cash flow from a capex cycle in solar and space power, but its net debt has fallen over the last nine months. Planet Labs grew revenue 32% and signed a €450M European defense expansion, but quarterly free cash flow fell to -$72M. The stock has dropped to their low-teens price target, yet their model still needs about 31% annual revenue growth for 10 years, so they call it not a screaming deal even though they want space and defense exposure.",
+  "themes": [
+   {
+    "theme": "Base materials cycle reset after broad stock declines",
+    "market_impact": "Selective interest in beaten-down materials names such as 5N Plus, but no big bets."
+   },
+   {
+    "theme": "Space companies in a heavy investment cycle with negative free cash flow",
+    "market_impact": "Stock washouts in names like Planet Labs create possible entry points, though valuations still imply high growth."
+   },
+   {
+    "theme": "European defense spending ramp and the convergence of aerospace, defense and space",
+    "market_impact": "Supports contract growth for satellite data providers like Planet Labs."
+   },
+   {
+    "theme": "Government support for domestic solar and gallium arsenide supply chains",
+    "market_impact": "Potential tailwind for 5N Plus and terrestrial solar makers like First Solar."
+   },
+   {
+    "theme": "AI-driven advertising",
+    "market_impact": "Hosts call advertising the best AI use case so far and flag AppLovin's acquisition of Criteo."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "next few years",
+    "event": "Planet Labs' €450M European defense contract expansion provides a path to continued growth",
+    "related_assets": "PL"
+   },
+   {
+    "date": "unspecified",
+    "event": "Possible US political changes that revitalize solar power projects",
+    "related_assets": "5N Plus, FSLR"
+   },
+   {
+    "date": "January 2027",
+    "event": "CSI to cover more out-of-favor base materials companies in live events",
+    "related_assets": "Base materials sector"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "Planet Labs",
+    "sentiment": "mixed",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "long (10-year model)",
+    "claim_type": "opinion",
+    "stance": "considering_buying",
+    "target_price": "low teens (entry price target)",
+    "kind": "stock",
+    "ticker_stated": "PL",
+    "ticker_inferred": "",
+    "catalyst_date": "European defense contract ramp over next few years",
+    "reasoning": "The stock fell to their low-teens target and revenue grew 32% with a large European defense deal, but free cash flow is deeply negative. Their model still needs 31% revenue CAGR for 10 years, so it is not cheap, though they want the space exposure.",
+    "quote": "It's not like this is a screaming deal, but we do want the end market exposure and especially in aerospace, defense, and space.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Planet Labs",
+    "sentiment": "bullish",
+    "speaker": "Casey",
+    "confidence": "medium",
+    "horizon": "upcoming quarters",
+    "claim_type": "opinion",
+    "stance": "considering_buying",
+    "target_price": "low teens",
+    "kind": "stock",
+    "ticker_stated": "PL",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "After passing on the stock when its valuation was stretched, Casey says the drop into the low teens is where they might be interested again. The balance sheet still holds plenty of cash and new deals put growth on the books.",
+    "quote": "And that's actually where we thought we might be interested again, the low teens.",
+    "timestamp": ""
+   },
+   {
+    "asset": "5N Plus",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "low",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "",
+    "ticker_inferred": "FPLSF",
+    "catalyst_date": "",
+    "reasoning": "Despite three quarters of negative free cash flow from capex in solar and space power, net debt fell over nine months and the balance sheet held up. Government programs supporting domestic supply add support.",
+    "quote": "the last three quarters, we had a lot of negative free cash flow, but the balance sheet has held up fairly well.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Base materials semiconductor suppliers",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "low",
+    "horizon": "unspecified",
+    "claim_type": "opinion",
+    "stance": "looks_attractive",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Base materials stocks have declined broadly, as expected at end of cycle, so this may be a reset worth examining. He would not make big bets, though.",
+    "quote": "we're not gonna go out and make really big bets on base material companies, but maybe this is an interesting place now to take a look.",
+    "timestamp": ""
+   },
+   {
+    "asset": "First Solar",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "low",
+    "horizon": "at some point",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "FSLR",
+    "ticker_inferred": "",
+    "catalyst_date": "US political changes",
+    "reasoning": "US political changes could eventually favor revitalizing solar power projects.",
+    "quote": "There could be changes in The US politically that favors, at some point, some revitalizing of solar power projects for companies like First Solar.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Aerospace, defense and space end markets",
+    "sentiment": "bullish",
+    "speaker": "Nick",
+    "confidence": "medium",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Cheaper satellite launches and rising European defense budgets are driving demand, and the hosts want exposure to this area.",
+    "quote": "this is one area where there is a lot of interest as launching these satellites into space gets progressively cheaper.",
+    "timestamp": ""
+   },
+   {
+    "asset": "AppLovin",
+    "sentiment": "neutral",
+    "speaker": "Casey",
+    "confidence": "low",
+    "horizon": "",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "APP",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Casey previews a video on AppLovin's acquisition of Criteo and calls advertising the best AI use case so far.",
+    "quote": "We're gonna talk about the new acquisition of Criteo from Applovin",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2027-01-01T08:19:33+00:00",
+  "retrieved_at": "2027-01-01T14:39:01+00:00",
+  "transcript_sha256": "bfb19c0102b89165e2d8b89de513568b3acb5eb7ae4aad3bd6cd709328e02675",
+  "theme_ideas": [
+   {
+    "theme": "defense_aerospace",
+    "event": "European defense budgets are ramping and aerospace, defense and space are converging, as shown by Planet Labs' €450M European defense contract expansion.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Rising European defense budgets -> more procurement of satellite, ISR and aerospace systems -> contract and revenue growth for defense and space primes",
+    "invalidation": "European defense budget growth stalls, or a peace settlement leads to cuts in procurement and fewer new contract awards.",
+    "picks": [
+     "ITA",
+     "LHX"
+    ],
+    "speakers": "Nick, Casey"
+   },
+   {
+    "theme": "clean_energy_solar",
+    "event": "Government support for domestic solar and gallium arsenide supply chains, possibly helped by future US political changes, could revive solar projects.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "long",
+    "causal_chain": "Policy support for domestic solar supply -> more US solar project demand -> orders and margins for domestic panel makers like First Solar",
+    "invalidation": "US policy moves further against renewables, or domestic solar incentives are cut or left unused.",
+    "picks": [
+     "TAN",
+     "FSLR"
+    ],
+    "speakers": "Nick"
+   },
+   {
+    "theme": "cloud_software_ai_platforms",
+    "event": "AI-driven advertising is emerging as the best monetizing AI use case, and ad-tech consolidation is under way (AppLovin acquiring Criteo).",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "AI improves ad targeting and conversion -> higher ad pricing and share gains -> revenue growth for large ad platforms",
+    "invalidation": "Digital ad spending slows, or AI ad tools fail to lift ad pricing and return on ad spend.",
+    "picks": [
+     "QQQ",
+     "META"
+    ],
+    "speakers": "Casey"
+   }
+  ]
+ },
+ {
+  "id": "the-compound-and-friends-2027-01-01-630c",
+  "podcast": "The Compound and Friends",
+  "source": "Podcasts",
+  "date": "2027-01-01",
+  "title": "Why Wall Street Says 2027 Will Be Better Than 2026 With Sam Ro",
+  "url": "",
+  "transcript_source": "Deepgram speech-to-text",
+  "savedAt": 1798814408276,
+  "summary": "Josh Brown, Michael Batnick and Sam Ro review 2026, a year dominated by the Jensen Huang scandal that halved NVIDIA's stock, a public backlash against AI, an Iran war oil shock and two surprise Fed hikes. The S&P 500 still rose about 8%, as roughly 34% earnings growth offset a 25% drop in the forward P/E. The market broadened away from the Mag 7: the S&P 493 gained about 14%, value rose 22%, growth fell 4%, and energy and health care led sectors. For 2027, strategist targets range from 7,700 to 9,000 on about 16% earnings growth. Sam argues a 16-17x P/E makes a bearish case hard to justify, while Josh warns of an earnings deceleration and an AI CapEx pull-forward resembling Y2K, and strategists increasingly flag 2028 as the swing year.",
+  "themes": [
+   {
+    "theme": "AI 'anti-bubble' and multiple compression",
+    "market_impact": "Investors refuse to pay up for companies at risk of AI/LLM disruption (e.g. software), which compresses P/Es even as earnings grow."
+   },
+   {
+    "theme": "Public backlash against AI and political risk to data center CapEx",
+    "market_impact": "The 'blue wave' election and public hostility raise uncertainty about data center permitting and AI CapEx beyond 2027, making 2028 earnings the swing factor."
+   },
+   {
+    "theme": "Market broadening beyond Mag 7",
+    "market_impact": "Equal weight, value and the S&P 493 outperformed in 2026. Sam expects AI adopters to keep driving broadening in 2027."
+   },
+   {
+    "theme": "AI CapEx financing shift and Y2K pull-forward risk",
+    "market_impact": "Buybacks turned into stock sales and debt issuance. Josh warns spending may be pulled forward, risking an earnings air pocket once CapEx peaks."
+   },
+   {
+    "theme": "Inflation, Fed hikes and higher yields",
+    "market_impact": "Two Fed hikes (fed funds at 4-4.25%) and a 5% 10-year yield after the oil shock weighed on multiples. More hikes are being discussed."
+   },
+   {
+    "theme": "Earnings deceleration in 2027",
+    "market_impact": "Consensus of about $428 EPS (+16%) is well below 2026's ~34% growth, so Q4 guidance will test confidence and whether multiples can expand."
+   }
+  ],
+  "catalysts": [
+   {
+    "date": "Mid-to-late January 2027",
+    "event": "Q4 2026 earnings season and full-year 2027 guidance resets",
+    "related_assets": "S&P 500, hyperscalers"
+   },
+   {
+    "date": "Late January 2027",
+    "event": "Congress reconvenes; AI/data center permitting policy clarity",
+    "related_assets": "AI CapEx names, hyperscalers, S&P 500"
+   },
+   {
+    "date": "Early January 2027",
+    "event": "Possible pre-announcements (8-Ks) and analyst estimate revisions ahead of earnings season",
+    "related_assets": "S&P 500"
+   },
+   {
+    "date": "2027 (ongoing)",
+    "event": "Next potential Fed rate hike",
+    "related_assets": "Treasuries, S&P 500"
+   }
+  ],
+  "mentions": [
+   {
+    "asset": "NVIDIA",
+    "sentiment": "bearish",
+    "speaker": "Josh Brown",
+    "confidence": "medium",
+    "horizon": "short to medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "NVDA",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Josh, a shareholder, blames Jensen Huang's conduct for halving the stock from a $5.6T peak. He suggests NVIDIA may stay in the 'penalty box' even if other Mag 7 names rally.",
+    "quote": "Maybe NVIDIA stays in the penalty box in that scenario",
+    "timestamp": ""
+   },
+   {
+    "asset": "Mag 7 (ex-NVIDIA)",
+    "sentiment": "bullish",
+    "speaker": "Josh Brown",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "AAPL,MSFT,GOOGL,AMZN,META,TSLA",
+    "catalyst_date": "",
+    "reasoning": "If the market concludes 2027 is the peak CapEx year, the Mag 7 stocks could rally 20-30%.",
+    "quote": "the rest of them could go up 20, 30% just on the idea that we have seen the... I wouldn't say the bulk of the spending, but the highest rate of the investment for this cycle",
+    "timestamp": ""
+   },
+   {
+    "asset": "Market broadening / S&P 493 / AI adopters",
+    "sentiment": "bullish",
+    "speaker": "Sam Ro",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "prediction",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "RSP",
+    "catalyst_date": "",
+    "reasoning": "The story is shifting to AI adopters, who must show tangible productivity gains in 2027. If they do, the broadening should continue.",
+    "quote": "if we do get that kind of a thing, I think you'd continue to get this broadening out story",
+    "timestamp": ""
+   },
+   {
+    "asset": "S&P 500",
+    "sentiment": "bullish",
+    "speaker": "Sam Ro",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "Q4 earnings season, January 2027",
+    "reasoning": "At 16-17x forward earnings with 16% expected EPS growth, some earnings cuts are already priced in. Delivering on estimates could trigger multiple expansion toward 19x.",
+    "quote": "It's very difficult to make a bearish case when you have 16, 17 PE and 16% earnings growth in 2027",
+    "timestamp": ""
+   },
+   {
+    "asset": "S&P 500 earnings/multiples 2027",
+    "sentiment": "mixed",
+    "speaker": "Josh Brown",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "",
+    "reasoning": "2027 will be an earnings deceleration year from ~34% to ~16%. Josh doubts multiples expand when growth slows that sharply.",
+    "quote": "It is an earnings deceleration year. We are not gonna grow at the same... It's not a earnings recession.",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI CapEx / earnings pull-forward risk",
+    "sentiment": "bearish",
+    "speaker": "Josh Brown",
+    "confidence": "medium",
+    "horizon": "medium",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Josh compares AI spending to the late-1990s Y2K tech spend, which was a pull-forward that caused an earnings recession and a market crash.",
+    "quote": "The bigger worry is a CapEx bubble.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Adobe",
+    "sentiment": "bearish",
+    "speaker": "Michael Batnick",
+    "confidence": "low",
+    "horizon": "long",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "stock",
+    "ticker_stated": "ADBE",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Michael cites Adobe as the example of the AI 'anti-bubble': uncertainty over its terminal value keeps investors from paying more than ~17x forward earnings. He doesn't see that story going away soon.",
+    "quote": "Adobe is a perfect example. Obviously, they're in the eye of the storm",
+    "timestamp": ""
+   },
+   {
+    "asset": "AI-disruptable software/growth companies",
+    "sentiment": "bearish",
+    "speaker": "Josh Brown",
+    "confidence": "medium",
+    "horizon": "three to five years",
+    "claim_type": "opinion",
+    "stance": "looks_overvalued",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "IGV",
+    "catalyst_date": "",
+    "reasoning": "Josh won't pay premium multiples for businesses whose growth and margins LLMs may erode. He expects the market's composition to shift away from them over years.",
+    "quote": "I'm not paying 22 times earnings for a business growing 20% this year because you can't convince me they can hold on to that growth or that profitability if and when the LLMs come for their their margins.",
+    "timestamp": ""
+   },
+   {
+    "asset": "US economy growth vs stocks",
+    "sentiment": "bearish",
+    "speaker": "Michael Batnick",
+    "confidence": "low",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "A booming economy with 4-5% real growth would keep the Fed tightening, which Michael thinks could be worse for stocks than a mild softening.",
+    "quote": "through the prism of the stock market, I don't think it wants a booming economy necessarily",
+    "timestamp": ""
+   },
+   {
+    "asset": "Fed policy",
+    "sentiment": "neutral",
+    "speaker": "Sam Ro",
+    "confidence": "medium",
+    "horizon": "2027",
+    "claim_type": "opinion",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "macro",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "With unemployment at 4% and core inflation around 3%, Sam thinks Fed calls are overblown. Hikes driven by a strong economy could be fine for stocks.",
+    "quote": "I I I I think anything regarding, you know, Fed calls tends to be a little bit overblown",
+    "timestamp": ""
+   },
+   {
+    "asset": "2028 S&P 500 earnings",
+    "sentiment": "bearish",
+    "speaker": "Savita Subramanian",
+    "confidence": "medium",
+    "horizon": "2028",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "Late January 2027, Congress reconvenes and hyperscalers report",
+    "reasoning": "As read by Josh, Savita sees 2028 as the swing year for AI. Political unpopularity threatens AI CapEx, so she views consensus as likely too high.",
+    "quote": "2028 consensus is likely too high in our view, but visibility only improves late January after congress reconvenes and the hyperscalers begin reporting",
+    "timestamp": ""
+   },
+   {
+    "asset": "2028 S&P 500 earnings",
+    "sentiment": "bearish",
+    "speaker": "Sam Ro",
+    "confidence": "low",
+    "horizon": "2028",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "index",
+    "ticker_stated": "",
+    "ticker_inferred": "SPY",
+    "catalyst_date": "",
+    "reasoning": "Sam relays JPMorgan's strategist, who cut his 2027 target and warned a mild 2028 earnings recession can't be ruled out.",
+    "quote": "at this point, we cannot rule out the possibility of a mild earnings recession",
+    "timestamp": ""
+   },
+   {
+    "asset": "Bitcoin",
+    "sentiment": "neutral",
+    "speaker": "Josh Brown",
+    "confidence": "low",
+    "horizon": "2026 review",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "other",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Josh notes Bitcoin ended 2026 near $48,000, far below every strategist's forecast. He attributes the misses to crypto followers' bullish bias.",
+    "quote": "Crypto, everyone was wrong. Probably because most people who follow crypto have a bullish bias.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Brent crude oil",
+    "sentiment": "neutral",
+    "speaker": "Josh Brown",
+    "confidence": "low",
+    "horizon": "2026 review",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "commodity",
+    "ticker_stated": "",
+    "ticker_inferred": "",
+    "catalyst_date": "",
+    "reasoning": "Brent spiked to $138 in April on the Iran war and Strait of Hormuz closure and is still near $90, versus strategist forecasts in the $50s.",
+    "quote": "Brent ended up hitting $1.38 in April, still hovering around 90.",
+    "timestamp": ""
+   },
+   {
+    "asset": "Health care sector",
+    "sentiment": "neutral",
+    "speaker": "Josh Brown",
+    "confidence": "low",
+    "horizon": "2026 review",
+    "claim_type": "reported_fact",
+    "stance": "mention_only",
+    "target_price": "",
+    "kind": "sector",
+    "ticker_stated": "",
+    "ticker_inferred": "XLV",
+    "catalyst_date": "",
+    "reasoning": "Health care was a big 2026 surprise, rising about 17% on GLP-1 and oncology breakthroughs. Moderna was the best S&P 500 stock, up 750%.",
+    "quote": "Health care was a big surprise health care was a big surprise. And, obviously, the GLP-one stuff is at the forefront.",
+    "timestamp": ""
+   }
+  ],
+  "published_at": "2027-01-01T11:00:00+00:00",
+  "retrieved_at": "2027-01-01T14:40:08+00:00",
+  "transcript_sha256": "c038667ce328dbb78f2f61f33fcc9227f29adc2eec91c56ab433c428e0658a42",
+  "theme_ideas": [
+   {
+    "theme": "broad_us_equities",
+    "event": "The market is broadening beyond the Mag 7 into the S&P 493, value and AI adopters, with the S&P 500 at only 16-17x forward earnings on about 16% expected EPS growth.",
+    "effect": "tailwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "AI adopters show productivity gains -> earnings delivered at undemanding multiples -> multiple expansion and broader participation, favoring small and equal-weight stocks",
+    "invalidation": "Q4 guidance cuts push 2027 EPS well below about $428, or further Fed hikes push the 10-year yield sustainably above 5%, compressing multiples again",
+    "picks": [
+     "IWM"
+    ],
+    "speakers": "Sam Ro"
+   },
+   {
+    "theme": "banks_rates_up",
+    "event": "After the oil-shock inflation, the Fed hiked twice to 4-4.25%, the 10-year yield sits near 5%, and more hikes are being discussed amid a strong economy.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Strong growth plus sticky ~3% core inflation -> higher-for-longer policy rates and yields -> wider bank net interest margins and solid credit",
+    "invalidation": "Growth rolls over and the Fed pivots to cuts, or credit losses rise as high rates bite",
+    "picks": [
+     "XLF",
+     "JPM"
+    ],
+    "speakers": "Michael Batnick, Sam Ro"
+   },
+   {
+    "theme": "semiconductors_ai_compute",
+    "event": "AI CapEx may be pulled forward like the Y2K tech spend, with 2027 possibly the peak CapEx year and spending now funded by stock sales and debt instead of cash.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "CapEx peaks and financing strains -> chip and equipment orders decelerate into 2028 -> earnings air pocket for AI hardware suppliers",
+    "invalidation": "Hyperscalers guide 2027-2028 CapEx meaningfully higher in Q4 earnings calls",
+    "picks": [],
+    "speakers": "Josh Brown, Savita Subramanian (as cited)"
+   },
+   {
+    "theme": "power_datacenter_infrastructure",
+    "event": "Public backlash against AI and the 'blue wave' election raise uncertainty over data center permitting and AI CapEx beyond 2027.",
+    "effect": "headwind",
+    "strength": "medium",
+    "horizon": "long",
+    "causal_chain": "Political hostility -> permitting delays or restrictions on new data centers -> slower demand growth for power and grid equipment tied to AI",
+    "invalidation": "Congress delivers clear, supportive data center permitting policy when it reconvenes in late January",
+    "picks": [],
+    "speakers": "Josh Brown, Savita Subramanian (as cited)"
+   },
+   {
+    "theme": "oil_gas_producers",
+    "event": "Brent remains near $90 after the Iran war and Strait of Hormuz disruption, far above strategist forecasts in the $50s.",
+    "effect": "tailwind",
+    "strength": "low",
+    "horizon": "medium",
+    "causal_chain": "Lingering Middle East supply risk keeps crude elevated -> producer cash flows well above consensus assumptions -> energy outperformance continues",
+    "invalidation": "Brent falls back toward $60-70 as Hormuz flows fully normalize",
+    "picks": [
+     "XLE",
+     "XOM"
+    ],
+    "speakers": "Josh Brown"
+   }
+  ]
  }
 ]
